@@ -12,7 +12,7 @@
   "icon": "package",
   "mods": [],
   "image": "cover.jpg",
-  "external_url": "https://github.com/Telord72612/SimpleBleedoutKO/releases/tag/V2.1.0",
-  "version": "2.1.0",
-  "changelog": "-New SBKO_setting.ini to edit and change some setting, like who get KO, regen rate\n-New loot menu, sneaking and interacting with a KO NPC will open their inventory. It's not pickpocket\n-endCombat full regen should now be off on SE/AE"
+  "external_url": "https://github.com/Telord72612/SimpleBleedoutKO/releases/tag/V2..0",
+  "version": "2.2.0",
+  "changelog": "-Added a bleedout chance instead of 100% KO, called \"fKnockOutChanceFollowers\" in the ini, for follower and protected. \n-Added a death chance for follower called \"fFollowerDeathChance\" in the ini. It got some protection in case the NPC is protected ingame so it's not creating bug or destroying quest. Still use at your own risk, Skyrim isn't build for NPC to be resurrected. \n-Added an Event setting instead of Direct Narration for Skyrimnet, called \"fWakeNarrationAsEvent\" in the ini. 0 is always Event, 1 is always Direct Narration, 0.5 is 50/50\n-Added a cooldown for SkyrimNet event called \"fWakeNarrationCooldownSeconds\", the number is the number of second between events. 0 is none.\n-reworked the SBKO_Setting.ini to make it easier to understand\nEnjoy"
 }
