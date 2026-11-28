@@ -1,0 +1,39 @@
+{
+  "id": "kibcharnnel.character-bio-scp-1471-a-mal0-scragboy-ube-race-and-follower",
+  "type": "bundle",
+  "title": "Character BIO - SCP-1471-A Mal0 (Scragboy) - UBE Race and Follower",
+  "tagline": "SCP Mal0 in Skyrim",
+  "description": "Character BIO for SCP-1471-A Mal0 (Scragboy) - UBE Race and Follower, by Rhoshari . Mod is NSFW.",
+  "author": "kibcharnnel",
+  "tags": [
+    "mal0",
+    "scp",
+    "follower",
+    "companion",
+    "character bio",
+    "bio",
+    "furry",
+    "nsfw character"
+  ],
+  "nsfw": true,
+  "icon": "mask",
+  "mods": [
+    {
+      "name": "UBE_Mal0_Race.esp",
+      "file": "ube_mal0_race.esp",
+      "required": true
+    },
+    {
+      "name": "UBE_Mal0_Follower.esp",
+      "file": "ube_mal0_follower.esp",
+      "required": true
+    }
+  ],
+  "languages": [
+    "en"
+  ],
+  "image": "cover.png",
+  "version": "1.0.0",
+  "changelog": "Initial release",
+  "min_skyrimnet_version": "1.3.1"
+}
