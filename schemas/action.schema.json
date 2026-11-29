@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/MinLL/SkyrimNet-Plugins/main/schemas/action.schema.json",
+  "$id": "https://raw.githubusercontent.com/FatelessAI/SkyrimNet-Plugins/main/schemas/action.schema.json",
   "title": "SkyrimNet Action",
   "description": "A YAML definition mapping an NPC-performable behavior to a Papyrus script function. Shape matches SkyrimNet's WORKFLOW_ACTIONS.md. This schema is syntactic only — semantic validation (real questEditorId, real script, real function signature, valid decorator names) runs inside the dashboard via SkyrimNet's own validate_custom_action at publish time.",
   "type": "object",
