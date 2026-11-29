@@ -1,8 +1,88 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T22:18:34.473Z",
-  "stats_as_of": "2026-11-29T22:18:34.341Z",
+  "generated_at": "2026-11-29T22:55:34.477Z",
+  "stats_as_of": "2026-11-29T22:51:44.643Z",
   "plugins": [
+    {
+      "id": "plugins/kibcharnnel/character-bio-scp-1471-a-mal0-scragboy-ube-race-and-follower",
+      "plugin_id": "kibcharnnel.character-bio-scp-1471-a-mal0-scragboy-ube-race-and-follower",
+      "type": "bundle",
+      "title": "Character BIO - SCP-1471-A Mal0 by Scargboy",
+      "tagline": "SCP Mal0 in Skyrim",
+      "author": "kibcharnnel",
+      "tags": [
+        "mal0",
+        "scp",
+        "follower",
+        "companion",
+        "character bio",
+        "bio",
+        "furry",
+        "nsfw character"
+      ],
+      "nsfw": true,
+      "icon": "mask",
+      "mods": [
+        {
+          "name": "UBE_Mal0_Race.esp",
+          "file": "ube_mal0_race.esp",
+          "required": true
+        },
+        {
+          "name": "UBE_Mal0_Follower.esp",
+          "file": "ube_mal0_follower.esp",
+          "required": true
+        }
+      ],
+      "first_published": "2026-11-28T18:43:10Z",
+      "last_updated": "2026-11-29T22:54:56Z",
+      "version": "1.0.2",
+      "min_skyrimnet_version": "1.3.1",
+      "history": [
+        {
+          "version": "1.0.2",
+          "commit": "a434f2f6541d7502f0a3138c6773bbde9debab35",
+          "date": "2026-11-29T22:54:56Z",
+          "changelog": "Looks like Mal0 mod didnt had fixed reference. Instead it created a copy with different id's, so it was hard to attach bio. in 1.5 version it changed:\nOne Mal0: she is now one fixed reference in the plugin instead of a copy created at runtime with a different ID in every save. Her appearances, following, dismissals and other mods (follower frameworks, RaceMenu and skeleton editors, the console) all work on that same reference. Existing saves move over on the first load: her items, where she is, and her follower status carry over, and the old copy is deleted. If she was following, she leaves and rejoins your party once, without any messages.\n\nSo now, her BIO is finally can be attached to her in any safe."
+        },
+        {
+          "version": "1.0.1",
+          "commit": "e034e25bb5c1c51be63fc710be0b9142f64914c9",
+          "date": "2026-11-29T03:35:20Z",
+          "changelog": "I updated, because previous bio was attached to wrong character."
+        },
+        {
+          "version": "1.0.0",
+          "commit": "586be7291d588c3ef8d534ac0bbaa2fa842abd96",
+          "date": "2026-11-28T18:43:10Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.jpg",
+        "sha": "51fa9ec85bd509754899358cbff598aefaeaf13b",
+        "commit": "586be7291d588c3ef8d534ac0bbaa2fa842abd96",
+        "width": 1376,
+        "height": 768
+      },
+      "contents": {
+        "triggers": 0,
+        "actions": 0,
+        "prompts": 0,
+        "bios": 1,
+        "knowledge": 0,
+        "entities": 0,
+        "config": 0
+      },
+      "stats": {
+        "downloads": 11,
+        "endorsements": 0
+      }
+    },
     {
       "id": "plugins/phospheneoverdrive/intelengine-npc-autonomy-faction-politics",
       "plugin_id": "phospheneoverdrive.intelengine-npc-autonomy-faction-politics",
@@ -307,80 +387,6 @@
       "stats": {
         "downloads": 461,
         "endorsements": 6
-      }
-    },
-    {
-      "id": "plugins/kibcharnnel/character-bio-scp-1471-a-mal0-scragboy-ube-race-and-follower",
-      "plugin_id": "kibcharnnel.character-bio-scp-1471-a-mal0-scragboy-ube-race-and-follower",
-      "type": "bundle",
-      "title": "Character BIO - SCP-1471-A Mal0 by Scargboy",
-      "tagline": "SCP Mal0 in Skyrim",
-      "author": "kibcharnnel",
-      "tags": [
-        "mal0",
-        "scp",
-        "follower",
-        "companion",
-        "character bio",
-        "bio",
-        "furry",
-        "nsfw character"
-      ],
-      "nsfw": true,
-      "icon": "mask",
-      "mods": [
-        {
-          "name": "UBE_Mal0_Race.esp",
-          "file": "ube_mal0_race.esp",
-          "required": true
-        },
-        {
-          "name": "UBE_Mal0_Follower.esp",
-          "file": "ube_mal0_follower.esp",
-          "required": true
-        }
-      ],
-      "first_published": "2026-11-28T18:43:10Z",
-      "last_updated": "2026-11-29T03:35:20Z",
-      "version": "1.0.1",
-      "min_skyrimnet_version": "1.3.1",
-      "history": [
-        {
-          "version": "1.0.1",
-          "commit": "e034e25bb5c1c51be63fc710be0b9142f64914c9",
-          "date": "2026-11-29T03:35:20Z",
-          "changelog": "I updated, because previous bio was attached to wrong character."
-        },
-        {
-          "version": "1.0.0",
-          "commit": "586be7291d588c3ef8d534ac0bbaa2fa842abd96",
-          "date": "2026-11-28T18:43:10Z",
-          "changelog": "Initial release"
-        }
-      ],
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.jpg",
-        "sha": "51fa9ec85bd509754899358cbff598aefaeaf13b",
-        "commit": "586be7291d588c3ef8d534ac0bbaa2fa842abd96",
-        "width": 1376,
-        "height": 768
-      },
-      "contents": {
-        "triggers": 0,
-        "actions": 0,
-        "prompts": 0,
-        "bios": 1,
-        "knowledge": 0,
-        "entities": 0,
-        "config": 0
-      },
-      "stats": {
-        "downloads": 11,
-        "endorsements": 0
       }
     },
     {
@@ -4380,7 +4386,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 908,
+        "downloads": 909,
         "endorsements": 0
       }
     },
@@ -4461,7 +4467,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1259,
+        "downloads": 1260,
         "endorsements": 2
       }
     },
@@ -5420,7 +5426,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 132,
+        "downloads": 134,
         "endorsements": 1
       }
     },
@@ -5846,7 +5852,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1116,
+        "downloads": 1117,
         "endorsements": 5
       }
     },
@@ -6145,7 +6151,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1262,
+        "downloads": 1263,
         "endorsements": 1
       }
     },
@@ -6353,7 +6359,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 686,
+        "downloads": 687,
         "endorsements": 1
       }
     },
@@ -6584,7 +6590,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2826,
+        "downloads": 2827,
         "endorsements": 2
       }
     },
@@ -6719,7 +6725,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5216,
+        "downloads": 5219,
         "endorsements": 5
       }
     },
@@ -6944,7 +6950,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3154,
+        "downloads": 3155,
         "endorsements": 0
       }
     },
@@ -7214,7 +7220,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1220,
+        "downloads": 1221,
         "endorsements": 1
       }
     },
@@ -7709,7 +7715,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2581,
+        "downloads": 2583,
         "endorsements": 2
       }
     },
@@ -8429,7 +8435,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2962,
+        "downloads": 2964,
         "endorsements": 3
       }
     },
@@ -8609,7 +8615,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1206,
+        "downloads": 1207,
         "endorsements": 0
       }
     },
@@ -8654,7 +8660,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2002,
+        "downloads": 2003,
         "endorsements": 2
       }
     },
@@ -9464,7 +9470,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 973,
+        "downloads": 974,
         "endorsements": 0
       }
     },
@@ -11099,7 +11105,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3437,
+        "downloads": 3439,
         "endorsements": 2
       }
     },
@@ -12134,7 +12140,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3519,
+        "downloads": 3521,
         "endorsements": 2
       }
     },
@@ -12404,7 +12410,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2905,
+        "downloads": 2907,
         "endorsements": 2
       }
     },
@@ -12944,7 +12950,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2063,
+        "downloads": 2064,
         "endorsements": 0
       }
     },
@@ -13754,7 +13760,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1752,
+        "downloads": 1753,
         "endorsements": 0
       }
     },
@@ -14744,7 +14750,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1173,
+        "downloads": 1174,
         "endorsements": 0
       }
     },
@@ -14834,7 +14840,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 378,
+        "downloads": 379,
         "endorsements": 0
       }
     },
@@ -15014,7 +15020,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1584,
+        "downloads": 1585,
         "endorsements": 2
       }
     },
@@ -15554,7 +15560,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4201,
+        "downloads": 4204,
         "endorsements": 2
       }
     },
@@ -15824,7 +15830,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1073,
+        "downloads": 1074,
         "endorsements": 0
       }
     },
