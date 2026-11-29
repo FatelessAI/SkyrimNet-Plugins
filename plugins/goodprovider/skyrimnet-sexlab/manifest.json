@@ -46,6 +46,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://github.com/GoodProvider/SkyrimNet_SexLab/releases/latest",
-  "version": "0.37.8",
-  "changelog": "### Bondage panel\n- Plug Vaginal / Plug Anal now list soul gem, inflatable and other plugs from every DD mod\n- Piercing Vaginal now lists its piercings, and a worn plug shows as equipped\n\n### Injury Engine\n- With Injury Engine installed, the Whip actions are off; NPCs torture through Injury Engine\n\n### DOM slaves\n- A Diary of Mine slave's stages now follow her: low stages until she can become aroused\n- The second-to-last stage plays just before she can melt; the melt goes to the final stage\n- Stages no longer reach the final stage on a timer while she can't orgasm yet\n- Fixed: a DOM slave never came in positions like fisting that have no vaginal/anal/oral tag"
+  "version": "0.37.9",
+  "changelog": "### SexLab P+ (untested)\n- Fixed: on P+, SLSB-converted packs (e.g. Billyy) had no scene descriptions; they now use ours"
 }
