@@ -33,7 +33,7 @@
     "en"
   ],
   "image": "cover.jpg",
-  "version": "1.0.1",
-  "changelog": "I updated, because previous bio was attached to wrong character.",
+  "version": "1.0.2",
+  "changelog": "Looks like Mal0 mod didnt had fixed reference. Instead it created a copy with different id's, so it was hard to attach bio. in 1.5 version it changed:\nOne Mal0: she is now one fixed reference in the plugin instead of a copy created at runtime with a different ID in every save. Her appearances, following, dismissals and other mods (follower frameworks, RaceMenu and skeleton editors, the console) all work on that same reference. Existing saves move over on the first load: her items, where she is, and her follower status carry over, and the old copy is deleted. If she was following, she leaves and rejoins your party once, without any messages.\n\nSo now, her BIO is finally can be attached to her in any safe.",
   "min_skyrimnet_version": "1.3.1"
 }
