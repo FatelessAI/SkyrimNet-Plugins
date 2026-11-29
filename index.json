@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T03:35:54.170Z",
-  "stats_as_of": "2026-11-29T03:31:26.571Z",
+  "generated_at": "2026-11-29T03:48:04.287Z",
+  "stats_as_of": "2026-11-29T03:47:34.504Z",
   "plugins": [
     {
       "id": "plugins/kibcharnnel/character-bio-scp-1471-a-mal0-scragboy-ube-race-and-follower",
@@ -240,7 +240,7 @@
         "height": 432
       },
       "stats": {
-        "downloads": 450,
+        "downloads": 452,
         "endorsements": 6
       }
     },
@@ -297,7 +297,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 375,
+        "downloads": 376,
         "endorsements": 2
       }
     },
@@ -562,7 +562,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 222,
+        "downloads": 223,
         "endorsements": 5
       }
     },
@@ -659,7 +659,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 221,
+        "downloads": 222,
         "endorsements": 2
       }
     },
@@ -868,7 +868,7 @@
         "height": 760
       },
       "stats": {
-        "downloads": 400,
+        "downloads": 402,
         "endorsements": 1
       }
     },
@@ -937,7 +937,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 219,
+        "downloads": 220,
         "endorsements": 1
       }
     },
@@ -1070,7 +1070,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 839,
+        "downloads": 840,
         "endorsements": 14
       }
     },
@@ -2585,7 +2585,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 139,
+        "downloads": 140,
         "endorsements": 0
       }
     },
@@ -3231,7 +3231,7 @@
       ],
       "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/198697?tab=description",
       "stats": {
-        "downloads": 28,
+        "downloads": 29,
         "endorsements": 0
       }
     },
@@ -5828,7 +5828,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1083,
+        "downloads": 1084,
         "endorsements": 5
       }
     },
@@ -6701,7 +6701,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5144,
+        "downloads": 5145,
         "endorsements": 5
       }
     },
@@ -7691,7 +7691,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2531,
+        "downloads": 2533,
         "endorsements": 2
       }
     },
@@ -8411,7 +8411,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2900,
+        "downloads": 2901,
         "endorsements": 3
       }
     },
@@ -8636,7 +8636,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1973,
+        "downloads": 1974,
         "endorsements": 2
       }
     },
@@ -9536,7 +9536,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 92,
+        "downloads": 93,
         "endorsements": 0
       }
     },
@@ -10901,7 +10901,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 987,
+        "downloads": 988,
         "endorsements": 0
       }
     },
@@ -10991,7 +10991,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2651,
+        "downloads": 2658,
         "endorsements": 5
       }
     },
@@ -11081,7 +11081,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3364,
+        "downloads": 3365,
         "endorsements": 2
       }
     },
@@ -12116,7 +12116,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3458,
+        "downloads": 3459,
         "endorsements": 2
       }
     },
@@ -12386,7 +12386,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2839,
+        "downloads": 2840,
         "endorsements": 2
       }
     },
@@ -13691,7 +13691,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 706,
+        "downloads": 707,
         "endorsements": 0
       }
     },
@@ -15041,7 +15041,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 384,
+        "downloads": 385,
         "endorsements": 0
       }
     },
@@ -15536,7 +15536,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4125,
+        "downloads": 4126,
         "endorsements": 2
       }
     },
@@ -15806,7 +15806,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1055,
+        "downloads": 1056,
         "endorsements": 0
       }
     },
