@@ -29,6 +29,11 @@
       "name": "SkyrimNet_Leashed.esp",
       "file": "skyrimnet_leashed.esp",
       "required": false
+    },
+    {
+      "name": "Precision.esp",
+      "file": "precision.esp",
+      "required": true
     }
   ],
   "languages": [
@@ -36,6 +41,6 @@
   ],
   "image": "cover.jpg",
   "external_url": "https://github.com/GoodProvider/Injury_Engine/releases/latest",
-  "version": "0.2.2",
-  "changelog": "### Wounds\n- UBE and custom vampire races get normal wound text instead of draugr text (untested in game)."
+  "version": "0.3.0",
+  "changelog": "### Precision & Accurate Projectile Collision\n- With Precision, a hit wounds the body part it struck (people, trolls, wolves, dogs).\n- With Accurate Projectile Collision too, arrows and spells wound the part they struck.\n\n### Torture\n- NPCs torture someone for 3 hits, 9 hits or until stopped; the LLM starts and stops it.\n- Real attacks: whip swings, punches, Diary of Mine slaps, or a held torture spell.\n- Fire, frost and shock torture for NPCs who know Flames, Frostbite or Sparks.\n- NPCs are only offered methods they can use; pinching and hair pulling are no longer chosen.\n- The torturer walks over (or is moved if stuck), keeps the weapon out and steps in when swings miss.\n- The victim holds still and cowers, then covers up past halfway (with Diary of Mine).\n- A torture ends when the victim collapses; the victim stays down.\n- A Diary of Mine slave who may not hold weapons punches instead.\n- SkyrimNet_SexLab target menu: new **Torture** option (torturer, method, hits, victim, stop); unusable methods and busy actors greyed out.\n- SkyrimNet_SexLab's \"Whip\" actions are hidden while Injury Engine is loaded.\n- New settings: \"Torture begins\" / \"Torture ends\" (narration, event or nothing), \"Torture time limit\" (default 180 s).\n- \"NPC must already carry a whip\" is now off by default (a saved setting is kept).\n- Fix: the first torture line names the body part hit.\n\n### Body parts\n- A full part spills to the nearest part (right arm to body, then right leg).\n- With sexual parts on, a full body spills to nipples, privates or ass first, a full face to lips.\n\n### Compatibility\n- Fix: crash in melee combat with .NET Script Framework mods (common in Requiem setups)."
 }
