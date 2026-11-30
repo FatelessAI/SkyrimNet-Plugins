@@ -46,6 +46,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://github.com/GoodProvider/SkyrimNet_SexLab/releases/latest",
-  "version": "0.37.9",
-  "changelog": "### SexLab P+ (untested)\n- Fixed: on P+, SLSB-converted packs (e.g. Billyy) had no scene descriptions; they now use ours"
+  "version": "0.37.10",
+  "changelog": "### Animations (untested)\n- New: stage descriptions from OStimNet for Billyy, Leito, Anubs and Nibbles SLAL animations\n- Described animations 265 → 573: Billyy 175 → 284, Anubs 3 → 111, Leito 12 → 58, Nibbles 1 → 40\n- Fixed: a few GoodProvider descriptions were lost to duplicate files; more animations described\n\n### WebUI\n- Settings: a table shows how many animations each animator has, and how many have descriptions"
 }
