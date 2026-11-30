@@ -45,7 +45,7 @@ This license lets the hub and SkyrimNet distribute plugins, lets players use the
 
 - **SkyrimNet** is the SkyrimNet mod as distributed by its developer, in any version, together with any later software the developer designates as its successor.
 - **The developer** is whoever publishes SkyrimNet, together with anyone they designate to act for SkyrimNet. If publishing SkyrimNet passes to someone else, the rights in this license pass with it.
-- **The hub** is the official SkyrimNet plugin hub: its repository, its index, and the dashboard and services the developer runs for it. Today that is github.com/MinLL/SkyrimNet-Plugins and fateless.ai. Forking the hub's repository on GitHub in order to publish to it is part of the hub.
+- **The hub** is the official SkyrimNet plugin hub: its repository, its index, and the dashboard and services the developer runs for it. Today that is github.com/FatelessAI/SkyrimNet-Plugins and fateless.ai. Forking the hub's repository on GitHub in order to publish to it is part of the hub.
 - **The plugin** is everything published in a plugin's directory on the hub: prompts, triggers, actions, knowledge packs, character bios, the manifest, icons, and any other file.
 - **The author** is the copyright holder of the plugin, named in its manifest.
 - **You** are anyone who receives the plugin.

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/MinLL/SkyrimNet-Plugins/main/schemas/trigger.schema.json",
+  "$id": "https://raw.githubusercontent.com/FatelessAI/SkyrimNet-Plugins/main/schemas/trigger.schema.json",
   "title": "SkyrimNet Trigger",
   "description": "A YAML rule that watches for a game event and emits a response (dialogue, narration, thought, diary entry, virtual NPC or voice effect change). Shape matches SkyrimNet's WORKFLOW_TRIGGERS.md and Config/TriggerConfig.h. This schema is descriptive only: the hub validator parses trigger YAML and checks name == filename stem (case-insensitively) but does not apply this schema; semantic validation (real eventType names, valid schemaCondition field paths for the declared eventType) runs inside the dashboard via SkyrimNet's own validate_custom_trigger at publish time.",
   "type": "object",
