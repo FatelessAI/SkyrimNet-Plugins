@@ -1,0 +1,34 @@
+{
+  "id": "tetherball88.awww-for-skyrimnet",
+  "type": "listing",
+  "title": "Awww for SkyrimNet",
+  "tagline": "Give your Awww! head pats, hugs, kisses, and nose boops a voice, a memory, and genuine NPC boundaries in SkyrimNet.",
+  "description": "# 💛 Awww for SkyrimNet ✨\n*\"Hey—did you just boop my nose?!\"*\n\n**Awww for SkyrimNet** connects **Awww!** with **SkyrimNet** so NPCs react out loud to your physical affection, remember those moments later, and decide for themselves when they want to get close—or when they'd rather you back off.\n\n- **Zero ESP slots** — drop-in install with no load-order clutter.\n- **Personality first** — a grumpy stranger will snap at your hand, a shy companion might get flustered over a sudden kiss, and a loving partner will melt into a quiet hug.\n\n### ✨ Features\n- **🗣️ Natural Reactions Without Spam**\n NPCs react in character to meaningful touches—your first head pat, kisses & pecks, hugs, sitting close, lap resting, ear scratches, gentle cheek caresses, and playful boops, pinches, or flicks. Smart pacing keeps them from talking over themselves, never wakes a sleeping NPC, and lets repeated gentle strokes register quietly.\n- **💭 Lasting Memories & Real Moods**\n When you step back, SkyrimNet remembers the gestures you shared, how long you lingered, and how they genuinely felt by the end (based on both what you did and your recent conversation)—so they can naturally bring it up later.\n- **🤝 NPCs Can Invite You Closer — Or End the Moment**\n Companions or partners feeling affectionate can invite you into an Awww! scene on their own, with an optional **Accept / Decline** popup (via Magelight UI) so your camera is never taken by surprise. They can also step apart and wrap up the scene whenever they're ready.\n- **🛡️ Boundaries That Stick Across Saves**\n Push someone too far and they can pull back mid-touch or refuse specific gestures (*no kisses*, *no hugs*, *no face touches*, or *no touching at all*) with an in-character reason. Boundaries survive saving and reloading—and if you patch things up later, they can choose to lift them again!\n- **⚙️ Live In-Game Settings**\n Tune reaction pacing, toggle individual touch categories, or adjust NPC initiation and boundary options anytime under **SkyrimNet Settings → Plugins → AwwwNet**.\n\n### 📋 Requirements\n- **SkyrimNet** (Beta 25+)\n- **Awww!** (v2.2.1+)\n- **SKSE64** & **Address Library**\n- **Magelight UI** *(optional — recommended for the Accept / Decline invitation popup)*\n\n### ⬇️ Download\n- **GitHub Releases:**",
+  "author": "tetherball88",
+  "tags": [
+    "Awww",
+    "Dialogue",
+    "Immersion",
+    "Roleplay",
+    "Romance",
+    "Affection",
+    "Followers",
+    "NPC Behavior",
+    "Headpats",
+    "Hugs",
+    "Kisses"
+  ],
+  "nsfw": false,
+  "icon": "dialogue",
+  "mods": [
+    {
+      "name": "Awww.esp",
+      "file": "awww.esp",
+      "required": true
+    }
+  ],
+  "image": "cover.png",
+  "external_url": "https://github.com/tetherball88/awww-for-skyrimnet/releases/latest",
+  "version": "1.0.1",
+  "changelog": "Initial release"
+}
