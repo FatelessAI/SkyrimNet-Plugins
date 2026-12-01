@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T23:17:50.301Z",
-  "stats_as_of": "2026-12-01T23:17:24.606Z",
+  "generated_at": "2026-12-01T23:18:44.389Z",
+  "stats_as_of": "2026-12-01T23:18:44.254Z",
   "plugins": [
     {
       "id": "plugins/deadohiosky/kinship",
@@ -6678,7 +6678,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2925,
+        "downloads": 2926,
         "endorsements": 2
       }
     },
@@ -6768,7 +6768,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 104,
+        "downloads": 105,
         "endorsements": 0
       }
     },
