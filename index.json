@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T05:11:31.670Z",
-  "stats_as_of": "2026-12-03T05:11:31.563Z",
+  "generated_at": "2026-12-03T05:18:40.739Z",
+  "stats_as_of": "2026-12-03T05:18:40.596Z",
   "plugins": [
     {
       "id": "plugins/tetherball88/body-language",
@@ -87,7 +87,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 393,
+        "downloads": 394,
         "endorsements": 0
       }
     },
@@ -252,7 +252,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 284,
+        "downloads": 285,
         "endorsements": 1
       }
     },
@@ -728,7 +728,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 450,
+        "downloads": 451,
         "endorsements": 6
       }
     },
@@ -1208,7 +1208,7 @@
         "height": 768
       },
       "stats": {
-        "downloads": 293,
+        "downloads": 294,
         "endorsements": 1
       }
     },
@@ -3702,7 +3702,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 217,
+        "downloads": 218,
         "endorsements": 4
       }
     },
@@ -5494,7 +5494,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 251,
+        "downloads": 252,
         "endorsements": 5
       }
     },
