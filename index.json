@@ -1,8 +1,109 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T11:18:40.302Z",
-  "stats_as_of": "2026-12-03T11:18:40.199Z",
+  "generated_at": "2026-12-03T11:58:21.002Z",
+  "stats_as_of": "2026-12-03T11:58:20.943Z",
   "plugins": [
+    {
+      "id": "plugins/deadohiosky/kinship",
+      "plugin_id": "deadohiosky.kinship",
+      "type": "listing",
+      "title": "Kinship",
+      "tagline": "Have unlimited children and make SkyrimNet aware of them and their familial relationships",
+      "author": "deadohiosky",
+      "tags": [
+        "children",
+        "family",
+        "bloodline"
+      ],
+      "nsfw": false,
+      "icon": "characters",
+      "mods": [
+        {
+          "name": "Fertility Mode.esm",
+          "file": "fertility mode.esm",
+          "required": true
+        }
+      ],
+      "first_published": "2026-09-19T12:22:14Z",
+      "last_updated": "2026-12-03T11:57:37Z",
+      "version": "1.12.0",
+      "history": [
+        {
+          "version": "1.12.0",
+          "commit": "7d607275b0192bd01f742402c7facb7ce1faca70",
+          "date": "2026-12-03T11:57:37Z",
+          "changelog": "- Your child's other family knows them: grandparents, great-grandparents, aunts, uncles and cousins through their other parent, as far as the game's own family records go.\n- Adopted children grow up too: a child taken in through Kinship's panel or hotkey gets a grown body at adult like any other child.\n- Hearthfire's children stay children, since Hearthfire's family life is built around them; their bio still treats them as grown at adult.\n- A child another quest is still using grows up once that quest lets them go."
+        },
+        {
+          "version": "1.11.0",
+          "commit": "6c9f2b3dc4761643a2d0d2bd4a0061ec462ebda5",
+          "date": "2026-12-01T23:17:06Z",
+          "changelog": "- Your children grow up: a child who reaches adult gets a real adult body, with nothing to press.\n- They still look like themselves: their own eyes, hair color and skin tone, their parents' race and build, a young face, and hair from your hair mods.\n- They remember being a kid on SkyrimNet 1.3.1 or newer: memories, diary and bio carry over, and the bio is rewritten to say they've grown up.\n- Where a grown child lives is up to you: Kinship stops sending them home, so give them a home or take them along through SeverActions.\n- Loading an older save no longer confuses Kinship: every save keeps its own copy of the records, and loading it puts that copy back.\n- Who grows up: Fertility Mode children still at home and children Kinship gave a body. Ones Fertility Mode sent to train or gave to a Hearthfire house stay Fertility Mode's, and Beeing Female children grow up its way.\n- Adopted children don't get a new body yet: they still age through the stages and their bio treats them as grown, but they keep the body they have.\n- The SKSE plugin is now required. It's in the archive as before: install over the top and restart the game fully."
+        },
+        {
+          "version": "1.10.0",
+          "commit": "b1c7d9878d4311a3b9c39cec80df2b8ce5fd15dc",
+          "date": "2026-10-28T10:22:23Z",
+          "changelog": "A fix for Life Stages on a new game, plus Kinship can now share family information with other SKSE plugins: which children are the player's, and who their parents are. Nothing changes in play. This is groundwork for an upcoming feature in the Relationships plugin."
+        },
+        {
+          "version": "1.9.9",
+          "commit": "808366628e194fe3b5bb67622e8d71a86612a579",
+          "date": "2026-10-16T21:04:51Z",
+          "changelog": "Updated to support AE 1.7.104. Older versions still work. Nothing in your save needs resetting."
+        },
+        {
+          "version": "1.9.8",
+          "commit": "319c2bc45f31b27e3bb7e460ce0514ecf5129733",
+          "date": "2026-10-05T12:50:07Z",
+          "changelog": "Kinship now protects your children's homes if SeverActions loses them. Kinship shows each child's home by asking SeverActions, which is where most homes are kept if you have that plugin. If SeverActions ever loses its saved homes, Kinship used to faithfully copy the blanks, so the panel showed most of your children with no home at all.\n\nThe case that prompted this was downgrading SeverActions to a pre-4.x version mid-playthrough. A newer version saves its data in a format an older version cannot read, so going back and then forward again can lose every home and companion SeverActions had. Avoid downgrading SeverActions from 4.x to 3.x on a save you care about."
+        },
+        {
+          "version": "1.9.7",
+          "commit": "c9680220e0f57bfa8a745bdbf3dee1bad86d3100",
+          "date": "2026-10-02T18:10:54Z",
+          "changelog": "Fix for a Skyrim VR crash. Release 1.9.6 is equivalent for non-VR users."
+        },
+        {
+          "version": "1.9.6",
+          "commit": "c86cd3f08088b5524340851e435b26698e85273a",
+          "date": "2026-09-28T13:59:51Z",
+          "changelog": "A bugfix release. Kinship was quietly losing some of what Fertility Mode told it, and filling your script log with errors every in-game hour."
+        },
+        {
+          "version": "1.9.5",
+          "commit": "a74a1163297dc7bb41a9230eb140779195047258",
+          "date": "2026-09-27T09:45:48Z",
+          "changelog": "A couple of relatively minor bug fixes, including an edge case where the father is sometimes not written to the child record at birth even though Kinship knew who the father was."
+        },
+        {
+          "version": "1.9.4",
+          "commit": "2a111d61f697705542c979f7d5dc96fe657d4dab",
+          "date": "2026-09-20T19:04:11Z"
+        },
+        {
+          "version": "1.9.3",
+          "commit": "31efbda09c1641469b20b70f814d6e94affc7756",
+          "date": "2026-09-19T12:22:14Z"
+        }
+      ],
+      "external_url": "https://github.com/deadohiosky48/SkyrimNet-Kinship",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "2406abb911929131463f084d04b5fdc0d105ca36",
+        "commit": "a74a1163297dc7bb41a9230eb140779195047258",
+        "width": 1664,
+        "height": 928
+      },
+      "stats": {
+        "downloads": 206,
+        "endorsements": 2
+      }
+    },
     {
       "id": "plugins/tetherball88/body-language",
       "plugin_id": "tetherball88.body-language",
@@ -523,95 +624,6 @@
       "stats": {
         "downloads": 58,
         "endorsements": 1
-      }
-    },
-    {
-      "id": "plugins/deadohiosky/kinship",
-      "plugin_id": "deadohiosky.kinship",
-      "type": "listing",
-      "title": "Kinship",
-      "tagline": "Have unlimited children and make SkyrimNet aware of them and their familial relationships",
-      "author": "deadohiosky",
-      "tags": [
-        "children",
-        "family",
-        "bloodline"
-      ],
-      "nsfw": false,
-      "icon": "characters",
-      "mods": [],
-      "first_published": "2026-09-19T12:22:14Z",
-      "last_updated": "2026-12-01T23:17:06Z",
-      "version": "1.11.0",
-      "history": [
-        {
-          "version": "1.11.0",
-          "commit": "6c9f2b3dc4761643a2d0d2bd4a0061ec462ebda5",
-          "date": "2026-12-01T23:17:06Z",
-          "changelog": "- Your children grow up: a child who reaches adult gets a real adult body, with nothing to press.\n- They still look like themselves: their own eyes, hair color and skin tone, their parents' race and build, a young face, and hair from your hair mods.\n- They remember being a kid on SkyrimNet 1.3.1 or newer: memories, diary and bio carry over, and the bio is rewritten to say they've grown up.\n- Where a grown child lives is up to you: Kinship stops sending them home, so give them a home or take them along through SeverActions.\n- Loading an older save no longer confuses Kinship: every save keeps its own copy of the records, and loading it puts that copy back.\n- Who grows up: Fertility Mode children still at home and children Kinship gave a body. Ones Fertility Mode sent to train or gave to a Hearthfire house stay Fertility Mode's, and Beeing Female children grow up its way.\n- Adopted children don't get a new body yet: they still age through the stages and their bio treats them as grown, but they keep the body they have.\n- The SKSE plugin is now required. It's in the archive as before: install over the top and restart the game fully."
-        },
-        {
-          "version": "1.10.0",
-          "commit": "b1c7d9878d4311a3b9c39cec80df2b8ce5fd15dc",
-          "date": "2026-10-28T10:22:23Z",
-          "changelog": "A fix for Life Stages on a new game, plus Kinship can now share family information with other SKSE plugins: which children are the player's, and who their parents are. Nothing changes in play. This is groundwork for an upcoming feature in the Relationships plugin."
-        },
-        {
-          "version": "1.9.9",
-          "commit": "808366628e194fe3b5bb67622e8d71a86612a579",
-          "date": "2026-10-16T21:04:51Z",
-          "changelog": "Updated to support AE 1.7.104. Older versions still work. Nothing in your save needs resetting."
-        },
-        {
-          "version": "1.9.8",
-          "commit": "319c2bc45f31b27e3bb7e460ce0514ecf5129733",
-          "date": "2026-10-05T12:50:07Z",
-          "changelog": "Kinship now protects your children's homes if SeverActions loses them. Kinship shows each child's home by asking SeverActions, which is where most homes are kept if you have that plugin. If SeverActions ever loses its saved homes, Kinship used to faithfully copy the blanks, so the panel showed most of your children with no home at all.\n\nThe case that prompted this was downgrading SeverActions to a pre-4.x version mid-playthrough. A newer version saves its data in a format an older version cannot read, so going back and then forward again can lose every home and companion SeverActions had. Avoid downgrading SeverActions from 4.x to 3.x on a save you care about."
-        },
-        {
-          "version": "1.9.7",
-          "commit": "c9680220e0f57bfa8a745bdbf3dee1bad86d3100",
-          "date": "2026-10-02T18:10:54Z",
-          "changelog": "Fix for a Skyrim VR crash. Release 1.9.6 is equivalent for non-VR users."
-        },
-        {
-          "version": "1.9.6",
-          "commit": "c86cd3f08088b5524340851e435b26698e85273a",
-          "date": "2026-09-28T13:59:51Z",
-          "changelog": "A bugfix release. Kinship was quietly losing some of what Fertility Mode told it, and filling your script log with errors every in-game hour."
-        },
-        {
-          "version": "1.9.5",
-          "commit": "a74a1163297dc7bb41a9230eb140779195047258",
-          "date": "2026-09-27T09:45:48Z",
-          "changelog": "A couple of relatively minor bug fixes, including an edge case where the father is sometimes not written to the child record at birth even though Kinship knew who the father was."
-        },
-        {
-          "version": "1.9.4",
-          "commit": "2a111d61f697705542c979f7d5dc96fe657d4dab",
-          "date": "2026-09-20T19:04:11Z"
-        },
-        {
-          "version": "1.9.3",
-          "commit": "31efbda09c1641469b20b70f814d6e94affc7756",
-          "date": "2026-09-19T12:22:14Z"
-        }
-      ],
-      "external_url": "https://github.com/deadohiosky48/SkyrimNet-Kinship",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.png",
-        "sha": "2406abb911929131463f084d04b5fdc0d105ca36",
-        "commit": "a74a1163297dc7bb41a9230eb140779195047258",
-        "width": 1664,
-        "height": 928
-      },
-      "stats": {
-        "downloads": 206,
-        "endorsements": 2
       }
     },
     {
@@ -3649,7 +3661,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 321,
+        "downloads": 322,
         "endorsements": 0
       }
     },
@@ -5438,7 +5450,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 298,
+        "downloads": 299,
         "endorsements": 4
       }
     },
@@ -7063,7 +7075,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3301,
+        "downloads": 3302,
         "endorsements": 0
       }
     },
@@ -7333,7 +7345,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1286,
+        "downloads": 1288,
         "endorsements": 1
       }
     },
