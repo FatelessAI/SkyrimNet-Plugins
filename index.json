@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T12:01:06.082Z",
-  "stats_as_of": "2026-12-03T11:59:31.029Z",
+  "generated_at": "2026-12-03T12:18:35.681Z",
+  "stats_as_of": "2026-12-03T12:18:35.570Z",
   "plugins": [
     {
       "id": "plugins/deadohiosky/relationships",
@@ -132,7 +132,7 @@
         "height": 864
       },
       "stats": {
-        "downloads": 637,
+        "downloads": 638,
         "endorsements": 10
       }
     },
@@ -321,7 +321,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 399,
+        "downloads": 400,
         "endorsements": 0
       }
     },
@@ -625,7 +625,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 762,
+        "downloads": 764,
         "endorsements": 12
       }
     },
@@ -2585,7 +2585,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1660,
+        "downloads": 1661,
         "endorsements": 49
       }
     },
@@ -3434,7 +3434,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 37,
+        "downloads": 38,
         "endorsements": 1
       }
     },
@@ -4723,7 +4723,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1396,
+        "downloads": 1397,
         "endorsements": 2
       }
     },
@@ -6025,7 +6025,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1204,
+        "downloads": 1205,
         "endorsements": 5
       }
     },
@@ -8791,7 +8791,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2119,
+        "downloads": 2120,
         "endorsements": 2
       }
     },
@@ -11146,7 +11146,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2893,
+        "downloads": 2894,
         "endorsements": 5
       }
     },
