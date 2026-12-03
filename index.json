@@ -1,8 +1,173 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T03:18:46.940Z",
-  "stats_as_of": "2026-12-03T03:18:46.813Z",
+  "generated_at": "2026-12-03T03:29:43.289Z",
+  "stats_as_of": "2026-12-03T03:29:43.212Z",
   "plugins": [
+    {
+      "id": "plugins/7regalrascal7/delectatio-et-dominium",
+      "plugin_id": "7regalrascal7.delectatio-et-dominium",
+      "type": "listing",
+      "title": "Delectatio et Dominium",
+      "tagline": "Bedroom drama for SkyrimNet: NPCs who flirt, grab, fight, pose, mark, rob and spare you, because the AI decided they would. Modular, for SexLab and OStim.",
+      "author": "7regalrascal7",
+      "tags": [
+        "SexLab",
+        "OStim",
+        "Fill Her Up",
+        "GS Pose",
+        "Baka",
+        "SlaveTats",
+        "Defeat",
+        "Interactions"
+      ],
+      "nsfw": true,
+      "icon": "heart",
+      "mods": [
+        {
+          "name": "SexLab.esm",
+          "file": "sexlab.esm",
+          "required": false
+        },
+        {
+          "name": "OStim.esp",
+          "file": "ostim.esp",
+          "required": false
+        },
+        {
+          "name": "sr_FillHerUp.esp",
+          "file": "sr_fillherup.esp",
+          "required": false
+        },
+        {
+          "name": "SlaveTats.esp",
+          "file": "slavetats.esp",
+          "required": false
+        },
+        {
+          "name": "_GSPoses.esp",
+          "file": "_gsposes.esp",
+          "required": false
+        },
+        {
+          "name": "OCum.esp",
+          "file": "ocum.esp",
+          "required": false
+        },
+        {
+          "name": "SkyrimNet_SexLab.esp",
+          "file": "skyrimnet_sexlab.esp",
+          "required": false
+        },
+        {
+          "name": "TT_OStimNet.esp",
+          "file": "tt_ostimnet.esp",
+          "required": false
+        },
+        {
+          "name": "EmoTears4NPCs.esp",
+          "file": "emotears4npcs.esp",
+          "required": false
+        },
+        {
+          "name": "EmoTearsSpells.esp",
+          "file": "emotearsspells.esp",
+          "required": false
+        }
+      ],
+      "first_published": "2026-10-27T00:49:15Z",
+      "last_updated": "2026-12-03T03:28:54Z",
+      "version": "0.6.3",
+      "history": [
+        {
+          "version": "0.6.3",
+          "commit": "7a0067c2275c459e74c130089ebbfc350e22d612",
+          "date": "2026-12-03T03:28:54Z",
+          "changelog": "**0.6.3 - Back on Your Feet.** DeD Downed is now **DeD Defeat** (names only; saves and settings carry over). This replaces the 0.6.0 listing: 0.6.1, 0.6.2 and 0.6.3 are all included.\n\n- **Persistent pacification fixed:** enemies and companions fight again after a defeat; saves already affected are cleaned up at load.\n- **Free camera while down:** TFC and photo modes work while you lie beaten. DeD's own camera turning is now optional (off by default), so it leaves your camera mods alone.\n- **Hold Jump for 10 seconds to break free;** Panic Reset ends an encounter cleanly.\n- **The winners stay and watch** you and your downed companions; the fade waits for every scene to end; encounter scenes can run quicker; the robbery report is a readable list.\n- **Baka downs** (a lost struggle) keep your health.\n- **One defeat mod at a time:** with SexLab Defeat, ODefeat or Naked Defeat installed, DeD Defeat stands aside and tells you why.\n- **Also since 0.6.0:** crawling and looking around while down, the struggle, spoken lines from the winners, the robbery report and a thief quest, the Defeats history page, a faster DeD menu, and Cum v2 / Fill Her Up / SlaveTats fixes.\n\nUpgrading: install into a fresh mod folder in place of the old one. Please send `DeDDowned.log`, `DeDService.log` and `Papyrus.0.log` with any bug report."
+        },
+        {
+          "version": "0.6.0",
+          "commit": "12933b94ecffe0f7a08d83240eac0704cf0dd688",
+          "date": "2026-11-26T16:17:38Z",
+          "changelog": "**0.6.0 - Beaten, Not Dead.** DeD Downed replaces Acheron: losing a fight downs you instead of killing you, and the winners decide what happens next (robbery, threats, a scene, or worse), weighted by your settings. Companions can heal you, help you up or take advantage; beaten enemies can be talked into standing down; restraints, and a Wounded effect until you sleep.\n\nAlso includes 0.5.0: one combined DeD menu on Magelight UI (PrismaUI is no longer needed), a tattoo and makeup overhaul with live preview and descriptions the AI can read, scene hand-off to SkyrimNet-SexLab Integration and OStimNet, and spanking during scenes.\n\nUpgrading from 0.4.x: install into a new mod folder and untick SkyrimNet_AcheronIntegration.esp; keep Acheron switched off in its MCM, or remove it after Prepare to Remove Acheron in the DeD MCM."
+        },
+        {
+          "version": "0.4.0",
+          "commit": "687d0105f99302460258df9d8336b0d7946395fd",
+          "date": "2026-11-12T02:23:53Z",
+          "changelog": "Delectatio et Dominium 0.4.0\n\nNarrative Selection — the headline. Every ambient mode now casts its own scenes: one LLM call picks who acts, what they do, to whom, and why — from live context (bios, arousal, memories, recent events), not dice. And the \"why\" ships in the cue itself: \"that display of strength is the first thing in this cursed room worth wanting.\" Toggle per module if you prefer plain cues.\n\nReaction lanes everywhere — direct narration / NPC thought / player speech / player thought, unified across GS poses and Baka actions, one lane per event in rotation, with a guaranteed acknowledgment floor so no pose happens unseen.\n\nTriggers that say what happened — rich cue descriptions now flow directly into trigger text (live-proven {{ event_data }} channel). No more \"something happened, react.\"\n\nArousal doctrine completed — the last mechanical banding retired. All reaction registers render as suggestions beside actual arousal facts; the LLM picks what fits the person and the moment.\n\nHonest cadence — clocks arm at dispatch, not fire; missed LLM answers no longer burn cadence slots; fast modes auto-lean their prompts to stay affordable. 60s default.\n\nThe Acheron fix — the follower soft-lock is dead at its roots: Acheron rescues work on NPCs, Prisma HelpUp always releases, and standing over downed companions post-combat extends their wait by one minute, not forever.\n\nSofter feet — EmoTears4NPCs is now a true soft dependency (it was never actually used). One hidden load-order constraint gone.\n\nThe theme: every \"broken system\" this cycle was a too-literal gatekeeper, while the model's answers kept being the healthiest layer. 0.4.0 stops second-guessing the model — complete information, honest timing, gates that check spelling. The mod now speaks in complete sentences."
+        },
+        {
+          "version": "0.3.0",
+          "commit": "5b64db3fe63da5453bbdb5638b302c28011e18e4",
+          "date": "2026-10-27T00:49:15Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://github.com/regalrascal/Delectatio-et-Dominium/releases/tag/v0.6.3",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "aff62b481b43251fbe1d895cf99cbaebeae704ce",
+        "commit": "5b64db3fe63da5453bbdb5638b302c28011e18e4",
+        "width": 1352,
+        "height": 760
+      },
+      "stats": {
+        "downloads": 441,
+        "endorsements": 0
+      }
+    },
+    {
+      "id": "plugins/potoftea/paired-animations",
+      "plugin_id": "potoftea.paired-animations",
+      "type": "listing",
+      "title": "Paired Animations",
+      "tagline": "SkyrimNet actions that let characters act on each other physically, with a real two-actor animation playing for it.",
+      "author": "potoftea",
+      "tags": [
+        "Vampire",
+        "actions"
+      ],
+      "nsfw": false,
+      "icon": "ai",
+      "mods": [],
+      "first_published": "2026-10-03T16:35:38Z",
+      "last_updated": "2026-12-03T03:28:50Z",
+      "version": "0.0.4",
+      "history": [
+        {
+          "version": "0.0.4",
+          "commit": "18c9a738580985c954515013c5eb8c4fbfc24bdc",
+          "date": "2026-12-03T03:28:50Z",
+          "changelog": "Fixes the clash with SkyrimNet 1.2.0's built-in vampire_feed event. This mod's feed events are now spa_vampire_feed and spa_vampire_feed_failed, so they no longer override the built-in schema."
+        },
+        {
+          "version": "0.0.3",
+          "commit": "a7cfb9a7625c9211b511149eb0ac610d67d0ed6f",
+          "date": "2026-10-03T16:35:38Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://github.com/blackpotoftea/SkyrimNet_PairedAnimations/releases/download/beta-release-0.4/SkyrimNet_PairedAnimations.zip",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "7979bf9bc7b02c765f6e727e3b70245ec8e99dcd",
+        "commit": "a7cfb9a7625c9211b511149eb0ac610d67d0ed6f",
+        "width": 1920,
+        "height": 1080
+      },
+      "stats": {
+        "downloads": 283,
+        "endorsements": 1
+      }
+    },
     {
       "id": "plugins/tetherball88/ostimnet",
       "plugin_id": "tetherball88.ostimnet",
@@ -1675,122 +1840,6 @@
       },
       "stats": {
         "downloads": 29,
-        "endorsements": 0
-      }
-    },
-    {
-      "id": "plugins/7regalrascal7/delectatio-et-dominium",
-      "plugin_id": "7regalrascal7.delectatio-et-dominium",
-      "type": "listing",
-      "title": "Delectatio et Dominium",
-      "tagline": "Bedroom drama for SkyrimNet: NPCs who flirt, grab, fight, pose, mark, rob and spare you, because the AI decided they would. Modular, for SexLab and OStim.",
-      "author": "7regalrascal7",
-      "tags": [
-        "SexLab",
-        "OStim",
-        "Fill Her Up",
-        "GS Pose",
-        "Baka",
-        "SlaveTats",
-        "Defeat",
-        "Interactions"
-      ],
-      "nsfw": true,
-      "icon": "heart",
-      "mods": [
-        {
-          "name": "SexLab.esm",
-          "file": "sexlab.esm",
-          "required": false
-        },
-        {
-          "name": "OStim.esp",
-          "file": "ostim.esp",
-          "required": false
-        },
-        {
-          "name": "sr_FillHerUp.esp",
-          "file": "sr_fillherup.esp",
-          "required": false
-        },
-        {
-          "name": "SexLabDefeat.esp",
-          "file": "sexlabdefeat.esp",
-          "required": false
-        },
-        {
-          "name": "SlaveTats.esp",
-          "file": "slavetats.esp",
-          "required": false
-        },
-        {
-          "name": "_GSPoses.esp",
-          "file": "_gsposes.esp",
-          "required": false
-        },
-        {
-          "name": "OCum.esp",
-          "file": "ocum.esp",
-          "required": false
-        },
-        {
-          "name": "SkyrimNet_SexLab.esp",
-          "file": "skyrimnet_sexlab.esp",
-          "required": false
-        },
-        {
-          "name": "TT_OStimNet.esp",
-          "file": "tt_ostimnet.esp",
-          "required": false
-        },
-        {
-          "name": "EmoTears4NPCs.esp",
-          "file": "emotears4npcs.esp",
-          "required": false
-        },
-        {
-          "name": "EmoTearsSpells.esp",
-          "file": "emotearsspells.esp",
-          "required": false
-        }
-      ],
-      "first_published": "2026-10-27T00:49:15Z",
-      "last_updated": "2026-11-26T16:17:38Z",
-      "version": "0.6.0",
-      "history": [
-        {
-          "version": "0.6.0",
-          "commit": "12933b94ecffe0f7a08d83240eac0704cf0dd688",
-          "date": "2026-11-26T16:17:38Z",
-          "changelog": "**0.6.0 - Beaten, Not Dead.** DeD Downed replaces Acheron: losing a fight downs you instead of killing you, and the winners decide what happens next (robbery, threats, a scene, or worse), weighted by your settings. Companions can heal you, help you up or take advantage; beaten enemies can be talked into standing down; restraints, and a Wounded effect until you sleep.\n\nAlso includes 0.5.0: one combined DeD menu on Magelight UI (PrismaUI is no longer needed), a tattoo and makeup overhaul with live preview and descriptions the AI can read, scene hand-off to SkyrimNet-SexLab Integration and OStimNet, and spanking during scenes.\n\nUpgrading from 0.4.x: install into a new mod folder and untick SkyrimNet_AcheronIntegration.esp; keep Acheron switched off in its MCM, or remove it after Prepare to Remove Acheron in the DeD MCM."
-        },
-        {
-          "version": "0.4.0",
-          "commit": "687d0105f99302460258df9d8336b0d7946395fd",
-          "date": "2026-11-12T02:23:53Z",
-          "changelog": "Delectatio et Dominium 0.4.0\n\nNarrative Selection — the headline. Every ambient mode now casts its own scenes: one LLM call picks who acts, what they do, to whom, and why — from live context (bios, arousal, memories, recent events), not dice. And the \"why\" ships in the cue itself: \"that display of strength is the first thing in this cursed room worth wanting.\" Toggle per module if you prefer plain cues.\n\nReaction lanes everywhere — direct narration / NPC thought / player speech / player thought, unified across GS poses and Baka actions, one lane per event in rotation, with a guaranteed acknowledgment floor so no pose happens unseen.\n\nTriggers that say what happened — rich cue descriptions now flow directly into trigger text (live-proven {{ event_data }} channel). No more \"something happened, react.\"\n\nArousal doctrine completed — the last mechanical banding retired. All reaction registers render as suggestions beside actual arousal facts; the LLM picks what fits the person and the moment.\n\nHonest cadence — clocks arm at dispatch, not fire; missed LLM answers no longer burn cadence slots; fast modes auto-lean their prompts to stay affordable. 60s default.\n\nThe Acheron fix — the follower soft-lock is dead at its roots: Acheron rescues work on NPCs, Prisma HelpUp always releases, and standing over downed companions post-combat extends their wait by one minute, not forever.\n\nSofter feet — EmoTears4NPCs is now a true soft dependency (it was never actually used). One hidden load-order constraint gone.\n\nThe theme: every \"broken system\" this cycle was a too-literal gatekeeper, while the model's answers kept being the healthiest layer. 0.4.0 stops second-guessing the model — complete information, honest timing, gates that check spelling. The mod now speaks in complete sentences."
-        },
-        {
-          "version": "0.3.0",
-          "commit": "5b64db3fe63da5453bbdb5638b302c28011e18e4",
-          "date": "2026-10-27T00:49:15Z",
-          "changelog": "Initial release"
-        }
-      ],
-      "external_url": "https://github.com/regalrascal/Delectatio-et-Dominium/releases/tag/v0.6.0",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.png",
-        "sha": "aff62b481b43251fbe1d895cf99cbaebeae704ce",
-        "commit": "5b64db3fe63da5453bbdb5638b302c28011e18e4",
-        "width": 1352,
-        "height": 760
-      },
-      "stats": {
-        "downloads": 441,
         "endorsements": 0
       }
     },
@@ -6069,48 +6118,6 @@
       }
     },
     {
-      "id": "plugins/potoftea/paired-animations",
-      "plugin_id": "potoftea.paired-animations",
-      "type": "listing",
-      "title": "Paired Animations",
-      "tagline": "SkyrimNet actions that let characters act on each other physically, with a real two-actor animation playing for it.",
-      "author": "potoftea",
-      "tags": [
-        "Vampire",
-        "actions"
-      ],
-      "nsfw": false,
-      "icon": "ai",
-      "mods": [],
-      "first_published": "2026-10-03T16:35:38Z",
-      "last_updated": "2026-10-03T16:35:38Z",
-      "version": "0.0.3",
-      "history": [
-        {
-          "version": "0.0.3",
-          "commit": "a7cfb9a7625c9211b511149eb0ac610d67d0ed6f",
-          "date": "2026-10-03T16:35:38Z",
-          "changelog": "Initial release"
-        }
-      ],
-      "external_url": "https://github.com/blackpotoftea/SkyrimNet_PairedAnimations/releases/download/beta-release-0.3/SkyrimNet_PairedAnimations.zip",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.png",
-        "sha": "7979bf9bc7b02c765f6e727e3b70245ec8e99dcd",
-        "commit": "a7cfb9a7625c9211b511149eb0ac610d67d0ed6f",
-        "width": 1920,
-        "height": 1080
-      },
-      "stats": {
-        "downloads": 283,
-        "endorsements": 1
-      }
-    },
-    {
       "id": "plugins/pdusen/knowledge-pack-for-ultimate-college-of-winterhold-more",
       "plugin_id": "pdusen.knowledge-pack-for-ultimate-college-of-winterhold-more",
       "type": "bundle",
@@ -6690,7 +6697,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2983,
+        "downloads": 2984,
         "endorsements": 2
       }
     },
@@ -6825,7 +6832,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5432,
+        "downloads": 5434,
         "endorsements": 6
       }
     },
@@ -7815,7 +7822,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2723,
+        "downloads": 2724,
         "endorsements": 2
       }
     },
@@ -8175,7 +8182,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2034,
+        "downloads": 2035,
         "endorsements": 1
       }
     },
@@ -8535,7 +8542,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3132,
+        "downloads": 3134,
         "endorsements": 4
       }
     },
@@ -8580,7 +8587,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 636,
+        "downloads": 637,
         "endorsements": 0
       }
     },
@@ -10980,7 +10987,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1520,
+        "downloads": 1521,
         "endorsements": 0
       }
     },
@@ -11115,7 +11122,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2883,
+        "downloads": 2884,
         "endorsements": 5
       }
     },
@@ -11205,7 +11212,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3631,
+        "downloads": 3633,
         "endorsements": 2
       }
     },
@@ -12510,7 +12517,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3071,
+        "downloads": 3072,
         "endorsements": 2
       }
     },
@@ -12870,7 +12877,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 52,
+        "downloads": 53,
         "endorsements": 0
       }
     },
@@ -15120,7 +15127,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1674,
+        "downloads": 1675,
         "endorsements": 2
       }
     },
@@ -15165,7 +15172,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 403,
+        "downloads": 404,
         "endorsements": 0
       }
     },
