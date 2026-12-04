@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T22:34:45.683Z",
-  "stats_as_of": "2026-12-04T22:34:45.558Z",
+  "generated_at": "2026-12-04T22:35:32.904Z",
+  "stats_as_of": "2026-12-04T22:35:32.797Z",
   "plugins": [
     {
       "id": "plugins/sixteenth/political-engine",
@@ -4517,7 +4517,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 531,
+        "downloads": 532,
         "endorsements": 5
       }
     },
