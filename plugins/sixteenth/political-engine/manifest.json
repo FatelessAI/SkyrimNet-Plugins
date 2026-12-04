@@ -3,7 +3,7 @@
   "type": "listing",
   "title": "Political Engine",
   "tagline": "AI-driven politics",
-  "description": "Political Engine 0.8.0 - Experimental release\nAI-driven political correspondence, diplomacy and warfare for SkyrimNet. Exchange letters with jarls, negotiate trade and peace, command troops, and manage territories, resources and buildings through an interactive campaign map.\n\nContinuation of Political Letters: legacy plugin names are preserved for save compatibility. Back up your save before updating.",
+  "description": "Political Engine 0.8.1 - Experimental release\nAI-driven political correspondence, diplomacy and warfare for SkyrimNet. Exchange letters with jarls, negotiate trade and peace, command troops, and manage territories, resources and buildings through an interactive campaign map.\n\nContinuation of Political Letters: legacy plugin names are preserved for save compatibility. Back up your save before updating.",
   "author": "sixteenth",
   "tags": [],
   "nsfw": false,
@@ -16,5 +16,5 @@
   "image": "cover.png",
   "external_url": "https://github.com/L-Sixteenth/Political-Engine-Releases/releases",
   "version": "0.8.0",
-  "changelog": "### Political Engine 0.8.0 expands Skyrim's political campaign with autonomous NPC wars, ruler-to-ruler correspondence, war coalitions, and gold or resource aid. Realms can recruit, prepare for war, negotiate peace, and establish new governments after conquest.\n\nThe update also adds food and army upkeep, configurable turn points, improved campaign maps, persistent troop camps, and political context for soldiers speaking through SkyrimNet. Optional Intel Engine integration adds an event journal, map markers, and experimental scene requests.\n\nAvailable for **Skyrim SE/AE and VR**, with **PrismaUI or Magelight** and **English or Russian** localization. The release includes an updated developer SDK and a full changelog since 0.7.0.\n\nFull list of changes you can find on GitHub."
+  "changelog": "### Political Engine 0.8.1 expands Skyrim’s political campaign \n\nOptional Civil War system and reworked strategic turns. The Legion and Stormcloaks have their own armies and treasuries, holds can negotiate a change of allegiance, and captured capitals can install their vanilla successors. Players can join battles, autoresolve them, or let the war play out on the map while staying neutral.\n\nThe update also improves ruler correspondence, trade confirmations, and delegation reports. With **Physical Letters** installed, an optional setting lets the postal owl send already-written letters for free.\n\nAvailable for **Skyrim SE/AE and VR**, with **PrismaUI or MageLight** and **English, Russian, or German** localization. The release includes an updated developer SDK.\n\nThe full list of changes since **0.8.1** is available on GitHub."
 }
