@@ -1,0 +1,24 @@
+{
+  "id": "caramuru.summoning-sickness-follower-teleport-reactions",
+  "type": "listing",
+  "title": "Summoning Sickness - Follower Teleport Reactions",
+  "tagline": "Summoned and teleported NPCs react with sickness, animations, damage, and dynamic SkyrimNet dialogue.",
+  "description": "Summoning Sickness makes magically summoned or teleported NPCs react to the experience instead of appearing as if nothing happened. Eligible NPCs may complain, stagger, look weak, sit down, lose Health and Magicka, and comment again as they recover.\n\nIt detects close-range summons while protecting ordinary follower catch-up, door transitions, and cell changes from false positives. SkyrimNet provides dynamic contextual dialogue, while SeverActions integration respects managed schedules and busy states.\n\nRequires SKSE64 and Address Library. The archive contains a lightweight SKSE DLL, configuration file, and documentation; no ESP or ESL plugin is required.",
+  "author": "caramuru",
+  "tags": [
+    "immersion",
+    "summoning",
+    "teleportation",
+    "followers",
+    "reactions",
+    "SkyrimNet",
+    "SeverActions"
+  ],
+  "nsfw": false,
+  "icon": "heart",
+  "mods": [],
+  "image": "cover.png",
+  "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/200984",
+  "version": "1.0.5",
+  "changelog": "Distinguished deliberate close-range follower summons from ordinary catch-up teleports; added SeverActions summon-state support, movement locking and AI restoration; fixed summoned non-followers walking away and transient states blocking animations; added diagnostic animation logging."
+}
