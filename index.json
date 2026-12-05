@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T00:18:32.067Z",
-  "stats_as_of": "2026-12-05T00:15:27.558Z",
+  "generated_at": "2026-12-05T01:18:35.119Z",
+  "stats_as_of": "2026-12-05T01:18:35.021Z",
   "plugins": [
     {
       "id": "plugins/sixteenth/political-engine",
@@ -397,7 +397,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 428,
+        "downloads": 429,
         "endorsements": 0
       }
     },
@@ -2148,7 +2148,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 36,
+        "downloads": 37,
         "endorsements": 0
       }
     },
@@ -2350,7 +2350,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 903,
+        "downloads": 904,
         "endorsements": 14
       }
     },
@@ -2661,7 +2661,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1690,
+        "downloads": 1691,
         "endorsements": 50
       }
     },
@@ -4723,7 +4723,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1428,
+        "downloads": 1429,
         "endorsements": 2
       }
     },
@@ -6025,7 +6025,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1225,
+        "downloads": 1226,
         "endorsements": 5
       }
     },
@@ -7081,7 +7081,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3386,
+        "downloads": 3387,
         "endorsements": 0
       }
     },
@@ -7846,7 +7846,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2782,
+        "downloads": 2783,
         "endorsements": 2
       }
     },
@@ -8566,7 +8566,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3205,
+        "downloads": 3206,
         "endorsements": 4
       }
     },
@@ -11146,7 +11146,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2945,
+        "downloads": 2946,
         "endorsements": 6
       }
     },
@@ -13081,7 +13081,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2191,
+        "downloads": 2192,
         "endorsements": 0
       }
     },
@@ -14881,7 +14881,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1282,
+        "downloads": 1283,
         "endorsements": 0
       }
     },
