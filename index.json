@@ -1,8 +1,100 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T08:18:36.330Z",
-  "stats_as_of": "2026-12-05T08:18:36.216Z",
+  "generated_at": "2026-12-05T08:28:35.028Z",
+  "stats_as_of": "2026-12-05T08:28:34.909Z",
   "plugins": [
+    {
+      "id": "plugins/awesmdiver/skyrimnet-multiproxy",
+      "plugin_id": "awesmdiver.skyrimnet-multiproxy",
+      "type": "listing",
+      "title": "SkyrimNet MultiProxy",
+      "tagline": "Your game, your AI. Mix and match cloud AI and local models for SkyrimNet. Just set it up once, and it’s ready every time you play.",
+      "author": "awesmdiver",
+      "tags": [
+        "proxy",
+        "ai providers",
+        "claude",
+        "chatgpt",
+        "gemini",
+        "grok",
+        "deepseek",
+        "glm",
+        "ollama",
+        "local ai",
+        "voice",
+        "performance",
+        "utility",
+        "benchmark",
+        "tts",
+        "breeze"
+      ],
+      "nsfw": false,
+      "icon": "ai",
+      "mods": [],
+      "first_published": "2026-09-30T19:06:36Z",
+      "last_updated": "2026-12-05T08:27:52Z",
+      "version": "5.0.0",
+      "history": [
+        {
+          "version": "5.0.0",
+          "commit": "f152296e9ccfb79f534e073607306e46cc6b8a9e",
+          "date": "2026-12-05T08:27:52Z",
+          "changelog": "## What's New\n\nPick all your models in one spot, hear lines sooner, and enjoy a fresh look.\n\n* **Quick Switch:** Pick models for chat, decisions, voice, and speech to text on one tab, and swap back anytime with **Undo**.\n* **Routing:** View and edit each job's route on a map, save setups as presets, and build custom routes for the characters you choose.\n* **Streaming voice:** With Breeze, lines start playing sooner while they're still being made.\n* **New Voice tab:** Choose your voice and how it should sound, from **Subtle** to **Dramatic**.\n* **Ready voices:** Your companions and followers stay warmed up and ready to speak.\n* **More voices & speech:** VoxCPM2 and MOSS-TTS Nano join the voice lineup, and Qwen3-ASR or Moonshine can run speech to text on your own PC.\n* **One Inworld key:** Use one key for chat, decisions, voice, and speech to text.\n* **Local decisions:** Run NPC decisions right on your own PC with d3-nano and d1-3B.\n* **A fresh look:** Every tab now uses clear, tidy cards.\n* **Good to know:** Install the new Skyrim mod too, and click **Update Courier** on your other PCs."
+        },
+        {
+          "version": "4.3.0",
+          "commit": "874a30b2dcbe879cc222333768c9a175fbc0792b",
+          "date": "2026-11-20T03:21:31Z",
+          "changelog": "**A new voice, a guide to hear and pick any voice, and quicker first lines for every character.**\n\n* **Breeze voice:** A natural English voice that mimics a short audio clip. Pick from four sound choices ranging from **Quickest** to **Most natural**. Free for personal use!\n* **Which voice?:** A handy new guide on the **Voice** tab. Hear a man and a woman in every voice, then pick your favorite with a single click.\n* **Quick first lines:** Characters no longer wait for their voice to be set up.\n* **Google Decisions:** Google's decision model joins the quick decisions list.\n* **Spare PCs:** While a spare PC starts, the Voice and Decisions tabs keep showing your choice, with \"Waiting for it to come online\". Press **Update Courier** on your spare PCs to bring them all of this.\n* **Fixes:** New Higgs installs are working smoothly again, and outdated graphics drivers now trigger a simple, two-step help message."
+        },
+        {
+          "version": "4.2.1",
+          "commit": "406be642dd46f194a8e8d8d40548407837436a9d",
+          "date": "2026-11-13T06:16:42Z",
+          "changelog": "## 🔧 Improvements & Polish\n\n* **Claude answers:** Newer Claude models no longer spend the small answer budget on thinking. If an answer still runs out of room, MultiProxy asks once more, or tells you plainly: \"The AI ran out of room before it finished its answer.\"\n* **ChatGPT card:** The list shows every model Codex offers your account, and **Check for models** asks Codex to refresh the old listing.\n* **No more empty squares:** Skyrim's subtitle font cannot draw a long dash (em-dash), so MultiProxy swaps it for a plain hyphen. You can switch this off in **Settings**."
+        },
+        {
+          "version": "4.2.0",
+          "commit": "ab462b57fc46803147d2fe57ebc79c0bbd808b96",
+          "date": "2026-11-09T09:53:58Z",
+          "changelog": "## ✨ What's New\n\n### Benchmarks\nA new tab that tests your AI models to show exactly how fast each one answers and how much graphics memory it uses, helping you pick the one that fits alongside Skyrim.\n\n* **Run anywhere:** Select models, press **Start benchmark**, and watch live speed, memory, and temperature on your gaming PC or a spare one running the Courier.\n* **Check your fit:** **On this card right now** shows what is using your graphics card, while the fit dots and start warnings calculate based on the memory that is truly free.\n* **Get real numbers:** Each result shows exactly how much memory the model, its cache, and its workspace actually used, next to our estimate from before the run.\n* **Know your model:** See your model's size, layers, and max conversation length before and during a test, along with which engine is running it and how much memory short and long chats will need.\n* **AMD cards (new):** Benchmarks now reads AMD graphics cards, but this is new and not fully tested.\n* **Save your results:** Keep your test scores to easily compare runs and find out which models are fast enough for smooth play.\n\n### Voice and pictures\n* **Understand voice errors:** The log now explains exactly why a voice refused a line, and automatically fixes unreadable clips before sending them.\n* **Show pictures to Claude:** Pictures now reach Claude and Codex and Grok and Copilot clearly tell you they cannot see pictures.\n\n## 🔧 Improvements & Polish\n\n* **Smaller fixes and polish:** We added clearer names on **Overview**, a helpful colour key at the top, made the **Watch activity live** window stay open, and more."
+        },
+        {
+          "version": "4.1.0",
+          "commit": "8fdda5e44c5317122f867bc9b37aa02ef885105f",
+          "date": "2026-10-27T05:47:16Z",
+          "changelog": "## Improvements\n\n- **Set me up:** Checks your graphics card and your game, shows which models fit alongside Skyrim, and installs the ones you tick.\n- **Add a PC:** Open one address on a spare PC and it pairs itself. No pairing codes to type.\n- **One list of every model:** The new **Models** tab shows every model on all your PCs. You can start, stop, remove, or delete them from there.\n- **A guard for your game:** If your graphics memory gets too full while Skyrim is running, MultiProxy stops its local chat model to prevent a crash.\n- **Works on Skyrim VR:** One mod file now covers Skyrim SE, AE, and VR, and it no longer needs Address Library.\n- **and a lot more:** See the full release notes on Github."
+        },
+        {
+          "version": "4.0.0",
+          "commit": "a2e67b87e4e6abe982369037a88078704247e23d",
+          "date": "2026-10-25T08:32:13Z",
+          "changelog": "**Your gaming PC and your spare computers can now team up to run the AI together.**\n\n* **Local models:** Pick a model, hit download, and MultiProxy runs it on your graphics card for free while leaving enough memory for Skyrim.\n* **The Courier:** Run a small app on a spare PC or laptop to use its models from your gaming rig. It updates itself, and if a device drops offline, MultiProxy moves on to your next choice.\n* **Quick decisions:** A fast, private model handles SkyrimNet's constant stream of background questions on any of your PCs.\n* **Voice and speech:** NPCs speak using voices generated on your own hardware, and you can reply using push-to-talk (speech to text through xAI, off until you turn it on).\n* **Routing:** Choose which model handles each job—like Dialogue, Combat, and Memory—and set up your backups.\n* **New providers:** Grok, Continuum, Cloudflare Workers AI, Mistral, and Groq.\n* **One installer:** It brings your old settings along, includes the Skyrim mod, and puts an icon by your clock."
+        },
+        {
+          "version": "3.1.0",
+          "commit": "9e4e897cfe0589e3a25e2e53abf39e2bbb55cca4",
+          "date": "2026-09-30T19:06:36Z",
+          "changelog": "- **Ready for SkyrimNet Beta 25:** Beta 25 can swap to a backup AI if your primary stalls, or race a second request against a slow one. MultiProxy reports real failures immediately so handoffs trigger cleanly instead of an NPC reading error code out loud! Canceled race requests are cleared away without cluttering your Speeds tab.\r\n- **Voice cues left alone:** Beta 25 uses distinct tags per voice engine, so cues pass through untouched by default. If you use Higgs, toggle `FixHiggsVoiceTags` to keep them clean.\r\n- **Tougher under pressure:** Courtesy of community member Raydonn, dropped connections retry automatically, long chats trim and retry instead of going silent, and scrambled markup tags get repaired before SkyrimNet sees them.\r\n- **Waiting lines:** Also from Raydonn, cap simultaneous requests per provider (`[Concurrency]` in `proxy.ini`) to dodge rate limits. GLM defaults to 6.\r\n- **Full reply log:** Turn on `LogFullReplies` to print complete AI replies directly in your console.\r\n- **Smarter Speeds tab:** Live health cards for each AI, tracking how fast replies start talking, overall speeds, and plain reliability labels, with Dialogue front and center.\r\n\r\n**Fixes**\r\n- **Mod Organizer 2:** The Speeds tab reliably finds SkyrimNet folders on MO2 setups.\r\n- **Faster DeepSeek:** Skips the hidden \"thinking\" step by default, matching GLM.\r\n- **Privacy:** The Speeds tab no longer enables SkyrimNet stats sharing; manage that directly in SkyrimNet's Privacy settings."
+        }
+      ],
+      "external_url": "https://github.com/awesmdiver/skyrimnet-multiproxy/releases/latest",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.jpg",
+        "sha": "778d592629ac426ea3032c8b68a5408d0777b881",
+        "commit": "f152296e9ccfb79f534e073607306e46cc6b8a9e",
+        "width": 1920,
+        "height": 1080
+      },
+      "stats": {
+        "downloads": 84,
+        "endorsements": 0
+      }
+    },
     {
       "id": "plugins/nosimo/partyframes-light",
       "plugin_id": "nosimo.partyframes-light",
@@ -1582,7 +1674,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 44,
+        "downloads": 45,
         "endorsements": 0
       }
     },
@@ -2940,92 +3032,6 @@
       "stats": {
         "downloads": 746,
         "endorsements": 7
-      }
-    },
-    {
-      "id": "plugins/awesmdiver/skyrimnet-multiproxy",
-      "plugin_id": "awesmdiver.skyrimnet-multiproxy",
-      "type": "listing",
-      "title": "SkyrimNet MultiProxy",
-      "tagline": "Your game, your AI. Mix and match cloud AI and local models for SkyrimNet. Just set it up once, and it’s ready every time you play.",
-      "author": "awesmdiver",
-      "tags": [
-        "proxy",
-        "ai providers",
-        "claude",
-        "chatgpt",
-        "gemini",
-        "grok",
-        "deepseek",
-        "glm",
-        "ollama",
-        "local ai",
-        "voice",
-        "performance",
-        "utility",
-        "benchmark",
-        "tts",
-        "breeze"
-      ],
-      "nsfw": false,
-      "icon": "ai",
-      "mods": [],
-      "first_published": "2026-09-30T19:06:36Z",
-      "last_updated": "2026-11-20T03:21:31Z",
-      "version": "4.3.0",
-      "history": [
-        {
-          "version": "4.3.0",
-          "commit": "874a30b2dcbe879cc222333768c9a175fbc0792b",
-          "date": "2026-11-20T03:21:31Z",
-          "changelog": "**A new voice, a guide to hear and pick any voice, and quicker first lines for every character.**\n\n* **Breeze voice:** A natural English voice that mimics a short audio clip. Pick from four sound choices ranging from **Quickest** to **Most natural**. Free for personal use!\n* **Which voice?:** A handy new guide on the **Voice** tab. Hear a man and a woman in every voice, then pick your favorite with a single click.\n* **Quick first lines:** Characters no longer wait for their voice to be set up.\n* **Google Decisions:** Google's decision model joins the quick decisions list.\n* **Spare PCs:** While a spare PC starts, the Voice and Decisions tabs keep showing your choice, with \"Waiting for it to come online\". Press **Update Courier** on your spare PCs to bring them all of this.\n* **Fixes:** New Higgs installs are working smoothly again, and outdated graphics drivers now trigger a simple, two-step help message."
-        },
-        {
-          "version": "4.2.1",
-          "commit": "406be642dd46f194a8e8d8d40548407837436a9d",
-          "date": "2026-11-13T06:16:42Z",
-          "changelog": "## 🔧 Improvements & Polish\n\n* **Claude answers:** Newer Claude models no longer spend the small answer budget on thinking. If an answer still runs out of room, MultiProxy asks once more, or tells you plainly: \"The AI ran out of room before it finished its answer.\"\n* **ChatGPT card:** The list shows every model Codex offers your account, and **Check for models** asks Codex to refresh the old listing.\n* **No more empty squares:** Skyrim's subtitle font cannot draw a long dash (em-dash), so MultiProxy swaps it for a plain hyphen. You can switch this off in **Settings**."
-        },
-        {
-          "version": "4.2.0",
-          "commit": "ab462b57fc46803147d2fe57ebc79c0bbd808b96",
-          "date": "2026-11-09T09:53:58Z",
-          "changelog": "## ✨ What's New\n\n### Benchmarks\nA new tab that tests your AI models to show exactly how fast each one answers and how much graphics memory it uses, helping you pick the one that fits alongside Skyrim.\n\n* **Run anywhere:** Select models, press **Start benchmark**, and watch live speed, memory, and temperature on your gaming PC or a spare one running the Courier.\n* **Check your fit:** **On this card right now** shows what is using your graphics card, while the fit dots and start warnings calculate based on the memory that is truly free.\n* **Get real numbers:** Each result shows exactly how much memory the model, its cache, and its workspace actually used, next to our estimate from before the run.\n* **Know your model:** See your model's size, layers, and max conversation length before and during a test, along with which engine is running it and how much memory short and long chats will need.\n* **AMD cards (new):** Benchmarks now reads AMD graphics cards, but this is new and not fully tested.\n* **Save your results:** Keep your test scores to easily compare runs and find out which models are fast enough for smooth play.\n\n### Voice and pictures\n* **Understand voice errors:** The log now explains exactly why a voice refused a line, and automatically fixes unreadable clips before sending them.\n* **Show pictures to Claude:** Pictures now reach Claude and Codex and Grok and Copilot clearly tell you they cannot see pictures.\n\n## 🔧 Improvements & Polish\n\n* **Smaller fixes and polish:** We added clearer names on **Overview**, a helpful colour key at the top, made the **Watch activity live** window stay open, and more."
-        },
-        {
-          "version": "4.1.0",
-          "commit": "8fdda5e44c5317122f867bc9b37aa02ef885105f",
-          "date": "2026-10-27T05:47:16Z",
-          "changelog": "## Improvements\n\n- **Set me up:** Checks your graphics card and your game, shows which models fit alongside Skyrim, and installs the ones you tick.\n- **Add a PC:** Open one address on a spare PC and it pairs itself. No pairing codes to type.\n- **One list of every model:** The new **Models** tab shows every model on all your PCs. You can start, stop, remove, or delete them from there.\n- **A guard for your game:** If your graphics memory gets too full while Skyrim is running, MultiProxy stops its local chat model to prevent a crash.\n- **Works on Skyrim VR:** One mod file now covers Skyrim SE, AE, and VR, and it no longer needs Address Library.\n- **and a lot more:** See the full release notes on Github."
-        },
-        {
-          "version": "4.0.0",
-          "commit": "a2e67b87e4e6abe982369037a88078704247e23d",
-          "date": "2026-10-25T08:32:13Z",
-          "changelog": "**Your gaming PC and your spare computers can now team up to run the AI together.**\n\n* **Local models:** Pick a model, hit download, and MultiProxy runs it on your graphics card for free while leaving enough memory for Skyrim.\n* **The Courier:** Run a small app on a spare PC or laptop to use its models from your gaming rig. It updates itself, and if a device drops offline, MultiProxy moves on to your next choice.\n* **Quick decisions:** A fast, private model handles SkyrimNet's constant stream of background questions on any of your PCs.\n* **Voice and speech:** NPCs speak using voices generated on your own hardware, and you can reply using push-to-talk (speech to text through xAI, off until you turn it on).\n* **Routing:** Choose which model handles each job—like Dialogue, Combat, and Memory—and set up your backups.\n* **New providers:** Grok, Continuum, Cloudflare Workers AI, Mistral, and Groq.\n* **One installer:** It brings your old settings along, includes the Skyrim mod, and puts an icon by your clock."
-        },
-        {
-          "version": "3.1.0",
-          "commit": "9e4e897cfe0589e3a25e2e53abf39e2bbb55cca4",
-          "date": "2026-09-30T19:06:36Z",
-          "changelog": "- **Ready for SkyrimNet Beta 25:** Beta 25 can swap to a backup AI if your primary stalls, or race a second request against a slow one. MultiProxy reports real failures immediately so handoffs trigger cleanly instead of an NPC reading error code out loud! Canceled race requests are cleared away without cluttering your Speeds tab.\r\n- **Voice cues left alone:** Beta 25 uses distinct tags per voice engine, so cues pass through untouched by default. If you use Higgs, toggle `FixHiggsVoiceTags` to keep them clean.\r\n- **Tougher under pressure:** Courtesy of community member Raydonn, dropped connections retry automatically, long chats trim and retry instead of going silent, and scrambled markup tags get repaired before SkyrimNet sees them.\r\n- **Waiting lines:** Also from Raydonn, cap simultaneous requests per provider (`[Concurrency]` in `proxy.ini`) to dodge rate limits. GLM defaults to 6.\r\n- **Full reply log:** Turn on `LogFullReplies` to print complete AI replies directly in your console.\r\n- **Smarter Speeds tab:** Live health cards for each AI, tracking how fast replies start talking, overall speeds, and plain reliability labels, with Dialogue front and center.\r\n\r\n**Fixes**\r\n- **Mod Organizer 2:** The Speeds tab reliably finds SkyrimNet folders on MO2 setups.\r\n- **Faster DeepSeek:** Skips the hidden \"thinking\" step by default, matching GLM.\r\n- **Privacy:** The Speeds tab no longer enables SkyrimNet stats sharing; manage that directly in SkyrimNet's Privacy settings."
-        }
-      ],
-      "external_url": "https://github.com/awesmdiver/skyrimnet-multiproxy/releases/latest",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.jpg",
-        "sha": "dc7f9ce9822d807f5601f4daa80c68672e652d8e",
-        "commit": "874a30b2dcbe879cc222333768c9a175fbc0792b",
-        "width": 1920,
-        "height": 1080
-      },
-      "stats": {
-        "downloads": 84,
-        "endorsements": 0
       }
     },
     {
@@ -4729,7 +4735,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1439,
+        "downloads": 1440,
         "endorsements": 2
       }
     },
@@ -7087,7 +7093,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3402,
+        "downloads": 3403,
         "endorsements": 0
       }
     },
@@ -7852,7 +7858,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2798,
+        "downloads": 2799,
         "endorsements": 2
       }
     },
@@ -8212,7 +8218,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2086,
+        "downloads": 2087,
         "endorsements": 1
       }
     },
@@ -12277,7 +12283,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3798,
+        "downloads": 3799,
         "endorsements": 2
       }
     },
@@ -13132,7 +13138,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1381,
+        "downloads": 1382,
         "endorsements": 1
       }
     },
@@ -15697,7 +15703,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4537,
+        "downloads": 4538,
         "endorsements": 2
       }
     },
