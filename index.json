@@ -1,8 +1,81 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T01:18:35.119Z",
-  "stats_as_of": "2026-12-05T01:18:35.021Z",
+  "generated_at": "2026-12-05T01:42:01.314Z",
+  "stats_as_of": "2026-12-05T01:42:01.194Z",
   "plugins": [
+    {
+      "id": "plugins/nosimo/partyframes-light",
+      "plugin_id": "nosimo.partyframes-light",
+      "type": "listing",
+      "title": "PartyFrames Light",
+      "tagline": "Magelight UI based Party Frames",
+      "author": "nosimo",
+      "tags": [
+        "party",
+        "frames"
+      ],
+      "nsfw": false,
+      "icon": "package",
+      "mods": [
+        {
+          "name": "SeverActions.esp",
+          "file": "severactions.esp",
+          "required": false
+        },
+        {
+          "name": "SeversHearth.esp",
+          "file": "severshearth.esp",
+          "required": false
+        }
+      ],
+      "first_published": "2026-11-17T08:03:21Z",
+      "last_updated": "2026-12-05T01:41:17Z",
+      "version": "0.4.7",
+      "history": [
+        {
+          "version": "0.4.7",
+          "commit": "d2502caab735580eaab6564d8e227ca5e034a091",
+          "date": "2026-12-05T01:41:17Z",
+          "changelog": "# Added SKSE menuframework menu to change keybinding or directly open magelight settings page"
+        },
+        {
+          "version": "0.4.6",
+          "commit": "8502b5bc869547ccaa7dcee6ddefc626a2df471f",
+          "date": "2026-11-22T12:32:58Z",
+          "changelog": "# Adds Exclude horses under Follower selection, enabled by default.\n- Applies before other follower, casual, camp and summon admission checks.\n- Uses Skyrim's built-in horse-keyword classification, covering vanilla horses and modded horses carrying that keyword.\n- Turning it off restores normal follower detection; owning a horse alone still does not qualify it.\n- Existing settings files receive the default automatically.\n- Effective settings include excludeHorses; candidate logs include horse and horse-excluded-by-setting when applicable."
+        },
+        {
+          "version": "0.4.5",
+          "commit": "0228dd711e1d64ead13750baeaf2e5a603484591",
+          "date": "2026-11-21T20:02:28Z",
+          "changelog": "0.4.4\n-SeverActions casual followers and recruited companions share follow-package machinery. PartyFrames now distinguishes them using SeverActions' recruited-roster status, so a casual NPC cannot bypass the filter through an engine link or shared package.\nNew settings:\n-Show SeverActions casual followers, default off. Opt in to frames for casual tag-alongs.\n-Hide casual followers beyond range, default on. Hide casuals farther than the configured range. Starts at 100 metres; adjustable from 10 to 500 m. Unloaded actors and other interiors/worldspaces count as outside range. Turn this off to allow casuals at any distance.\n-Only active SeverActions companions, default off.  Takes priority over casual/summon options. Requires recruited SeverActions roster membership plus active follow evidence or the supported Hearth camp package. Independent vanilla/quest followers and unrostered summons are excluded.\n-Range limiting applies only to casual followers. Recruited companions retain existing camp support. Filter changes apply on the next one-second follower scan. Existing settings files receive the new defaults automatically.\n\n0.4.5 \n-Excludes SCGobservePack (0012CC:suspiciouscityguards.esp) while it is an actor's current package. Suspicious City Guards assigns this player-targeted follow/watch task through its Observer alias; it is surveillance, not party recruitment. The exclusion takes priority over engine links and package-follow signals. It does not blacklist all guards or the NPC permanently.\n-Fixes a broader package classifier bug: package and procedure types are numbered enum values, even though CommonLib stores them in EnumSet. Bitmask comparisons could mistake overlapping values, including dialogue, observation and generic Package types, for following. These checks now use exact equality.\n-Adds package/procedure type numbers to follower diagnostics and logs whether the optional surveillance package was resolved. Excluded observers have a specific log reason."
+        },
+        {
+          "version": "0.4.3",
+          "commit": "ecc3b5aed5fe0496bbdc221f6d38c9c0ca91b67b",
+          "date": "2026-11-18T23:16:29Z",
+          "changelog": "-Teammate status alone no longer qualifies an actor, regardless of SeverActions roster membership.\n-Preserves current SeverActions follow state, engine follower links, live player-targeted follow/escort/accompany packages and the supported Hearth camping-package exception.\n-Adds Follower included / Follower removed log lines with actor IDs, follow signals and package/target IDs to help diagnose remaining reports"
+        },
+        {
+          "version": "0.4.2",
+          "commit": "7a1dfb2cc21631b62e2f84bffe006f47597f2550",
+          "date": "2026-11-17T08:03:21Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://github.com/Nosimo-SN/PartyFrames-Light/releases/latest",
+      "image": {
+        "file": "cover.png",
+        "sha": "4efc73dc819294d56c9be6fb18444f050dffb28d",
+        "commit": "7a1dfb2cc21631b62e2f84bffe006f47597f2550",
+        "width": 1280,
+        "height": 720
+      },
+      "stats": {
+        "downloads": 76,
+        "endorsements": 0
+      }
+    },
     {
       "id": "plugins/sixteenth/political-engine",
       "plugin_id": "sixteenth.political-engine",
@@ -2708,73 +2781,6 @@
       }
     },
     {
-      "id": "plugins/nosimo/partyframes-light",
-      "plugin_id": "nosimo.partyframes-light",
-      "type": "listing",
-      "title": "PartyFrames Light",
-      "tagline": "Magelight UI based Party Frames",
-      "author": "nosimo",
-      "tags": [
-        "party",
-        "frames"
-      ],
-      "nsfw": false,
-      "icon": "package",
-      "mods": [
-        {
-          "name": "SeverActions.esp",
-          "file": "severactions.esp",
-          "required": false
-        },
-        {
-          "name": "SeversHearth.esp",
-          "file": "severshearth.esp",
-          "required": false
-        }
-      ],
-      "first_published": "2026-11-17T08:03:21Z",
-      "last_updated": "2026-11-22T12:32:58Z",
-      "version": "0.4.6",
-      "history": [
-        {
-          "version": "0.4.6",
-          "commit": "8502b5bc869547ccaa7dcee6ddefc626a2df471f",
-          "date": "2026-11-22T12:32:58Z",
-          "changelog": "# Adds Exclude horses under Follower selection, enabled by default.\n- Applies before other follower, casual, camp and summon admission checks.\n- Uses Skyrim's built-in horse-keyword classification, covering vanilla horses and modded horses carrying that keyword.\n- Turning it off restores normal follower detection; owning a horse alone still does not qualify it.\n- Existing settings files receive the default automatically.\n- Effective settings include excludeHorses; candidate logs include horse and horse-excluded-by-setting when applicable."
-        },
-        {
-          "version": "0.4.5",
-          "commit": "0228dd711e1d64ead13750baeaf2e5a603484591",
-          "date": "2026-11-21T20:02:28Z",
-          "changelog": "0.4.4\n-SeverActions casual followers and recruited companions share follow-package machinery. PartyFrames now distinguishes them using SeverActions' recruited-roster status, so a casual NPC cannot bypass the filter through an engine link or shared package.\nNew settings:\n-Show SeverActions casual followers, default off. Opt in to frames for casual tag-alongs.\n-Hide casual followers beyond range, default on. Hide casuals farther than the configured range. Starts at 100 metres; adjustable from 10 to 500 m. Unloaded actors and other interiors/worldspaces count as outside range. Turn this off to allow casuals at any distance.\n-Only active SeverActions companions, default off.  Takes priority over casual/summon options. Requires recruited SeverActions roster membership plus active follow evidence or the supported Hearth camp package. Independent vanilla/quest followers and unrostered summons are excluded.\n-Range limiting applies only to casual followers. Recruited companions retain existing camp support. Filter changes apply on the next one-second follower scan. Existing settings files receive the new defaults automatically.\n\n0.4.5 \n-Excludes SCGobservePack (0012CC:suspiciouscityguards.esp) while it is an actor's current package. Suspicious City Guards assigns this player-targeted follow/watch task through its Observer alias; it is surveillance, not party recruitment. The exclusion takes priority over engine links and package-follow signals. It does not blacklist all guards or the NPC permanently.\n-Fixes a broader package classifier bug: package and procedure types are numbered enum values, even though CommonLib stores them in EnumSet. Bitmask comparisons could mistake overlapping values, including dialogue, observation and generic Package types, for following. These checks now use exact equality.\n-Adds package/procedure type numbers to follower diagnostics and logs whether the optional surveillance package was resolved. Excluded observers have a specific log reason."
-        },
-        {
-          "version": "0.4.3",
-          "commit": "ecc3b5aed5fe0496bbdc221f6d38c9c0ca91b67b",
-          "date": "2026-11-18T23:16:29Z",
-          "changelog": "-Teammate status alone no longer qualifies an actor, regardless of SeverActions roster membership.\n-Preserves current SeverActions follow state, engine follower links, live player-targeted follow/escort/accompany packages and the supported Hearth camping-package exception.\n-Adds Follower included / Follower removed log lines with actor IDs, follow signals and package/target IDs to help diagnose remaining reports"
-        },
-        {
-          "version": "0.4.2",
-          "commit": "7a1dfb2cc21631b62e2f84bffe006f47597f2550",
-          "date": "2026-11-17T08:03:21Z",
-          "changelog": "Initial release"
-        }
-      ],
-      "external_url": "https://github.com/Nosimo-SN/PartyFrames-Light/releases/latest",
-      "image": {
-        "file": "cover.png",
-        "sha": "4efc73dc819294d56c9be6fb18444f050dffb28d",
-        "commit": "7a1dfb2cc21631b62e2f84bffe006f47597f2550",
-        "width": 1280,
-        "height": 720
-      },
-      "stats": {
-        "downloads": 76,
-        "endorsements": 0
-      }
-    },
-    {
       "id": "plugins/thatguy/o-blood-dirt-and-cum",
       "plugin_id": "thatguy.o-blood-dirt-and-cum",
       "type": "listing",
@@ -4642,7 +4648,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1029,
+        "downloads": 1031,
         "endorsements": 1
       }
     },
@@ -4723,7 +4729,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1429,
+        "downloads": 1432,
         "endorsements": 2
       }
     },
@@ -6025,7 +6031,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1226,
+        "downloads": 1228,
         "endorsements": 5
       }
     },
@@ -6212,7 +6218,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 930,
+        "downloads": 931,
         "endorsements": 2
       }
     },
@@ -6282,7 +6288,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1387,
+        "downloads": 1389,
         "endorsements": 1
       }
     },
@@ -6490,7 +6496,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 739,
+        "downloads": 740,
         "endorsements": 1
       }
     },
@@ -6550,7 +6556,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 403,
+        "downloads": 404,
         "endorsements": 1
       }
     },
@@ -6721,7 +6727,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3054,
+        "downloads": 3057,
         "endorsements": 2
       }
     },
@@ -6856,7 +6862,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5519,
+        "downloads": 5522,
         "endorsements": 6
       }
     },
@@ -7081,7 +7087,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3387,
+        "downloads": 3388,
         "endorsements": 0
       }
     },
@@ -7441,7 +7447,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 459,
+        "downloads": 460,
         "endorsements": 0
       }
     },
@@ -7621,7 +7627,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 442,
+        "downloads": 443,
         "endorsements": 0
       }
     },
@@ -7846,7 +7852,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2783,
+        "downloads": 2785,
         "endorsements": 2
       }
     },
@@ -8206,7 +8212,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2076,
+        "downloads": 2079,
         "endorsements": 1
       }
     },
@@ -8566,7 +8572,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3206,
+        "downloads": 3210,
         "endorsements": 4
       }
     },
@@ -9196,7 +9202,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 585,
+        "downloads": 586,
         "endorsements": 0
       }
     },
@@ -9601,7 +9607,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1073,
+        "downloads": 1075,
         "endorsements": 0
       }
     },
@@ -9741,7 +9747,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 79,
+        "downloads": 80,
         "endorsements": 0
       }
     },
@@ -10111,7 +10117,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 58,
+        "downloads": 59,
         "endorsements": 0
       }
     },
@@ -10606,7 +10612,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 989,
+        "downloads": 990,
         "endorsements": 0
       }
     },
@@ -11056,7 +11062,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1095,
+        "downloads": 1096,
         "endorsements": 0
       }
     },
@@ -11236,7 +11242,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3713,
+        "downloads": 3716,
         "endorsements": 2
       }
     },
@@ -12091,7 +12097,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 601,
+        "downloads": 602,
         "endorsements": 1
       }
     },
@@ -12271,7 +12277,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3780,
+        "downloads": 3781,
         "endorsements": 2
       }
     },
@@ -12541,7 +12547,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3147,
+        "downloads": 3150,
         "endorsements": 2
       }
     },
@@ -13891,7 +13897,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1902,
+        "downloads": 1903,
         "endorsements": 0
       }
     },
@@ -14566,7 +14572,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 48,
+        "downloads": 49,
         "endorsements": 0
       }
     },
@@ -14881,7 +14887,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1283,
+        "downloads": 1284,
         "endorsements": 0
       }
     },
@@ -14971,7 +14977,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 419,
+        "downloads": 421,
         "endorsements": 0
       }
     },
@@ -15151,7 +15157,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1715,
+        "downloads": 1719,
         "endorsements": 2
       }
     },
@@ -15691,7 +15697,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4515,
+        "downloads": 4519,
         "endorsements": 2
       }
     },
