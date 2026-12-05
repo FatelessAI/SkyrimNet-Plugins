@@ -1,0 +1,32 @@
+{
+  "id": "caramuru.travel-sickness-immersive-fast-travel-reactions",
+  "type": "listing",
+  "title": "Travel Sickness - Immersive Fast Travel Reactions",
+  "tagline": "Fast travel and teleportation make the player and followers feel sick, with dynamic SkyrimNet reactions.",
+  "description": "Travel Sickness turns fast travel and magical teleportation into an immersive event. Nearby followers may complain before departure, stagger, weaken, sit down, lose Health and Magicka, and comment again as they recover.\n\nThe mod supports up to ten followers and detects teleportation caused by fast travel, spells, scripts, portals, and other mods. With SkyrimNet enabled, reactions become dynamic and contextual; without it, built-in English and Brazilian Portuguese dialogue is used.\n\nRequires SKSE64 and Address Library. Optional integrations include SkyrimNet, SeverActions, Apocrypha Menu Framework, and Open Animation Replacer.",
+  "author": "caramuru",
+  "tags": [
+    "immersion",
+    "fast travel",
+    "teleportation",
+    "followers",
+    "reactions",
+    "SkyrimNet"
+  ],
+  "nsfw": false,
+  "icon": "heart",
+  "mods": [
+    {
+      "name": "TravelSickness.esl",
+      "file": "travelsickness.esl",
+      "required": true
+    }
+  ],
+  "languages": [
+    "pt"
+  ],
+  "image": "cover.png",
+  "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/199790",
+  "version": "2.5.0",
+  "changelog": "Added configurable follower Health and Magicka damage, reduced regeneration while sickness is active, natural recovery through healing or potions, and fixed crashes affecting custom followers by routing Actor Value operations safely through Papyrus."
+}
