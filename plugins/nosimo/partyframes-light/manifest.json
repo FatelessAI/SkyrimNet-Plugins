@@ -25,6 +25,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://github.com/Nosimo-SN/PartyFrames-Light/releases/latest",
-  "version": "0.4.6",
-  "changelog": "# Adds Exclude horses under Follower selection, enabled by default.\n- Applies before other follower, casual, camp and summon admission checks.\n- Uses Skyrim's built-in horse-keyword classification, covering vanilla horses and modded horses carrying that keyword.\n- Turning it off restores normal follower detection; owning a horse alone still does not qualify it.\n- Existing settings files receive the default automatically.\n- Effective settings include excludeHorses; candidate logs include horse and horse-excluded-by-setting when applicable."
+  "version": "0.4.7",
+  "changelog": "# Added SKSE menuframework menu to change keybinding or directly open magelight settings page"
 }
