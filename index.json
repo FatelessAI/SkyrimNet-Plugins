@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T06:18:42.834Z",
-  "stats_as_of": "2026-12-06T06:14:05.966Z",
+  "generated_at": "2026-12-06T07:18:35.487Z",
+  "stats_as_of": "2026-12-06T07:18:35.388Z",
   "plugins": [
     {
       "id": "plugins/severause/magelight-ui",
@@ -137,7 +137,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 666,
+        "downloads": 667,
         "endorsements": 11
       }
     },
@@ -2068,7 +2068,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 315,
+        "downloads": 316,
         "endorsements": 1
       }
     },
@@ -2122,7 +2122,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 115,
+        "downloads": 116,
         "endorsements": 0
       }
     },
@@ -2274,7 +2274,7 @@
         "height": 900
       },
       "stats": {
-        "downloads": 51,
+        "downloads": 52,
         "endorsements": 2
       }
     },
@@ -2363,7 +2363,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 918,
+        "downloads": 919,
         "endorsements": 14
       }
     },
@@ -2878,7 +2878,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 750,
+        "downloads": 751,
         "endorsements": 8
       }
     },
@@ -3882,7 +3882,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 725,
+        "downloads": 726,
         "endorsements": 0
       }
     },
@@ -4502,7 +4502,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1060,
+        "downloads": 1061,
         "endorsements": 0
       }
     },
@@ -4583,7 +4583,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1466,
+        "downloads": 1467,
         "endorsements": 2
       }
     },
@@ -5372,7 +5372,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 258,
+        "downloads": 259,
         "endorsements": 5
       }
     },
@@ -6350,7 +6350,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 753,
+        "downloads": 754,
         "endorsements": 1
       }
     },
@@ -6410,7 +6410,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 411,
+        "downloads": 412,
         "endorsements": 1
       }
     },
@@ -6581,7 +6581,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3103,
+        "downloads": 3104,
         "endorsements": 2
       }
     },
@@ -6626,7 +6626,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1556,
+        "downloads": 1557,
         "endorsements": 0
       }
     },
@@ -6716,7 +6716,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5590,
+        "downloads": 5592,
         "endorsements": 6
       }
     },
@@ -8021,7 +8021,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 65,
+        "downloads": 66,
         "endorsements": 0
       }
     },
@@ -8066,7 +8066,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2106,
+        "downloads": 2107,
         "endorsements": 1
       }
     },
@@ -8426,7 +8426,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3265,
+        "downloads": 3266,
         "endorsements": 4
       }
     },
@@ -8651,7 +8651,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2201,
+        "downloads": 2202,
         "endorsements": 2
       }
     },
@@ -8741,7 +8741,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 609,
+        "downloads": 610,
         "endorsements": 0
       }
     },
@@ -8786,7 +8786,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 641,
+        "downloads": 642,
         "endorsements": 0
       }
     },
@@ -10466,7 +10466,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1011,
+        "downloads": 1012,
         "endorsements": 0
       }
     },
@@ -11006,7 +11006,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2994,
+        "downloads": 2995,
         "endorsements": 6
       }
     },
@@ -11096,7 +11096,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3778,
+        "downloads": 3779,
         "endorsements": 2
       }
     },
@@ -11501,7 +11501,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 727,
+        "downloads": 728,
         "endorsements": 0
       }
     },
@@ -11591,7 +11591,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 126,
+        "downloads": 127,
         "endorsements": 0
       }
     },
@@ -12131,7 +12131,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3846,
+        "downloads": 3848,
         "endorsements": 2
       }
     },
@@ -12401,7 +12401,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3199,
+        "downloads": 3200,
         "endorsements": 2
       }
     },
@@ -12716,7 +12716,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 482,
+        "downloads": 484,
         "endorsements": 0
       }
     },
@@ -13751,7 +13751,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1935,
+        "downloads": 1936,
         "endorsements": 0
       }
     },
@@ -13886,7 +13886,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 196,
+        "downloads": 197,
         "endorsements": 0
       }
     },
@@ -14111,7 +14111,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 464,
+        "downloads": 465,
         "endorsements": 0
       }
     },
@@ -14696,7 +14696,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 401,
+        "downloads": 402,
         "endorsements": 1
       }
     },
@@ -15011,7 +15011,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1747,
+        "downloads": 1748,
         "endorsements": 2
       }
     },
@@ -15146,7 +15146,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 530,
+        "downloads": 531,
         "endorsements": 0
       }
     },
@@ -15506,7 +15506,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 143,
+        "downloads": 144,
         "endorsements": 0
       }
     },
@@ -15551,7 +15551,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4595,
+        "downloads": 4596,
         "endorsements": 2
       }
     },
@@ -15641,7 +15641,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 63,
+        "downloads": 64,
         "endorsements": 0
       }
     },
