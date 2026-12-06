@@ -1,8 +1,196 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T19:18:44.385Z",
-  "stats_as_of": "2026-12-06T19:18:31.966Z",
+  "generated_at": "2026-12-06T19:42:59.814Z",
+  "stats_as_of": "2026-12-06T19:39:38.834Z",
   "plugins": [
+    {
+      "id": "plugins/s709/milk-maid-economy-extensions",
+      "plugin_id": "s709.milk-maid-economy-extensions",
+      "type": "listing",
+      "title": "Milk Maid Economy Extensions",
+      "tagline": "Turns Skyrim into a silly, lewd world where everyone drinks milk, milk makes everyone horny, and breasts grow to hilariously unreasonable proportions. 🥛🍈",
+      "author": "s709",
+      "tags": [
+        "milk mod economy",
+        "mme",
+        "sexlab",
+        "ostim",
+        "devious devices"
+      ],
+      "nsfw": true,
+      "icon": "heart",
+      "mods": [
+        {
+          "name": "SexLab.esm",
+          "file": "sexlab.esm",
+          "required": true
+        },
+        {
+          "name": "Devious Devices - Assets.esm",
+          "file": "devious devices - assets.esm",
+          "required": false
+        },
+        {
+          "name": "SexLabAroused.esm",
+          "file": "sexlabaroused.esm",
+          "required": false
+        },
+        {
+          "name": "Devious Devices - Integration.esm",
+          "file": "devious devices - integration.esm",
+          "required": false
+        },
+        {
+          "name": "Devious Devices - Expansion.esm",
+          "file": "devious devices - expansion.esm",
+          "required": false
+        },
+        {
+          "name": "Devious Devices - Contraptions.esm",
+          "file": "devious devices - contraptions.esm",
+          "required": false
+        },
+        {
+          "name": "MilkModNEW.esp",
+          "file": "milkmodnew.esp",
+          "required": true
+        },
+        {
+          "name": "MilkModNEW HF.esp",
+          "file": "milkmodnew hf.esp",
+          "required": true
+        },
+        {
+          "name": "DwarvenDeviousCuirass.esp",
+          "file": "dwarvendeviouscuirass.esp",
+          "required": false
+        },
+        {
+          "name": "CP_Elsie.esp",
+          "file": "cp_elsie.esp",
+          "required": false
+        },
+        {
+          "name": "C5Kev's Tentacled Terrors Of Tamriel 3BA.esp",
+          "file": "c5kev's tentacled terrors of tamriel 3ba.esp",
+          "required": false
+        },
+        {
+          "name": "OMania.esp",
+          "file": "omania.esp",
+          "required": false
+        },
+        {
+          "name": "SexLab Inflation Framework.esp",
+          "file": "sexlab inflation framework.esp",
+          "required": true
+        },
+        {
+          "name": "OSLAroused.esp",
+          "file": "oslaroused.esp",
+          "required": false
+        },
+        {
+          "name": "SkyrimNet.esp",
+          "file": "skyrimnet.esp",
+          "required": false
+        },
+        {
+          "name": "OStim.esp",
+          "file": "ostim.esp",
+          "required": false
+        },
+        {
+          "name": "Jugs.esp",
+          "file": "jugs.esp",
+          "required": false
+        },
+        {
+          "name": "EstrusUnified.esp",
+          "file": "estrusunified.esp",
+          "required": false
+        },
+        {
+          "name": "DW.esp",
+          "file": "dw.esp",
+          "required": false
+        },
+        {
+          "name": "OninusLactis.esp",
+          "file": "oninuslactis.esp",
+          "required": false
+        }
+      ],
+      "first_published": "2026-10-04T22:25:58Z",
+      "last_updated": "2026-12-06T19:42:18Z",
+      "version": "1.8.2",
+      "history": [
+        {
+          "version": "1.8.2",
+          "commit": "d27425fb5711a7cbc59b5033b4ebb21549c0134f",
+          "date": "2026-12-06T19:42:18Z",
+          "changelog": "What's New in Version v1.8.2\n\n🔧 Minor Features\n\nAll the settings for the features below are in the Body section of the MCM.\n\n🌶️ Nipple Hardness: The more often Milk Maids are milked or breastfeed, the harder their nipples get. Always ready!\n\n🔴 Adjustable Soreness Radius: Shrink the area that turns red from soreness. Nobody’s got a mouth that big!\n\n🥛 Milking After Fast Travel: Milk Maids automatically milk themselves after a long fast-travel trip. Who can stand all that bouncing?"
+        },
+        {
+          "version": "1.8.0",
+          "commit": "d1f7d701f61d9f97fb75eed66ad76318ef1fc34c",
+          "date": "2026-11-28T19:53:16Z",
+          "changelog": "# 🥛 MME Extensions v1.8.0\n\n## 🌟 Major Features\n\n- 🌶️ **Nipple Soreness**\n  - Repeated milking increases redness and soreness, which fade quickly.\n  - AI Milk Maids acknowledge their soreness in roleplay.\n- 🧰 **Sex Mimics**\n  - **Mimic Sense:** A notification alerts you to mimics in the room.\n  - **Milk Chorus Shout:** Reveal hidden mimics or turn ordinary chests into mimics. You still keep the loot.\n  - **Eager Volunteers:** When a mimic is revealed, deviant NPC Milk Maids may volunteer for milking if they’re at least half full.\n  - **AI Milk Maids:** Roleplay their eagerness to seek relief from mimics.\n\n## ✨ Improvements\n\n- ⚙️ **Traps MCM Cleanup:** Reorganized the Traps menu so settings are easier to find.\n- 📏 **Trap Effect Range:** A new MCM slider extends trap effects to followers farther away.\n\n## 🐛 Bug Fixes\n\n- 🧹 **Plugin Cleanup:** Removed dirty edits from the plugin.\n- 🔨 **Trapped Armor Removal:** Blacksmiths now properly remove trapped armor.\n- 🥛 **Thirsty Patrons:** Players can now reliably offer thirsty patrons a drink.\n- 🪵 **Mannequin Milk Glitch:** Prevented mannequins from trying to drink milk."
+        },
+        {
+          "version": "1.7.1",
+          "commit": "3de56b723c287586db1af9dbf02989b866cba1f8",
+          "date": "2026-11-22T21:57:26Z",
+          "changelog": "# 🥛 MME Extensions v1.7.1\n\nBug? In MCM > MME Extensions > Troubleshooting, turn on master papyrus toggle, reproduce your bug, than  Create Bug Report  button. Send to ChatGPT or post here.\n\n## 🌟 Major Features\n\n- **Mimics & Dungeon Worms:** Treasure chests can trigger encounters that drain your milk. The milkier you are, the higher the odds. Lucky you! ...Right? Mimics require an FNIS-compatible animation loader such as Pandora or Nemesis.\n- **Breast-Covering Animations:** Milk Maids cup their breasts when more than half full. Can't let them leak! Requires Open Animation Replacer (OAR).\n- **Breastfeeding Seduction:** Milk Maids can offer thirsty patrons a drink. Who's up for a sip?\n  - Use **Thirsty Patrons** in Magelight UI to find a random nearby patron.\n  - Use **Hey There** to make an offer to a specific target.\n  - A full Milk Maid may make an offer on her own.\n- **Breastfeeding Shout:** Drink any milk to learn the shout and use it to start a group breastfeeding scene. Fuz Roh AHHH!\n\n## 🔧 Minor Features\n\n- **Movement Sounds:** More breast slap sounds to choose from in the MCM.\n- **Corrupted Armor:** Treasure chests can corrupt equipped chest armor with tentacles or Dwemer attachments.\n- **Korean Translation:** Added Korean language support.\n\n## ✨ Improvements\n\n- **Skyrim.Net Narration:** Clearer instructions help NPCs stay in character.\n- **FOMOD & MCM:** Clarified wording and reorganized menus.\n- **Dwemer Armor Checks:** The blacksmith checks armor sooner and offers upgrades more reliably.\n- **Language Packs:** Polished existing translations.\n\n## 🐛 Bug Fixes\n\n- **Milk Maid Lore Book:** Skyrim.Net injects it only once per dialogue.\n- **NPC Context:** Fixed overlapping Skyrim.Net context updates.\n- **Skyrim.Net Config & Narration:** Fixed settings mismatches and narration triggers.\n- **MilkQuest & SexLab:** Fixed a MilkQuest warning and errors caused by missing SexLab voices."
+        },
+        {
+          "version": "1.6.0",
+          "commit": "58aab6807b495aaab4de4da967620de657f2f42c",
+          "date": "2026-11-16T03:21:54Z",
+          "changelog": "# 🥛 MME Extensions v1.6.0\n\nNew save recommended after armor overhaul. Troubleshoot > Recovery > Flush Special Armor MIGHT allow existing saves.\n\n## 🌟 Major Features\n- 👙 **Individual Armor Modifications:** Upgrades tracked per item, not armor name. Every outfit keeps its naughty secrets!\n- 🐄 **Breastfeeding Shout:** Milk Maids learn it by drinking milk. Includes milk-drinking effects, optional Skyrim.Net reactions, and MCM controls. Unleash the voice of dairy!\n\n## 🔧 Minor Features\n- 👏 **NPC Movement Sounds:** Nearby Milk Maids slap and flop, with a separate toggle and volume. Dairy orchestra!\n- 🎵 **Sound Variety:** Slaps vary with milk fullness, sneaking, and sprinting. Dairy soundtrack!\n- 🍼 **Consensual Breastfeeding:** AI Milk Maids ask first. No surprise deliveries!\n- 🌐 **MCM Translations:** Chinese and Russian options in FOMOD. International dairy!\n\n## ✨ Improvements\n- 👙 **Milk Maid Stories:** Trigger with new milking armor or after 8 hours. Familiar outfits, fewer surprises!\n- ✏️ **Label Editing:** Rename Magelight UI labels with the pen button.\n- 🥛 **Milk Maid Prompts:** Better recognition of their own status. Fewer dairy identity crises!\n- 🤖 **Decorators:** Natural descriptions replace code-like data. Characters, not spreadsheets!\n- 🪄 **Magelight UI:** Clearer grammar, descriptions, and terminology.\n- 📚 **Knowledge Pack:** Dedicated Milk Maid lore helps Skyrim.Net NPCs understand the dairy business!\n\n## 🐛 Bug Fixes\n- 🛑 **Movement Sounds:** Start and stop more responsively. Hold the applause!\n- 💗 **Arousal Checks:** Pause when required information is missing. Stop pestering the framework!\n- 👗 **Naked Orgasms:** Fixed invalid armor checks; milking continues. No outfit, no inspection!\n- 🐄 **Elsie Detection:** Skips checks when absent. No missing-maid searches!"
+        },
+        {
+          "version": "1.5.0",
+          "commit": "742c282af26d5187b89a5d22a825a027f3a57de6",
+          "date": "2026-11-02T02:50:34Z",
+          "changelog": "# 🥛 MME Extensions Changelog\n\n## 🌟 Major Features\n\n- 🤖 **Mage UI Behavior Manager:** Customize how Skyrim.Net NPCs speak and act during MME events.\n- 🪄 **Magelight UI Dashboard:** Optional Milk Maid status tracker with commands for naughty antics.\n- 🥛 **Improved Milk Curse:** Now boosts milk amounts for existing Milk Maids, not just new ones.\n\n## 🔧 Minor Features\n\n- 🍼 **Post-Milking Narration:** Skyrim.Net knows who's been milked. No more endless begging!\n- 🤖 **Milk Maid Decorators:** Better status tracking and AI awareness.\n- ⚙️ **MME Controls:** Essential original MME buttons mirrored in the Extensions main menu.\n- 🧪 **Lactacid Boost:** Adjustable milk production boost in Fixed Milk Mode.\n- 💦 **Oninus Lactic NG:** Milk leaks at 100% capacity.\n- 🐙 **Estrus Unified:** Compatibility for eggnancy and tentacle antics.\n- 📦 **Trapped Chest MCM:** Cleaner, simpler settings.\n- 🤖 **Curse Awareness:** Skyrim.Net recognizes trapped-chest magic curses for narration.\n\n## 🐛 Bug Fixes\n\n- 🧪 **Lactacid:** Fixed an overly active script.\n- 🍈 **Debuff Display:** Fixed milk weight and movement speed penalty displays in the MCM.\n- 🍼 **SexLab P+:** Stopped empty-source milking restarts between stages; added participant checks and gated diagnostics.\n- 💬 **Narration:** No more false claims of self-milking or completely emptied milk reserves.\n- 🐙 **SexLab & OStim:** Locked armor stays equipped during intimate scenes. Those tentacles are clingy!"
+        },
+        {
+          "version": "1.4.1",
+          "commit": "1a8d542a858b205aee9fdebfbde0e12a0221a1f0",
+          "date": "2026-10-25T18:46:04Z",
+          "changelog": "# 🥛 MME Extensions Changelog\n\n## 🌟 Major Features\n\n- 🍼 **JUGS Mod Compatibility:** Added JUGS integration and related bug fixes. You can now erotically share your milk with some extra flavor!\n- 🍈 **Breast Weight & Movement Penalties:** New MCM options to configure optional movement speed and weight debuffs. Big tits weigh you down!\n- 👏 **Breast Slapping Sounds:** When milk capacity exceeds 50%, movement triggers playful tit-slapping sound effects. Every step deserves a round of applause!\n- 🎬 **Experimental OStim-Only Mode:** New FOMOD installation option for an OStim-only experience. WARNING: SexLab-based expansions, including Elsie Lavache, Devious Devices, and JUGS, are not supported in this mode. Some pleasures simply don't mix!\n- 🍑 **BodySlide Scaling:** New sliders to customize body scaling as Milk Maid levels increase. The higher your level, the thiccer you get!\n\n## 🔧 Minor Features\n\n- 💦 **Arousal Reactions:** Notifications and sounds are now more selective, focusing on milk-related targets, such as milk drinkers and Milk Maids.\n\n## 🐛 Bug Fixes\n\n- 🥛 **SexLab P+ Breastfeeding:** Fixed an issue where breastfeeding selected the wrong milk source. No more breastfeeding men!\n- 🔗 **Devious Devices Detection:** Fixed restraint checks triggering even when Devious Devices wasn't installed. No more imaginary restraints!"
+        },
+        {
+          "version": "1.3.1",
+          "commit": "5968d1edb2edea4c1b47a53551b8b2333f314768",
+          "date": "2026-10-18T17:54:17Z",
+          "changelog": "# Skyrim MME Extensions Changelog\n\n## 🌟 Major Features\n\n- 🔥 **SexLab P+ Compatibility:** New FOMOD patch for an upgraded SexLab experience. More pleasure, faster delivery! (Credits: Thorax339)\n- 🥛 **Elsie Lavache Compatibility:** New FOMOD patch extending MME Extensions' erotic breastfeeding features to Elsie's bimbo milkmaids. Also fixes old dialogue tree bugs and Papyrus errors. Those girls deserve some proper attention! (Credits: venomr)\n- 💦 **Arousal Reactions:** New erotic flavor notifications and sounds whenever someone crosses an arousal threshold. Someone's getting a little too excited!\n- 🍒 **Breast Jiggles:** Added lewd breast-jiggling notifications and sound effects. Gravity has never sounded so naughty!\n\n## 🔧 Minor Features\n\n- 🔓 **Armor Removal:** Parasite and similar locking armor can now be removed from followers through the MCM Misc tab or blacksmith dialogue. That's what friends are for!\n- 🎭 **Devious Armor Equip Effects:** Added special animations and story sequences for NPCs equipping devious milk-sucking armor. Getting dressed has become quite the performance!\n- 🔁 **Repeat Performances:** These animations can now repeat with minor variations. Some outfits just love making an entrance!"
+        },
+        {
+          "version": "1.2.1",
+          "commit": "24623bbf5f2223246d8099473a195e5806ce3b98",
+          "date": "2026-10-08T21:13:20-07:00",
+          "changelog": "## 1.2.1\n\n- 🥛 Silly milk-drinking notifications now play after automatic town milk drinking.\n  - Unique NPCs are more likely to drink than generic NPCs.\n  - Less horny guards.\n\n- 🐙 New introductory stories play the first time Tentacle or Dwemer Armor is fitted by a blacksmith.\n\n- ⚙️ Added a new kinky Dwemer milking attachment that can be fitted inside your armor by a blacksmith.\n\n- 🔓 Followers no longer get permanently stuck in Devious Armor after triggering booby-trapped chests.\n\n- 👙 Added more MCM control over breast-growth armor stripping.\n  - By default, heavier armor strips before lighter armor and clothing.\n\n- 🗣️ Skyrim.Net narration prompts are now sillier."
+        }
+      ],
+      "external_url": "https://www.loverslab.com/files/file/50820-mme-milk-mod-economy-extensions/",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.jpg",
+        "sha": "7631ed82a0d8804365fea90db76f709c680032d3",
+        "commit": "5422f6c046e673790c53fa87412ebd72e75875b9",
+        "width": 1672,
+        "height": 941
+      },
+      "stats": {
+        "downloads": 122,
+        "endorsements": 1
+      }
+    },
     {
       "id": "plugins/galanx/intelengine-npc-autonomy-faction-politics",
       "plugin_id": "galanx.intelengine-npc-autonomy-faction-politics",
@@ -1802,188 +1990,6 @@
       "stats": {
         "downloads": 436,
         "endorsements": 2
-      }
-    },
-    {
-      "id": "plugins/s709/milk-maid-economy-extensions",
-      "plugin_id": "s709.milk-maid-economy-extensions",
-      "type": "listing",
-      "title": "Milk Maid Economy Extensions",
-      "tagline": "Turns Skyrim into a silly, lewd world where everyone drinks milk, milk makes everyone horny, and breasts grow to hilariously unreasonable proportions. 🥛🍈",
-      "author": "s709",
-      "tags": [
-        "milk mod economy",
-        "mme",
-        "sexlab",
-        "ostim",
-        "devious devices"
-      ],
-      "nsfw": true,
-      "icon": "heart",
-      "mods": [
-        {
-          "name": "SexLab.esm",
-          "file": "sexlab.esm",
-          "required": true
-        },
-        {
-          "name": "Devious Devices - Assets.esm",
-          "file": "devious devices - assets.esm",
-          "required": false
-        },
-        {
-          "name": "SexLabAroused.esm",
-          "file": "sexlabaroused.esm",
-          "required": false
-        },
-        {
-          "name": "Devious Devices - Integration.esm",
-          "file": "devious devices - integration.esm",
-          "required": false
-        },
-        {
-          "name": "Devious Devices - Expansion.esm",
-          "file": "devious devices - expansion.esm",
-          "required": false
-        },
-        {
-          "name": "Devious Devices - Contraptions.esm",
-          "file": "devious devices - contraptions.esm",
-          "required": false
-        },
-        {
-          "name": "MilkModNEW.esp",
-          "file": "milkmodnew.esp",
-          "required": true
-        },
-        {
-          "name": "MilkModNEW HF.esp",
-          "file": "milkmodnew hf.esp",
-          "required": true
-        },
-        {
-          "name": "DwarvenDeviousCuirass.esp",
-          "file": "dwarvendeviouscuirass.esp",
-          "required": false
-        },
-        {
-          "name": "CP_Elsie.esp",
-          "file": "cp_elsie.esp",
-          "required": false
-        },
-        {
-          "name": "C5Kev's Tentacled Terrors Of Tamriel 3BA.esp",
-          "file": "c5kev's tentacled terrors of tamriel 3ba.esp",
-          "required": false
-        },
-        {
-          "name": "OMania.esp",
-          "file": "omania.esp",
-          "required": false
-        },
-        {
-          "name": "SexLab Inflation Framework.esp",
-          "file": "sexlab inflation framework.esp",
-          "required": true
-        },
-        {
-          "name": "OSLAroused.esp",
-          "file": "oslaroused.esp",
-          "required": false
-        },
-        {
-          "name": "SkyrimNet.esp",
-          "file": "skyrimnet.esp",
-          "required": false
-        },
-        {
-          "name": "OStim.esp",
-          "file": "ostim.esp",
-          "required": false
-        },
-        {
-          "name": "Jugs.esp",
-          "file": "jugs.esp",
-          "required": false
-        },
-        {
-          "name": "EstrusUnified.esp",
-          "file": "estrusunified.esp",
-          "required": false
-        },
-        {
-          "name": "DW.esp",
-          "file": "dw.esp",
-          "required": false
-        },
-        {
-          "name": "OninusLactis.esp",
-          "file": "oninuslactis.esp",
-          "required": false
-        }
-      ],
-      "first_published": "2026-10-04T22:25:58Z",
-      "last_updated": "2026-11-28T19:53:16Z",
-      "version": "1.8.0",
-      "history": [
-        {
-          "version": "1.8.0",
-          "commit": "d1f7d701f61d9f97fb75eed66ad76318ef1fc34c",
-          "date": "2026-11-28T19:53:16Z",
-          "changelog": "# 🥛 MME Extensions v1.8.0\n\n## 🌟 Major Features\n\n- 🌶️ **Nipple Soreness**\n  - Repeated milking increases redness and soreness, which fade quickly.\n  - AI Milk Maids acknowledge their soreness in roleplay.\n- 🧰 **Sex Mimics**\n  - **Mimic Sense:** A notification alerts you to mimics in the room.\n  - **Milk Chorus Shout:** Reveal hidden mimics or turn ordinary chests into mimics. You still keep the loot.\n  - **Eager Volunteers:** When a mimic is revealed, deviant NPC Milk Maids may volunteer for milking if they’re at least half full.\n  - **AI Milk Maids:** Roleplay their eagerness to seek relief from mimics.\n\n## ✨ Improvements\n\n- ⚙️ **Traps MCM Cleanup:** Reorganized the Traps menu so settings are easier to find.\n- 📏 **Trap Effect Range:** A new MCM slider extends trap effects to followers farther away.\n\n## 🐛 Bug Fixes\n\n- 🧹 **Plugin Cleanup:** Removed dirty edits from the plugin.\n- 🔨 **Trapped Armor Removal:** Blacksmiths now properly remove trapped armor.\n- 🥛 **Thirsty Patrons:** Players can now reliably offer thirsty patrons a drink.\n- 🪵 **Mannequin Milk Glitch:** Prevented mannequins from trying to drink milk."
-        },
-        {
-          "version": "1.7.1",
-          "commit": "3de56b723c287586db1af9dbf02989b866cba1f8",
-          "date": "2026-11-22T21:57:26Z",
-          "changelog": "# 🥛 MME Extensions v1.7.1\n\nBug? In MCM > MME Extensions > Troubleshooting, turn on master papyrus toggle, reproduce your bug, than  Create Bug Report  button. Send to ChatGPT or post here.\n\n## 🌟 Major Features\n\n- **Mimics & Dungeon Worms:** Treasure chests can trigger encounters that drain your milk. The milkier you are, the higher the odds. Lucky you! ...Right? Mimics require an FNIS-compatible animation loader such as Pandora or Nemesis.\n- **Breast-Covering Animations:** Milk Maids cup their breasts when more than half full. Can't let them leak! Requires Open Animation Replacer (OAR).\n- **Breastfeeding Seduction:** Milk Maids can offer thirsty patrons a drink. Who's up for a sip?\n  - Use **Thirsty Patrons** in Magelight UI to find a random nearby patron.\n  - Use **Hey There** to make an offer to a specific target.\n  - A full Milk Maid may make an offer on her own.\n- **Breastfeeding Shout:** Drink any milk to learn the shout and use it to start a group breastfeeding scene. Fuz Roh AHHH!\n\n## 🔧 Minor Features\n\n- **Movement Sounds:** More breast slap sounds to choose from in the MCM.\n- **Corrupted Armor:** Treasure chests can corrupt equipped chest armor with tentacles or Dwemer attachments.\n- **Korean Translation:** Added Korean language support.\n\n## ✨ Improvements\n\n- **Skyrim.Net Narration:** Clearer instructions help NPCs stay in character.\n- **FOMOD & MCM:** Clarified wording and reorganized menus.\n- **Dwemer Armor Checks:** The blacksmith checks armor sooner and offers upgrades more reliably.\n- **Language Packs:** Polished existing translations.\n\n## 🐛 Bug Fixes\n\n- **Milk Maid Lore Book:** Skyrim.Net injects it only once per dialogue.\n- **NPC Context:** Fixed overlapping Skyrim.Net context updates.\n- **Skyrim.Net Config & Narration:** Fixed settings mismatches and narration triggers.\n- **MilkQuest & SexLab:** Fixed a MilkQuest warning and errors caused by missing SexLab voices."
-        },
-        {
-          "version": "1.6.0",
-          "commit": "58aab6807b495aaab4de4da967620de657f2f42c",
-          "date": "2026-11-16T03:21:54Z",
-          "changelog": "# 🥛 MME Extensions v1.6.0\n\nNew save recommended after armor overhaul. Troubleshoot > Recovery > Flush Special Armor MIGHT allow existing saves.\n\n## 🌟 Major Features\n- 👙 **Individual Armor Modifications:** Upgrades tracked per item, not armor name. Every outfit keeps its naughty secrets!\n- 🐄 **Breastfeeding Shout:** Milk Maids learn it by drinking milk. Includes milk-drinking effects, optional Skyrim.Net reactions, and MCM controls. Unleash the voice of dairy!\n\n## 🔧 Minor Features\n- 👏 **NPC Movement Sounds:** Nearby Milk Maids slap and flop, with a separate toggle and volume. Dairy orchestra!\n- 🎵 **Sound Variety:** Slaps vary with milk fullness, sneaking, and sprinting. Dairy soundtrack!\n- 🍼 **Consensual Breastfeeding:** AI Milk Maids ask first. No surprise deliveries!\n- 🌐 **MCM Translations:** Chinese and Russian options in FOMOD. International dairy!\n\n## ✨ Improvements\n- 👙 **Milk Maid Stories:** Trigger with new milking armor or after 8 hours. Familiar outfits, fewer surprises!\n- ✏️ **Label Editing:** Rename Magelight UI labels with the pen button.\n- 🥛 **Milk Maid Prompts:** Better recognition of their own status. Fewer dairy identity crises!\n- 🤖 **Decorators:** Natural descriptions replace code-like data. Characters, not spreadsheets!\n- 🪄 **Magelight UI:** Clearer grammar, descriptions, and terminology.\n- 📚 **Knowledge Pack:** Dedicated Milk Maid lore helps Skyrim.Net NPCs understand the dairy business!\n\n## 🐛 Bug Fixes\n- 🛑 **Movement Sounds:** Start and stop more responsively. Hold the applause!\n- 💗 **Arousal Checks:** Pause when required information is missing. Stop pestering the framework!\n- 👗 **Naked Orgasms:** Fixed invalid armor checks; milking continues. No outfit, no inspection!\n- 🐄 **Elsie Detection:** Skips checks when absent. No missing-maid searches!"
-        },
-        {
-          "version": "1.5.0",
-          "commit": "742c282af26d5187b89a5d22a825a027f3a57de6",
-          "date": "2026-11-02T02:50:34Z",
-          "changelog": "# 🥛 MME Extensions Changelog\n\n## 🌟 Major Features\n\n- 🤖 **Mage UI Behavior Manager:** Customize how Skyrim.Net NPCs speak and act during MME events.\n- 🪄 **Magelight UI Dashboard:** Optional Milk Maid status tracker with commands for naughty antics.\n- 🥛 **Improved Milk Curse:** Now boosts milk amounts for existing Milk Maids, not just new ones.\n\n## 🔧 Minor Features\n\n- 🍼 **Post-Milking Narration:** Skyrim.Net knows who's been milked. No more endless begging!\n- 🤖 **Milk Maid Decorators:** Better status tracking and AI awareness.\n- ⚙️ **MME Controls:** Essential original MME buttons mirrored in the Extensions main menu.\n- 🧪 **Lactacid Boost:** Adjustable milk production boost in Fixed Milk Mode.\n- 💦 **Oninus Lactic NG:** Milk leaks at 100% capacity.\n- 🐙 **Estrus Unified:** Compatibility for eggnancy and tentacle antics.\n- 📦 **Trapped Chest MCM:** Cleaner, simpler settings.\n- 🤖 **Curse Awareness:** Skyrim.Net recognizes trapped-chest magic curses for narration.\n\n## 🐛 Bug Fixes\n\n- 🧪 **Lactacid:** Fixed an overly active script.\n- 🍈 **Debuff Display:** Fixed milk weight and movement speed penalty displays in the MCM.\n- 🍼 **SexLab P+:** Stopped empty-source milking restarts between stages; added participant checks and gated diagnostics.\n- 💬 **Narration:** No more false claims of self-milking or completely emptied milk reserves.\n- 🐙 **SexLab & OStim:** Locked armor stays equipped during intimate scenes. Those tentacles are clingy!"
-        },
-        {
-          "version": "1.4.1",
-          "commit": "1a8d542a858b205aee9fdebfbde0e12a0221a1f0",
-          "date": "2026-10-25T18:46:04Z",
-          "changelog": "# 🥛 MME Extensions Changelog\n\n## 🌟 Major Features\n\n- 🍼 **JUGS Mod Compatibility:** Added JUGS integration and related bug fixes. You can now erotically share your milk with some extra flavor!\n- 🍈 **Breast Weight & Movement Penalties:** New MCM options to configure optional movement speed and weight debuffs. Big tits weigh you down!\n- 👏 **Breast Slapping Sounds:** When milk capacity exceeds 50%, movement triggers playful tit-slapping sound effects. Every step deserves a round of applause!\n- 🎬 **Experimental OStim-Only Mode:** New FOMOD installation option for an OStim-only experience. WARNING: SexLab-based expansions, including Elsie Lavache, Devious Devices, and JUGS, are not supported in this mode. Some pleasures simply don't mix!\n- 🍑 **BodySlide Scaling:** New sliders to customize body scaling as Milk Maid levels increase. The higher your level, the thiccer you get!\n\n## 🔧 Minor Features\n\n- 💦 **Arousal Reactions:** Notifications and sounds are now more selective, focusing on milk-related targets, such as milk drinkers and Milk Maids.\n\n## 🐛 Bug Fixes\n\n- 🥛 **SexLab P+ Breastfeeding:** Fixed an issue where breastfeeding selected the wrong milk source. No more breastfeeding men!\n- 🔗 **Devious Devices Detection:** Fixed restraint checks triggering even when Devious Devices wasn't installed. No more imaginary restraints!"
-        },
-        {
-          "version": "1.3.1",
-          "commit": "5968d1edb2edea4c1b47a53551b8b2333f314768",
-          "date": "2026-10-18T17:54:17Z",
-          "changelog": "# Skyrim MME Extensions Changelog\n\n## 🌟 Major Features\n\n- 🔥 **SexLab P+ Compatibility:** New FOMOD patch for an upgraded SexLab experience. More pleasure, faster delivery! (Credits: Thorax339)\n- 🥛 **Elsie Lavache Compatibility:** New FOMOD patch extending MME Extensions' erotic breastfeeding features to Elsie's bimbo milkmaids. Also fixes old dialogue tree bugs and Papyrus errors. Those girls deserve some proper attention! (Credits: venomr)\n- 💦 **Arousal Reactions:** New erotic flavor notifications and sounds whenever someone crosses an arousal threshold. Someone's getting a little too excited!\n- 🍒 **Breast Jiggles:** Added lewd breast-jiggling notifications and sound effects. Gravity has never sounded so naughty!\n\n## 🔧 Minor Features\n\n- 🔓 **Armor Removal:** Parasite and similar locking armor can now be removed from followers through the MCM Misc tab or blacksmith dialogue. That's what friends are for!\n- 🎭 **Devious Armor Equip Effects:** Added special animations and story sequences for NPCs equipping devious milk-sucking armor. Getting dressed has become quite the performance!\n- 🔁 **Repeat Performances:** These animations can now repeat with minor variations. Some outfits just love making an entrance!"
-        },
-        {
-          "version": "1.2.1",
-          "commit": "24623bbf5f2223246d8099473a195e5806ce3b98",
-          "date": "2026-10-08T21:13:20-07:00",
-          "changelog": "## 1.2.1\n\n- 🥛 Silly milk-drinking notifications now play after automatic town milk drinking.\n  - Unique NPCs are more likely to drink than generic NPCs.\n  - Less horny guards.\n\n- 🐙 New introductory stories play the first time Tentacle or Dwemer Armor is fitted by a blacksmith.\n\n- ⚙️ Added a new kinky Dwemer milking attachment that can be fitted inside your armor by a blacksmith.\n\n- 🔓 Followers no longer get permanently stuck in Devious Armor after triggering booby-trapped chests.\n\n- 👙 Added more MCM control over breast-growth armor stripping.\n  - By default, heavier armor strips before lighter armor and clothing.\n\n- 🗣️ Skyrim.Net narration prompts are now sillier."
-        }
-      ],
-      "external_url": "https://www.loverslab.com/files/file/50820-mme-milk-mod-economy-extensions/",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.jpg",
-        "sha": "7631ed82a0d8804365fea90db76f709c680032d3",
-        "commit": "5422f6c046e673790c53fa87412ebd72e75875b9",
-        "width": 1672,
-        "height": 941
-      },
-      "stats": {
-        "downloads": 122,
-        "endorsements": 1
       }
     },
     {
@@ -4742,7 +4748,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 539,
+        "downloads": 540,
         "endorsements": 0
       }
     },
@@ -6592,7 +6598,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3137,
+        "downloads": 3138,
         "endorsements": 2
       }
     },
@@ -6637,7 +6643,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1572,
+        "downloads": 1574,
         "endorsements": 0
       }
     },
@@ -6727,7 +6733,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5634,
+        "downloads": 5637,
         "endorsements": 6
       }
     },
@@ -6952,7 +6958,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3475,
+        "downloads": 3476,
         "endorsements": 0
       }
     },
@@ -7402,7 +7408,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 178,
+        "downloads": 179,
         "endorsements": 0
       }
     },
@@ -7447,7 +7453,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1000,
+        "downloads": 1002,
         "endorsements": 1
       }
     },
@@ -7717,7 +7723,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2851,
+        "downloads": 2853,
         "endorsements": 2
       }
     },
@@ -8437,7 +8443,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3291,
+        "downloads": 3293,
         "endorsements": 4
       }
     },
@@ -8482,7 +8488,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 667,
+        "downloads": 668,
         "endorsements": 0
       }
     },
@@ -8572,7 +8578,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 798,
+        "downloads": 799,
         "endorsements": 1
       }
     },
@@ -8617,7 +8623,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1310,
+        "downloads": 1311,
         "endorsements": 0
       }
     },
@@ -8662,7 +8668,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2215,
+        "downloads": 2217,
         "endorsements": 2
       }
     },
@@ -8797,7 +8803,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 648,
+        "downloads": 649,
         "endorsements": 0
       }
     },
@@ -10162,7 +10168,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1067,
+        "downloads": 1068,
         "endorsements": 0
       }
     },
@@ -10477,7 +10483,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1017,
+        "downloads": 1018,
         "endorsements": 0
       }
     },
@@ -10882,7 +10888,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1590,
+        "downloads": 1591,
         "endorsements": 0
       }
     },
@@ -10927,7 +10933,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1126,
+        "downloads": 1128,
         "endorsements": 0
       }
     },
@@ -11017,7 +11023,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3014,
+        "downloads": 3017,
         "endorsements": 6
       }
     },
@@ -11107,7 +11113,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3809,
+        "downloads": 3811,
         "endorsements": 2
       }
     },
@@ -12142,7 +12148,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3875,
+        "downloads": 3878,
         "endorsements": 2
       }
     },
@@ -12412,7 +12418,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3223,
+        "downloads": 3224,
         "endorsements": 2
       }
     },
@@ -12727,7 +12733,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 485,
+        "downloads": 486,
         "endorsements": 0
       }
     },
@@ -12952,7 +12958,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2243,
+        "downloads": 2245,
         "endorsements": 0
       }
     },
@@ -12997,7 +13003,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1416,
+        "downloads": 1417,
         "endorsements": 1
       }
     },
@@ -13492,7 +13498,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 694,
+        "downloads": 695,
         "endorsements": 0
       }
     },
@@ -13762,7 +13768,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1951,
+        "downloads": 1952,
         "endorsements": 0
       }
     },
@@ -14572,7 +14578,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 791,
+        "downloads": 792,
         "endorsements": 0
       }
     },
@@ -15022,7 +15028,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1762,
+        "downloads": 1764,
         "endorsements": 2
       }
     },
@@ -15067,7 +15073,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 416,
+        "downloads": 417,
         "endorsements": 0
       }
     },
@@ -15157,7 +15163,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 533,
+        "downloads": 534,
         "endorsements": 0
       }
     },
@@ -15427,7 +15433,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 600,
+        "downloads": 601,
         "endorsements": 0
       }
     },
@@ -15562,7 +15568,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4630,
+        "downloads": 4633,
         "endorsements": 2
       }
     },
@@ -15832,7 +15838,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1175,
+        "downloads": 1176,
         "endorsements": 0
       }
     },
