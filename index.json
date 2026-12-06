@@ -1,8 +1,68 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T13:39:40.019Z",
-  "stats_as_of": "2026-12-06T13:39:17.084Z",
+  "generated_at": "2026-12-06T14:12:20.643Z",
+  "stats_as_of": "2026-12-06T14:07:22.891Z",
   "plugins": [
+    {
+      "id": "plugins/galanx/intelengine-npc-autonomy-faction-politics",
+      "plugin_id": "galanx.intelengine-npc-autonomy-faction-politics",
+      "type": "listing",
+      "title": "IntelEngine: AI-Driven Dungeon Master",
+      "tagline": "Stories, quests and a Skyrim that moves on while you're away: people with lives of their own, who remember you.",
+      "author": "galanx",
+      "tags": [
+        "actions",
+        "autonomy",
+        "immersion",
+        "storytelling",
+        "scheduling",
+        "travel",
+        "quests",
+        "faction politics",
+        "world simulation"
+      ],
+      "nsfw": false,
+      "icon": "gamemaster",
+      "mods": [],
+      "first_published": "2026-12-05T10:21:02-08:00",
+      "last_updated": "2026-12-06T14:11:43Z",
+      "version": "4.1.0",
+      "history": [
+        {
+          "version": "4.1.0",
+          "commit": "f1d17360baf8693a0749c299349e3ac89447521c",
+          "date": "2026-12-06T14:11:43Z",
+          "changelog": "Everything since 4.0.4 and both test builds. Upgrading? Set `intel_story_dm`'s timeout to 150.\n\n**New**\n- **Title stories** (experimental): as a guild's head or a Thane, matters to rule on, a contract to grant or refuse, petitions the court won't hear.\n- **People who know you greet you**, by how long you were gone; a stranger may join your table.\n- **NPCs remember** what they say to each other.\n- **Thanks besides gold**, **experience** for what you did, and **stories that lead to followers you never met**.\n\n**Fixed**\n- A crash leaving a building someone was walking into.\n- The civil war no longer ends behind your back; battles gather in open country, not at a city's gate; factions with an unfinished questline are held from the load.\n- Stories: switched off means off; no animals cast; a story's people live in its town; slower models' stories arrive; cut-off answers go to the diary slot; an unanswered offer is no refusal; a talk that settles nothing no longer stalls; a lost decision is asked again; a keepsake taken back ends the quest.\n- Scenes between NPCs no longer go quiet; kinds switched off are not asked for; the log says what became of each.\n- Rumors count only once said near you; an informant never \"heard it from you\"; who keeps a secret depends on who they are.\n- Visitors: nobody walks into your home unasked; set down at the door, not through the floor; they speak as they arrive, from close by; a lost line is said after all; they stand by; chatter no longer makes them wait; a follow order ends their wait; no repeat visit after restarts; a dashboard order that fails says why.\n- Who is close to you: the game's rank no longer decides it; nobody claims travels you never made; former followers take part again; a follower apart for days no longer counts as following; a meeting's host sets out; a waiting follower knows where they are.\n- A greeting you walk away from lapses; \"downstairs\" in a one-floor inn goes to a bed; your Windows name is kept out of the log."
+        },
+        {
+          "version": "4.0.4",
+          "commit": "9833f8d2a2d35c68124c8389bb2108a6f83967d7",
+          "date": "2026-12-05T10:21:02-08:00",
+          "changelog": "Covers 4.0.2, 4.0.3 and 4.0.4. Install over any 4.0; saves and settings carry over.\n\n**4.0.4**\n- **What a story hides in a home is within reach**: in a container on level floor near the thief's bed (not a shelf, table or stairs), or else on the bed. Anything an earlier version put out of reach is moved the next time you walk in, and the journal's marker follows. Taking it back is not theft.\n- **No frame hitch while it searches**: the search is spread over a few frames (0.23 ms of a frame at most, measured).\n- **\\\"Bring me some food\\\" is no longer dog food**: what someone asks for in talk goes to the story writer in their own words, not matched against every item in the load order.\n\n**4.0.3**\n- **A request made in talk starts a story** instead of a one-step errand: the town's story writer writes it, with the asker and their reason, and they come back to offer it in their own words. When no story can begin, it stays talk.\n- **You answer in talk**: say yes or no to the one who asked; the choice window comes only if nothing could be made of your words. \\\"Take me to Dragonsreach\\\" is still its own request.\n\n**4.0.2**\n- **One switch for all work**: with \\\"Story type: someone has work for you\\\" off, nothing new goes into the journal. The six \\\"Quest kinds\\\" switches are gone.\n- **Fewer fixed stories**: the writer gets three tries, small slips are mended, and a fixed story (thief, bad blood, murder) is not told twice.\n- **A thief's loot can be found**: the marker leads to the thief's home, then to the hiding place.\n- **\\\"Upstairs\\\" and \\\"downstairs\\\"** only when you said that word.\n\nTested on Skyrim SE 1.5.97; 4.0.3 and 4.0.4 also on 1.6.640, 1.6.1170 and 1.7.104."
+        }
+      ],
+      "external_url": "https://github.com/galanx/IntelEngine-GamePlugin/releases/latest",
+      "languages": [
+        "en",
+        "de",
+        "zh",
+        "ru",
+        "ko",
+        "ja"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "8cc6c5761cec11bc2b748be62566c8f50b002f54",
+        "commit": "f1d17360baf8693a0749c299349e3ac89447521c",
+        "width": 1672,
+        "height": 941
+      },
+      "stats": {
+        "downloads": 670,
+        "endorsements": 11
+      }
+    },
     {
       "id": "plugins/severause/magelight-ui",
       "plugin_id": "severause.magelight-ui",
@@ -88,57 +148,8 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 275,
+        "downloads": 276,
         "endorsements": 6
-      }
-    },
-    {
-      "id": "plugins/galanx/intelengine-npc-autonomy-faction-politics",
-      "plugin_id": "galanx.intelengine-npc-autonomy-faction-politics",
-      "type": "listing",
-      "title": "IntelEngine: NPC Autonomy & Faction Politics",
-      "tagline": "Give Skyrim’s NPCs agency: tasks, schedules, autonomous stories, and faction politics.",
-      "author": "galanx",
-      "tags": [
-        "actions",
-        "autonomy",
-        "immersion",
-        "storytelling",
-        "scheduling",
-        "travel",
-        "quests",
-        "faction politics",
-        "world simulation"
-      ],
-      "nsfw": false,
-      "icon": "gamemaster",
-      "mods": [],
-      "first_published": "2026-12-05T10:21:02-08:00",
-      "last_updated": "2026-12-05T10:21:02-08:00",
-      "version": "4.0.4",
-      "history": [
-        {
-          "version": "4.0.4",
-          "commit": "9833f8d2a2d35c68124c8389bb2108a6f83967d7",
-          "date": "2026-12-05T10:21:02-08:00",
-          "changelog": "Covers 4.0.2, 4.0.3 and 4.0.4. Install over any 4.0; saves and settings carry over.\n\n**4.0.4**\n- **What a story hides in a home is within reach**: in a container on level floor near the thief's bed (not a shelf, table or stairs), or else on the bed. Anything an earlier version put out of reach is moved the next time you walk in, and the journal's marker follows. Taking it back is not theft.\n- **No frame hitch while it searches**: the search is spread over a few frames (0.23 ms of a frame at most, measured).\n- **\\\"Bring me some food\\\" is no longer dog food**: what someone asks for in talk goes to the story writer in their own words, not matched against every item in the load order.\n\n**4.0.3**\n- **A request made in talk starts a story** instead of a one-step errand: the town's story writer writes it, with the asker and their reason, and they come back to offer it in their own words. When no story can begin, it stays talk.\n- **You answer in talk**: say yes or no to the one who asked; the choice window comes only if nothing could be made of your words. \\\"Take me to Dragonsreach\\\" is still its own request.\n\n**4.0.2**\n- **One switch for all work**: with \\\"Story type: someone has work for you\\\" off, nothing new goes into the journal. The six \\\"Quest kinds\\\" switches are gone.\n- **Fewer fixed stories**: the writer gets three tries, small slips are mended, and a fixed story (thief, bad blood, murder) is not told twice.\n- **A thief's loot can be found**: the marker leads to the thief's home, then to the hiding place.\n- **\\\"Upstairs\\\" and \\\"downstairs\\\"** only when you said that word.\n\nTested on Skyrim SE 1.5.97; 4.0.3 and 4.0.4 also on 1.6.640, 1.6.1170 and 1.7.104."
-        }
-      ],
-      "external_url": "https://github.com/galanx/IntelEngine-GamePlugin/releases/latest",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.png",
-        "sha": "2481c81c05b48de522dea56a269a1803f5be32f9",
-        "commit": "9833f8d2a2d35c68124c8389bb2108a6f83967d7",
-        "width": 1672,
-        "height": 941
-      },
-      "stats": {
-        "downloads": 670,
-        "endorsements": 11
       }
     },
     {
@@ -865,7 +876,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 300,
+        "downloads": 301,
         "endorsements": 1
       }
     },
@@ -1421,7 +1432,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 77,
+        "downloads": 78,
         "endorsements": 0
       }
     },
@@ -3642,7 +3653,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 134,
+        "downloads": 135,
         "endorsements": 0
       }
     },
@@ -4583,7 +4594,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1475,
+        "downloads": 1476,
         "endorsements": 2
       }
     },
@@ -5885,7 +5896,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1258,
+        "downloads": 1259,
         "endorsements": 5
       }
     },
@@ -6477,7 +6488,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 155,
+        "downloads": 156,
         "endorsements": 0
       }
     },
@@ -6581,7 +6592,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3117,
+        "downloads": 3119,
         "endorsements": 2
       }
     },
@@ -6626,7 +6637,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1562,
+        "downloads": 1563,
         "endorsements": 0
       }
     },
@@ -6716,7 +6727,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5611,
+        "downloads": 5612,
         "endorsements": 6
       }
     },
@@ -6941,7 +6952,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3462,
+        "downloads": 3464,
         "endorsements": 0
       }
     },
@@ -8426,7 +8437,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3275,
+        "downloads": 3276,
         "endorsements": 4
       }
     },
@@ -8471,7 +8482,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 666,
+        "downloads": 667,
         "endorsements": 0
       }
     },
@@ -9056,7 +9067,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 593,
+        "downloads": 594,
         "endorsements": 0
       }
     },
@@ -10736,7 +10747,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 586,
+        "downloads": 587,
         "endorsements": 1
       }
     },
@@ -10871,7 +10882,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1580,
+        "downloads": 1581,
         "endorsements": 0
       }
     },
@@ -10916,7 +10927,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1119,
+        "downloads": 1120,
         "endorsements": 0
       }
     },
@@ -11006,7 +11017,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3002,
+        "downloads": 3004,
         "endorsements": 6
       }
     },
@@ -11096,7 +11107,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3791,
+        "downloads": 3793,
         "endorsements": 2
       }
     },
@@ -11501,7 +11512,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 728,
+        "downloads": 729,
         "endorsements": 0
       }
     },
@@ -12131,7 +12142,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3859,
+        "downloads": 3861,
         "endorsements": 2
       }
     },
@@ -13796,7 +13807,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 376,
+        "downloads": 377,
         "endorsements": 0
       }
     },
@@ -14741,7 +14752,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1313,
+        "downloads": 1314,
         "endorsements": 0
       }
     },
@@ -15551,7 +15562,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4612,
+        "downloads": 4614,
         "endorsements": 2
       }
     },
