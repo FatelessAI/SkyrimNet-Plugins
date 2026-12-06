@@ -1,8 +1,97 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T04:00:32.701Z",
-  "stats_as_of": "2026-12-06T04:00:32.575Z",
+  "generated_at": "2026-12-06T04:18:47.767Z",
+  "stats_as_of": "2026-12-06T04:18:47.647Z",
   "plugins": [
+    {
+      "id": "plugins/severause/magelight-ui",
+      "plugin_id": "severause.magelight-ui",
+      "type": "listing",
+      "title": "Magelight UI",
+      "tagline": "GPU-rendered web pages inside Skyrim SE, AE and VR. Runs SkyrimNet’s dashboard and chat and SeverActions’ menus, and lets any mod build its UI in HTML, CSS and JavaScript.",
+      "author": "severause",
+      "tags": [],
+      "nsfw": false,
+      "icon": "package",
+      "mods": [
+        {
+          "name": "SeverActions.esp",
+          "file": "severactions.esp",
+          "required": true
+        }
+      ],
+      "first_published": "2026-10-25T23:32:17Z",
+      "last_updated": "2026-12-06T04:17:46Z",
+      "version": "1.11.0",
+      "history": [
+        {
+          "version": "1.11.0",
+          "commit": "70b40c521505d6e1ec7b4aacffcfb9a647ab0219",
+          "date": "2026-12-06T04:17:46Z",
+          "changelog": "## Magelight UI 1.11.0\n\n**One list for mod pages**\n- A mod can now put its page in a list instead of taking a key for it. Press the Magelight key (PageUp by default) with no page open: the list comes up as a grid of cards. Arrow keys or the mouse choose, Enter or a click opens, typing searches, Escape closes\n- Only mods that asked to be listed show, so with none installed the key does what it did before\n- It also opens over the main menu, with the pages that work there\n- VR controller or gamepad: set a chord in `Magelight.json`, e.g. `\"launcher\": { \"padChord\": { \"modifier\": \"leftShoulder\", \"button\": \"start\" } }` (`vrChord` for VR). None is set by default\n- `\"launcher\": { \"enabled\": false }` turns the list off\n\n**Typing**\n- Pages get normal typing on PCs where the game holds the keyboard exclusively (before: no keys until an alt-tab)\n- A held key repeats when Magelight passes keys to the page itself, so Backspace no longer needs a tap per letter\n\n**For mod authors**\n- Manifest `\"launcher\": true` or `{ \"title\", \"icon\" }` on a view: it gets a card and `hotkey` becomes optional. The page needs no change. Rely on the list alone? Set `\"minHost\": \"1.11.0\"`\n- `SetViewLauncherEntry(view, desc)` lists a view your plugin created; an `open` callback lets you open it your own way. Gate on `hostVersionNumber >= 11100`\n- Papyrus: `SetLauncherEntry` / `ClearLauncherEntry`, with ModEvent `Magelight_LauncherOpen` for the callback form\n- A DLL that registers before Magelight reads the manifests now adopts its manifest mod, instead of losing its views\n- `ModHandle` / `ViewHandle`: clearer names for `ModId` / `ViewId` (same types)\n- MagelightCP (Cyberpunk 2077) has the same list, on its own key; a script opens it with `Magelight_OpenModList()`\n- Heads-up: a host message calls `window.<channel>` before `magelight.on(channel)`, so never name a channel after a global function (now in `SDK.md`)\n- Docs: `MANIFEST.md`, \"The mod list\""
+        },
+        {
+          "version": "1.10.0",
+          "commit": "684a5c0ec2d2e1188a4281b17c8630b308568989",
+          "date": "2026-11-28T16:42:03Z",
+          "changelog": "## Magelight UI 1.10.0\n\n**Screen readers**\n- Every Magelight page can now be read aloud, with an assistive plugin that speaks through NVDA or another screen reader: the focused control, the selected item in a list or tabs, text as you type, chat lines and notifications, dialogs, and a page's title when it opens. Password fields are never passed on\n- Without such a plugin nothing changes, and pages do no extra work\n\n**Memory**\n- Pages you haven't opened yet stop holding memory: a page that frees its memory while closed now also does so before its first open, and loads again when you open it. With twenty or more pages that can be a few hundred MB of video memory back. `\"hibernateNeverShown\": false` turns it off\n\n**Controls**\n- Controls come back after a scene that starts while a page is open (OStim's free camera, sitting down, crafting menus). Before, moving and looking could stay off after the scene\n\n**Loading screens**\n- A mod can now draw one of its pages over the loading screen, on top of the game's art. Nothing changes unless a mod asks for it. `\"loadingScreenPages\": false` keeps every page off loading screens. Thanks to heathbrownkeyworks for this one\n\n**For mod authors**\n- `SetViewLoadingScreen(view, on)` / manifest `\"loadingScreen\": true`: a loading-screen page. Send it what it shows before the load (the main thread is busy loading); it takes no input. Docs: \"Pages on loading screens\"\n- `SetAccessibilityListener(mod, fn, user)`: what a screen reader would say about the shown pages, as JSON messages. Page side: `magelight.a11y.announce(text)` and `data-ml-a11y=\"off\"`; real controls, labels and `aria-live` regions make a page read well. Docs: \"Screen readers\"\n- `GetUIModeView()`: the view that holds UI mode, whichever mod owns it\n- `hibernateMs` now also releases a never-shown view; its first show brings a second `ViewDomReady`, so send its state then\n- Gate on `hostVersionNumber >= 11000` and `QueryCapability(\"loadingScreen\")` / `(\"a11y\")` / `(\"uiModeView\")`"
+        },
+        {
+          "version": "1.9.3",
+          "commit": "9e8c7273c4ad8ef7813f58cb8944f70ad6cfe3f0",
+          "date": "2026-11-18T01:42:29Z",
+          "changelog": "## Magelight UI 1.9.3\n\n\n**Community Shaders HDR**\n- Pages now show with HDR on. Before, they opened (the game paused) but nothing appeared: HDR copied its picture over them. They now draw with the game's menus, at Community Shaders' UI brightness\n- No more black rows and panels in pages with HDR or frame generation. Magelight spots what they do and draws a way it doesn't affect. If you turn HDR on in game, restart\n\n**Game menus and controls**\n- The Tween, Stats and Level Up menus work again while a mod keeps a page on screen (with Streamline, an upscaler, ENB or Smooth Motion)\n- Closing a page no longer turns back on a control another mod had turned off, like movement or the POV switch\n\n**Memory**\n- When the game runs out of video memory (the stutter point), Magelight lets go of hidden pages and loads them again once there's room. Pages a mod is showing are never touched. `\"videoMemoryGuard\": false` turns it off\n- Painting uses 4 threads instead of up to 8 (`\"rendererThreads\"`), and hidden pages' timers slow down (`\"throttleHiddenTimers\": false` to keep them at full rate)\n\n**Pages and VR**\n- A mod's fullscreen page can let clicks through its empty parts to another mod's page below, flat and VR\n- VR: clicks go to the panel the laser is on when two fullscreen pages overlap, and buttons stop looking hovered when the laser leaves\n- Pages kept outside `Data\\Magelight` (a mod that also supports another UI host) now load their scripts and styles\n\n**For mod authors**\n- `SetViewHitTest(view, kHitTestContent)` / manifest `\"hitTest\": \"content\"`: the pointer takes your view only where the page has an element. Use `pointer-events: none` on the fullscreen wrapper\n- `AddPageRoot(mod, folder)`: pages outside `Data\\Magelight` can read files above their own folder. Call it before `CreateViewEx`\n- Manifest `\"hiddenTimers\": \"full\"` keeps a hidden page's timers at full rate. A view can be released for video memory like for low memory, so handle `ViewReloaded`"
+        },
+        {
+          "version": "1.9.0",
+          "commit": "bccae7c75ec619f6ab9387658fae04a609325cdc",
+          "date": "2026-11-14T01:09:26Z",
+          "changelog": "## Magelight UI 1.9.0\n\n\n**Low memory, fixed properly**\n- 1.8.0's guard was too strict: it refused pages on PCs that play close to their memory limit, even when there was plenty of room for them. Now a page opens the moment what it needs is free (about 128 MB if it's already loaded, 320 MB to load it, at 1080p)\n- A page file that can still grow now counts as room\n- The notice now says what's short: Windows' memory limit (RAM + page file). That's the second number of \"Committed\" under Performance > Memory in Task Manager, not the percentage. A larger page file raises it\n- `\"lowMemoryFloorMB\"` now defaults to 320 (was 768); `0` still turns it off\n\n**Shared keyboard**\n- Two mods' pages on screen can share the keyboard when both support it: click the other page to type there, click back to return, without closing either\n\n**ENB**\n- Setups using the game's own device behind ENB (`\"composite\": \"engine\"`, or Smooth Motion with Streamline) have drawn pages in the game's frame since 1.8.0. They get the page thread back: it now hands its drawing to the game as recorded frames (`\"pageGpu\": \"async\"`, the new default)\n- If pages misbehave, set `\"pageGpu\": \"deferred\"` in `Magelight.json` and send the log\n\n**Under the hood**\n- Magelight now runs on Ultralight 2.0.0-beta.3\n\n**For mod authors**\n- `SetViewFocusSharing` with `kFocusShareGive` / `kFocusShareTake`, or `\"shareFocus\"` / `\"acceptFocus\"` in the manifest: a click moves the keyboard and IME to your view while UI mode stays the holder's. `KeyFocusGained` / `KeyFocusLost` tell both mods. Gate on `hostVersionNumber >= 10900`\n- `UIModeRefused` `low memory` now comes only when that view's page doesn't fit, so asking again works as soon as there's room. No ABI change"
+        },
+        {
+          "version": "1.8.0",
+          "commit": "f5e2bd0df44936385f995932f1da6ae5d4aa8505",
+          "date": "2026-11-09T01:32:00Z",
+          "changelog": "## Magelight UI 1.8.0\n\nIncludes everything from 1.7.2, which wasn't released on its own.\n\n**Fixes**\n- Right-clicking selected text in a page's text box (SkyrimNet's dashboard, for one) no longer turns the UI off until you restart. The Menu key and Shift+F10 are fixed too\n- An error in one mod's page no longer shuts off every page: only that action fails, and `Magelight.log` names it\n- Pages no longer stop working at load with ENB and NVIDIA Smooth Motion together\n\n**Low memory**\n- When Windows is nearly out of memory, Magelight stops opening new pages and lets go of hidden ones instead of turning the UI off. Pages on screen stay, and the rest come back once memory recovers\n- If you see the low memory notice often, make your Windows pagefile larger: it's the whole game running out, not Magelight\n- `\"lowMemoryFloorMB\"` in `Magelight.json` sets the threshold (768 MB by default, `0` turns it off)\n\n**SimpleIME**\n- SimpleIME now types into pages, and Google Japanese Input no longer stalls the game\n- In SimpleIME's tool window (F2), set the IME window position to \"Based on cursor position\" or \"None\"\n- Smoothest typing: set SimpleIME's `enable_mod = false`, and Magelight's own IME handles Japanese, Chinese and Korean\n\n**For mod authors**\n- `contextmenu` still reaches you, but WebKit's menu is cancelled and hidden from you: `defaultPrevented` shows only your own `preventDefault()`, so your own menus work as before\n- Let other plugins read keys while you hold UI mode: `kUIModeFlagPassPolledKeys`, `SetViewPolledKeys` or `\"polledKeys\"`. Gate on `hostVersionNumber >= 10800`\n- While memory is low, `RequestUIMode` for a view not on screen is refused (`low memory`) and hidden views are released: send state again on `ViewReloaded`\n- A C++ exception leaving your JS listener or callback no longer ends the overlay; the log names it"
+        },
+        {
+          "version": "1.7.1",
+          "commit": "16c92ce3e0eb7d99de1a4f8edbda80409c5958d3",
+          "date": "2026-10-31T12:44:36Z",
+          "changelog": "## Magelight UI 1.7.1\n\nIncludes everything from 1.7.0.\n\n**Pages run on their own thread (flat Skyrim)**\n- A page's scripts, layout and painting no longer take time out of the game's frame, so a heavy page costs its own frame rate, not yours\n- A page stuck in a script freezes the pages, not the game, and you can still close it\n- If something misbehaves, add `\"pageThread\": false` to `Magelight.json`. Skyrim VR is unchanged\n\n**Pages at the main menu (flat Skyrim)**\n- Pages can now open at the main menu when a mod asks for them there\n- Other pages still start with the game, and aren't drawn over the main menu when you quit back to it\n\n**Fixes**\n- Long freeze when opening a heavy page, reported with Sanguine's Trade's Ledger\n- Page rows turning black behind Community Shaders' frame generation\n- Crash at start when the game folder's name isn't plain English\n- Pages ignoring the keyboard until you alt-tab, seen on a few PCs\n- A page that runs long no longer loses mouse releases or focus changes\n\n**VR**\n- Squeeze the grip while pointing at a page to grab it: it follows your laser, and the same hand's stick turns it or moves it closer and further away\n- The game's red quill pointer no longer shows at the edges of a page\n\n**For mod authors**\n- On flat Skyrim, JS listeners and other render-thread callbacks now run on the page thread. Never touch game state from one: use `PostGameTask`\n- UI mode requested at the main menu now opens your page, so **guard the request if your page needs a loaded game**\n- `SetViewMainMenu` and the manifest key `\"mainMenu\"` make a main-menu page ahead of time\n- API paths are UTF-8, so build page paths with `u8string()`\n- New in VR: `kVRPlacementAtGaze` and `vr.atGaze` open a view where the player is looking\n\nThanks to **ColdSun** for the page thread!"
+        },
+        {
+          "version": "1.6.0",
+          "commit": "7790dbb653ebbaa56ae9168a7e3afebf3eebccab",
+          "date": "2026-10-28T16:50:21Z",
+          "changelog": "Magelight UI 1.6.0 - Nexus changelog\n\n- Gamepad support for pages that opt in (flat only): the d-pad and left stick move between a page's controls, A presses, B goes back or closes the page, and the right stick scrolls.\n- While such a page is open the controller belongs to it: no button draws a weapon, attacks, sprints or shouts behind the page, and the B that closes it does not open the Tween menu.\n- The button that opened a page does nothing in it until you let go of it.\n- Pages that did not opt in, and other mods' own gamepad handling, behave as before.\n- Magelight.json: \"gamepad\": { \"enabled\": false } turns the gamepad layer off for every page; \"glyphs\": \"playstation\" (or \"generic\") labels the buttons for another controller.\n- For mod authors: SetViewGamepad / GetViewGamepadState, the manifest key \"gamepad\" and the page helper window.magelight.gamepad, with a keys style (no script needed) and a navigation style (focus scopes, tabs, button prompts, an optional stick cursor). Gate on hostVersionNumber >= 10600 or QueryCapability(\"gamepad\"); see CHANGELOG.md and docs/CPP.md.\n- Thanks to ColdSun for the gamepad layer."
+        },
+        {
+          "version": "1.5.1",
+          "commit": "6c07d7f4370065d108c7d08a0376aae3b01c92ff",
+          "date": "2026-10-27T00:52:28Z",
+          "changelog": "## Magelight UI 1.5.1\n\nA small fix release on top of 1.5.0, all about the mouse cursor:\n\n- **Crash fix:** mods that read the game's cursor every frame could crash the game alongside Magelight, often as a chat page opened. Fixed.\n- **Menus over pages:** opening a context or item menu over a page no longer rebuilds the game's cursor.\n- **Cursor stays in the game:** while a page has the mouse, the Windows cursor can no longer wander onto another monitor.\n\nBoth cursor changes are flat-screen only and can be turned off in `Magelight.json` (`\"pinGameCursor\": false`, `\"clipCursor\": false`). VR is unchanged."
+        },
+        {
+          "version": "1.5.0",
+          "commit": "68533530c8d3f04593ab710ddaa55f28811c29a6",
+          "date": "2026-10-25T23:32:17Z",
+          "changelog": "Magelight UI 1.5.0\n\nMagelight now runs on Ultralight 2.0, the newest version of the web engine behind every Magelight page. Pages look the same, run a little lighter, and a long list of fixes comes with it.\n\nHighlights\n- Japanese, Chinese and Korean typing: the IME's candidate list now shows inside the page, so you no longer pick characters blind. It matches the text field's font and the page's colours. (Thanks to Dekana, who built and tested this.)\n- Escape while typing with an IME only closes the candidate list or clears the word you're typing. It no longer closes the chat and loses your text. With Korean, one Escape commits the syllable and closes, as in Windows.\n- Fixed a crash and an \"overlay disabled\" problem for players using CrashLogger 1.23 or newer: an error in any mod's page could take down the UI or the game. Pages now run on their own stack and errors stay inside the page.\n- Opening a page no longer makes your character sheathe their weapon or drop a readied spell.\n- HUD-style views (widgets that don't take clicks) now show during play with ENB, ReShade and other graphics wrappers.\n- Opening and closing pages no longer rebuilds the game's cursor, which could crash some cursor mods. The Journal and Inventory keep their cursor too.\n- Alt-tabbing no longer fills Magelight.log with false \"stall\" reports.\n\nSmaller improvements\n- Pages that load in the background open with their images already drawn.\n- Memory used by hidden pages is given back on its own, even when no page is open.\n- Mouse: drags end where you release, the mouse wheel scrolls what's under the pointer, middle-click no longer autoscrolls, and the back/forward mouse buttons work in pages.\n- VR: the keyboard follows the text field you're typing in, shows a number pad or email/URL layout where it fits, and has Undo, Redo, Cut, Copy and Paste buttons. Each hand drags and points on its own.\n- Japanese fonts like MS UI Gothic and MS PGothic draw in the right face again."
+        }
+      ],
+      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/193303",
+      "image": {
+        "file": "cover.png",
+        "sha": "e8a66ce815bed09f7419b3b677417e8e5d3a544b",
+        "commit": "f5e2bd0df44936385f995932f1da6ae5d4aa8505",
+        "width": 1920,
+        "height": 1080
+      },
+      "stats": {
+        "downloads": 266,
+        "endorsements": 6
+      }
+    },
     {
       "id": "plugins/galanx/intelengine-npc-autonomy-faction-politics",
       "plugin_id": "galanx.intelengine-npc-autonomy-faction-politics",
@@ -915,7 +1004,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 798,
+        "downloads": 799,
         "endorsements": 12
       }
     },
@@ -1332,7 +1421,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 73,
+        "downloads": 74,
         "endorsements": 0
       }
     },
@@ -1887,89 +1976,6 @@
       }
     },
     {
-      "id": "plugins/severause/magelight-ui",
-      "plugin_id": "severause.magelight-ui",
-      "type": "listing",
-      "title": "Magelight UI",
-      "tagline": "GPU-rendered web pages inside Skyrim SE, AE and VR. Runs SkyrimNet’s dashboard and chat and SeverActions’ menus, and lets any mod build its UI in HTML, CSS and JavaScript.",
-      "author": "severause",
-      "tags": [],
-      "nsfw": false,
-      "icon": "package",
-      "mods": [
-        {
-          "name": "SeverActions.esp",
-          "file": "severactions.esp",
-          "required": true
-        }
-      ],
-      "first_published": "2026-10-25T23:32:17Z",
-      "last_updated": "2026-11-28T16:42:03Z",
-      "version": "1.10.0",
-      "history": [
-        {
-          "version": "1.10.0",
-          "commit": "684a5c0ec2d2e1188a4281b17c8630b308568989",
-          "date": "2026-11-28T16:42:03Z",
-          "changelog": "## Magelight UI 1.10.0\n\n**Screen readers**\n- Every Magelight page can now be read aloud, with an assistive plugin that speaks through NVDA or another screen reader: the focused control, the selected item in a list or tabs, text as you type, chat lines and notifications, dialogs, and a page's title when it opens. Password fields are never passed on\n- Without such a plugin nothing changes, and pages do no extra work\n\n**Memory**\n- Pages you haven't opened yet stop holding memory: a page that frees its memory while closed now also does so before its first open, and loads again when you open it. With twenty or more pages that can be a few hundred MB of video memory back. `\"hibernateNeverShown\": false` turns it off\n\n**Controls**\n- Controls come back after a scene that starts while a page is open (OStim's free camera, sitting down, crafting menus). Before, moving and looking could stay off after the scene\n\n**Loading screens**\n- A mod can now draw one of its pages over the loading screen, on top of the game's art. Nothing changes unless a mod asks for it. `\"loadingScreenPages\": false` keeps every page off loading screens. Thanks to heathbrownkeyworks for this one\n\n**For mod authors**\n- `SetViewLoadingScreen(view, on)` / manifest `\"loadingScreen\": true`: a loading-screen page. Send it what it shows before the load (the main thread is busy loading); it takes no input. Docs: \"Pages on loading screens\"\n- `SetAccessibilityListener(mod, fn, user)`: what a screen reader would say about the shown pages, as JSON messages. Page side: `magelight.a11y.announce(text)` and `data-ml-a11y=\"off\"`; real controls, labels and `aria-live` regions make a page read well. Docs: \"Screen readers\"\n- `GetUIModeView()`: the view that holds UI mode, whichever mod owns it\n- `hibernateMs` now also releases a never-shown view; its first show brings a second `ViewDomReady`, so send its state then\n- Gate on `hostVersionNumber >= 11000` and `QueryCapability(\"loadingScreen\")` / `(\"a11y\")` / `(\"uiModeView\")`"
-        },
-        {
-          "version": "1.9.3",
-          "commit": "9e8c7273c4ad8ef7813f58cb8944f70ad6cfe3f0",
-          "date": "2026-11-18T01:42:29Z",
-          "changelog": "## Magelight UI 1.9.3\n\n\n**Community Shaders HDR**\n- Pages now show with HDR on. Before, they opened (the game paused) but nothing appeared: HDR copied its picture over them. They now draw with the game's menus, at Community Shaders' UI brightness\n- No more black rows and panels in pages with HDR or frame generation. Magelight spots what they do and draws a way it doesn't affect. If you turn HDR on in game, restart\n\n**Game menus and controls**\n- The Tween, Stats and Level Up menus work again while a mod keeps a page on screen (with Streamline, an upscaler, ENB or Smooth Motion)\n- Closing a page no longer turns back on a control another mod had turned off, like movement or the POV switch\n\n**Memory**\n- When the game runs out of video memory (the stutter point), Magelight lets go of hidden pages and loads them again once there's room. Pages a mod is showing are never touched. `\"videoMemoryGuard\": false` turns it off\n- Painting uses 4 threads instead of up to 8 (`\"rendererThreads\"`), and hidden pages' timers slow down (`\"throttleHiddenTimers\": false` to keep them at full rate)\n\n**Pages and VR**\n- A mod's fullscreen page can let clicks through its empty parts to another mod's page below, flat and VR\n- VR: clicks go to the panel the laser is on when two fullscreen pages overlap, and buttons stop looking hovered when the laser leaves\n- Pages kept outside `Data\\Magelight` (a mod that also supports another UI host) now load their scripts and styles\n\n**For mod authors**\n- `SetViewHitTest(view, kHitTestContent)` / manifest `\"hitTest\": \"content\"`: the pointer takes your view only where the page has an element. Use `pointer-events: none` on the fullscreen wrapper\n- `AddPageRoot(mod, folder)`: pages outside `Data\\Magelight` can read files above their own folder. Call it before `CreateViewEx`\n- Manifest `\"hiddenTimers\": \"full\"` keeps a hidden page's timers at full rate. A view can be released for video memory like for low memory, so handle `ViewReloaded`"
-        },
-        {
-          "version": "1.9.0",
-          "commit": "bccae7c75ec619f6ab9387658fae04a609325cdc",
-          "date": "2026-11-14T01:09:26Z",
-          "changelog": "## Magelight UI 1.9.0\n\n\n**Low memory, fixed properly**\n- 1.8.0's guard was too strict: it refused pages on PCs that play close to their memory limit, even when there was plenty of room for them. Now a page opens the moment what it needs is free (about 128 MB if it's already loaded, 320 MB to load it, at 1080p)\n- A page file that can still grow now counts as room\n- The notice now says what's short: Windows' memory limit (RAM + page file). That's the second number of \"Committed\" under Performance > Memory in Task Manager, not the percentage. A larger page file raises it\n- `\"lowMemoryFloorMB\"` now defaults to 320 (was 768); `0` still turns it off\n\n**Shared keyboard**\n- Two mods' pages on screen can share the keyboard when both support it: click the other page to type there, click back to return, without closing either\n\n**ENB**\n- Setups using the game's own device behind ENB (`\"composite\": \"engine\"`, or Smooth Motion with Streamline) have drawn pages in the game's frame since 1.8.0. They get the page thread back: it now hands its drawing to the game as recorded frames (`\"pageGpu\": \"async\"`, the new default)\n- If pages misbehave, set `\"pageGpu\": \"deferred\"` in `Magelight.json` and send the log\n\n**Under the hood**\n- Magelight now runs on Ultralight 2.0.0-beta.3\n\n**For mod authors**\n- `SetViewFocusSharing` with `kFocusShareGive` / `kFocusShareTake`, or `\"shareFocus\"` / `\"acceptFocus\"` in the manifest: a click moves the keyboard and IME to your view while UI mode stays the holder's. `KeyFocusGained` / `KeyFocusLost` tell both mods. Gate on `hostVersionNumber >= 10900`\n- `UIModeRefused` `low memory` now comes only when that view's page doesn't fit, so asking again works as soon as there's room. No ABI change"
-        },
-        {
-          "version": "1.8.0",
-          "commit": "f5e2bd0df44936385f995932f1da6ae5d4aa8505",
-          "date": "2026-11-09T01:32:00Z",
-          "changelog": "## Magelight UI 1.8.0\n\nIncludes everything from 1.7.2, which wasn't released on its own.\n\n**Fixes**\n- Right-clicking selected text in a page's text box (SkyrimNet's dashboard, for one) no longer turns the UI off until you restart. The Menu key and Shift+F10 are fixed too\n- An error in one mod's page no longer shuts off every page: only that action fails, and `Magelight.log` names it\n- Pages no longer stop working at load with ENB and NVIDIA Smooth Motion together\n\n**Low memory**\n- When Windows is nearly out of memory, Magelight stops opening new pages and lets go of hidden ones instead of turning the UI off. Pages on screen stay, and the rest come back once memory recovers\n- If you see the low memory notice often, make your Windows pagefile larger: it's the whole game running out, not Magelight\n- `\"lowMemoryFloorMB\"` in `Magelight.json` sets the threshold (768 MB by default, `0` turns it off)\n\n**SimpleIME**\n- SimpleIME now types into pages, and Google Japanese Input no longer stalls the game\n- In SimpleIME's tool window (F2), set the IME window position to \"Based on cursor position\" or \"None\"\n- Smoothest typing: set SimpleIME's `enable_mod = false`, and Magelight's own IME handles Japanese, Chinese and Korean\n\n**For mod authors**\n- `contextmenu` still reaches you, but WebKit's menu is cancelled and hidden from you: `defaultPrevented` shows only your own `preventDefault()`, so your own menus work as before\n- Let other plugins read keys while you hold UI mode: `kUIModeFlagPassPolledKeys`, `SetViewPolledKeys` or `\"polledKeys\"`. Gate on `hostVersionNumber >= 10800`\n- While memory is low, `RequestUIMode` for a view not on screen is refused (`low memory`) and hidden views are released: send state again on `ViewReloaded`\n- A C++ exception leaving your JS listener or callback no longer ends the overlay; the log names it"
-        },
-        {
-          "version": "1.7.1",
-          "commit": "16c92ce3e0eb7d99de1a4f8edbda80409c5958d3",
-          "date": "2026-10-31T12:44:36Z",
-          "changelog": "## Magelight UI 1.7.1\n\nIncludes everything from 1.7.0.\n\n**Pages run on their own thread (flat Skyrim)**\n- A page's scripts, layout and painting no longer take time out of the game's frame, so a heavy page costs its own frame rate, not yours\n- A page stuck in a script freezes the pages, not the game, and you can still close it\n- If something misbehaves, add `\"pageThread\": false` to `Magelight.json`. Skyrim VR is unchanged\n\n**Pages at the main menu (flat Skyrim)**\n- Pages can now open at the main menu when a mod asks for them there\n- Other pages still start with the game, and aren't drawn over the main menu when you quit back to it\n\n**Fixes**\n- Long freeze when opening a heavy page, reported with Sanguine's Trade's Ledger\n- Page rows turning black behind Community Shaders' frame generation\n- Crash at start when the game folder's name isn't plain English\n- Pages ignoring the keyboard until you alt-tab, seen on a few PCs\n- A page that runs long no longer loses mouse releases or focus changes\n\n**VR**\n- Squeeze the grip while pointing at a page to grab it: it follows your laser, and the same hand's stick turns it or moves it closer and further away\n- The game's red quill pointer no longer shows at the edges of a page\n\n**For mod authors**\n- On flat Skyrim, JS listeners and other render-thread callbacks now run on the page thread. Never touch game state from one: use `PostGameTask`\n- UI mode requested at the main menu now opens your page, so **guard the request if your page needs a loaded game**\n- `SetViewMainMenu` and the manifest key `\"mainMenu\"` make a main-menu page ahead of time\n- API paths are UTF-8, so build page paths with `u8string()`\n- New in VR: `kVRPlacementAtGaze` and `vr.atGaze` open a view where the player is looking\n\nThanks to **ColdSun** for the page thread!"
-        },
-        {
-          "version": "1.6.0",
-          "commit": "7790dbb653ebbaa56ae9168a7e3afebf3eebccab",
-          "date": "2026-10-28T16:50:21Z",
-          "changelog": "Magelight UI 1.6.0 - Nexus changelog\n\n- Gamepad support for pages that opt in (flat only): the d-pad and left stick move between a page's controls, A presses, B goes back or closes the page, and the right stick scrolls.\n- While such a page is open the controller belongs to it: no button draws a weapon, attacks, sprints or shouts behind the page, and the B that closes it does not open the Tween menu.\n- The button that opened a page does nothing in it until you let go of it.\n- Pages that did not opt in, and other mods' own gamepad handling, behave as before.\n- Magelight.json: \"gamepad\": { \"enabled\": false } turns the gamepad layer off for every page; \"glyphs\": \"playstation\" (or \"generic\") labels the buttons for another controller.\n- For mod authors: SetViewGamepad / GetViewGamepadState, the manifest key \"gamepad\" and the page helper window.magelight.gamepad, with a keys style (no script needed) and a navigation style (focus scopes, tabs, button prompts, an optional stick cursor). Gate on hostVersionNumber >= 10600 or QueryCapability(\"gamepad\"); see CHANGELOG.md and docs/CPP.md.\n- Thanks to ColdSun for the gamepad layer."
-        },
-        {
-          "version": "1.5.1",
-          "commit": "6c07d7f4370065d108c7d08a0376aae3b01c92ff",
-          "date": "2026-10-27T00:52:28Z",
-          "changelog": "## Magelight UI 1.5.1\n\nA small fix release on top of 1.5.0, all about the mouse cursor:\n\n- **Crash fix:** mods that read the game's cursor every frame could crash the game alongside Magelight, often as a chat page opened. Fixed.\n- **Menus over pages:** opening a context or item menu over a page no longer rebuilds the game's cursor.\n- **Cursor stays in the game:** while a page has the mouse, the Windows cursor can no longer wander onto another monitor.\n\nBoth cursor changes are flat-screen only and can be turned off in `Magelight.json` (`\"pinGameCursor\": false`, `\"clipCursor\": false`). VR is unchanged."
-        },
-        {
-          "version": "1.5.0",
-          "commit": "68533530c8d3f04593ab710ddaa55f28811c29a6",
-          "date": "2026-10-25T23:32:17Z",
-          "changelog": "Magelight UI 1.5.0\n\nMagelight now runs on Ultralight 2.0, the newest version of the web engine behind every Magelight page. Pages look the same, run a little lighter, and a long list of fixes comes with it.\n\nHighlights\n- Japanese, Chinese and Korean typing: the IME's candidate list now shows inside the page, so you no longer pick characters blind. It matches the text field's font and the page's colours. (Thanks to Dekana, who built and tested this.)\n- Escape while typing with an IME only closes the candidate list or clears the word you're typing. It no longer closes the chat and loses your text. With Korean, one Escape commits the syllable and closes, as in Windows.\n- Fixed a crash and an \"overlay disabled\" problem for players using CrashLogger 1.23 or newer: an error in any mod's page could take down the UI or the game. Pages now run on their own stack and errors stay inside the page.\n- Opening a page no longer makes your character sheathe their weapon or drop a readied spell.\n- HUD-style views (widgets that don't take clicks) now show during play with ENB, ReShade and other graphics wrappers.\n- Opening and closing pages no longer rebuilds the game's cursor, which could crash some cursor mods. The Journal and Inventory keep their cursor too.\n- Alt-tabbing no longer fills Magelight.log with false \"stall\" reports.\n\nSmaller improvements\n- Pages that load in the background open with their images already drawn.\n- Memory used by hidden pages is given back on its own, even when no page is open.\n- Mouse: drags end where you release, the mouse wheel scrolls what's under the pointer, middle-click no longer autoscrolls, and the back/forward mouse buttons work in pages.\n- VR: the keyboard follows the text field you're typing in, shows a number pad or email/URL layout where it fits, and has Undo, Redo, Cut, Copy and Paste buttons. Each hand drags and points on its own.\n- Japanese fonts like MS UI Gothic and MS PGothic draw in the right face again."
-        }
-      ],
-      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/193303",
-      "image": {
-        "file": "cover.png",
-        "sha": "e8a66ce815bed09f7419b3b677417e8e5d3a544b",
-        "commit": "f5e2bd0df44936385f995932f1da6ae5d4aa8505",
-        "width": 1920,
-        "height": 1080
-      },
-      "stats": {
-        "downloads": 266,
-        "endorsements": 6
-      }
-    },
-    {
       "id": "plugins/taka/sn-sexual-memories",
       "plugin_id": "taka.sn-sexual-memories",
       "type": "listing",
@@ -2457,7 +2463,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 122,
+        "downloads": 123,
         "endorsements": 0
       }
     },
@@ -2668,7 +2674,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1713,
+        "downloads": 1714,
         "endorsements": 51
       }
     },
@@ -2872,7 +2878,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 748,
+        "downloads": 750,
         "endorsements": 8
       }
     },
@@ -3876,7 +3882,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 723,
+        "downloads": 724,
         "endorsements": 0
       }
     },
@@ -4415,7 +4421,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 156,
+        "downloads": 157,
         "endorsements": 2
       }
     },
@@ -4496,7 +4502,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1058,
+        "downloads": 1060,
         "endorsements": 0
       }
     },
@@ -4577,7 +4583,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1462,
+        "downloads": 1464,
         "endorsements": 2
       }
     },
@@ -5879,7 +5885,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1250,
+        "downloads": 1251,
         "endorsements": 5
       }
     },
@@ -5991,7 +5997,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 353,
+        "downloads": 354,
         "endorsements": 0
       }
     },
@@ -6066,7 +6072,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 949,
+        "downloads": 950,
         "endorsements": 2
       }
     },
@@ -6136,7 +6142,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1409,
+        "downloads": 1410,
         "endorsements": 1
       }
     },
@@ -6344,7 +6350,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 751,
+        "downloads": 752,
         "endorsements": 1
       }
     },
@@ -6530,7 +6536,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 667,
+        "downloads": 668,
         "endorsements": 7
       }
     },
@@ -6575,7 +6581,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3100,
+        "downloads": 3102,
         "endorsements": 2
       }
     },
@@ -6620,7 +6626,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1555,
+        "downloads": 1556,
         "endorsements": 0
       }
     },
@@ -6710,7 +6716,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5586,
+        "downloads": 5589,
         "endorsements": 6
       }
     },
@@ -7700,7 +7706,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2830,
+        "downloads": 2831,
         "endorsements": 2
       }
     },
@@ -8060,7 +8066,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2103,
+        "downloads": 2104,
         "endorsements": 1
       }
     },
@@ -8420,7 +8426,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3263,
+        "downloads": 3265,
         "endorsements": 4
       }
     },
@@ -9455,7 +9461,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1092,
+        "downloads": 1094,
         "endorsements": 0
       }
     },
@@ -10865,7 +10871,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1573,
+        "downloads": 1574,
         "endorsements": 0
       }
     },
@@ -11000,7 +11006,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2991,
+        "downloads": 2993,
         "endorsements": 6
       }
     },
@@ -11090,7 +11096,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3774,
+        "downloads": 3776,
         "endorsements": 2
       }
     },
@@ -11495,7 +11501,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 726,
+        "downloads": 727,
         "endorsements": 0
       }
     },
@@ -12125,7 +12131,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3843,
+        "downloads": 3844,
         "endorsements": 2
       }
     },
@@ -12395,7 +12401,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3196,
+        "downloads": 3198,
         "endorsements": 2
       }
     },
@@ -12800,7 +12806,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 782,
+        "downloads": 783,
         "endorsements": 2
       }
     },
@@ -13745,7 +13751,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1932,
+        "downloads": 1933,
         "endorsements": 0
       }
     },
@@ -14735,7 +14741,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1309,
+        "downloads": 1310,
         "endorsements": 0
       }
     },
@@ -14825,7 +14831,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 427,
+        "downloads": 428,
         "endorsements": 0
       }
     },
@@ -15005,7 +15011,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1746,
+        "downloads": 1747,
         "endorsements": 2
       }
     },
@@ -15545,7 +15551,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4589,
+        "downloads": 4592,
         "endorsements": 2
       }
     },
