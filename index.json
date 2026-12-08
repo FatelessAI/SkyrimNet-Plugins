@@ -1,8 +1,79 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T23:18:45.216Z",
-  "stats_as_of": "2026-12-07T23:15:30.844Z",
+  "generated_at": "2026-12-08T00:10:28.759Z",
+  "stats_as_of": "2026-12-08T00:10:28.616Z",
   "plugins": [
+    {
+      "id": "plugins/tetherball88/m-a-r-a-s-marry-anyone-rule-all-skyrim",
+      "plugin_id": "tetherball88.m-a-r-a-s-marry-anyone-rule-all-skyrim",
+      "type": "listing",
+      "title": "M.A.R.A.S — Marriage, Affairs, Relationships, Ancestry & Society",
+      "tagline": "Marry anyone, build a multi-home dynasty, train heirs into adult followers, and navigate affairs, paternity scandals, and alimony in a living Skyrim society.",
+      "author": "tetherball88",
+      "tags": [
+        "marriage",
+        "dating",
+        "relationships",
+        "polygamy",
+        "affairs",
+        "divorce",
+        "children",
+        "adoption",
+        "family",
+        "matchmaking",
+        "skyrimnet"
+      ],
+      "nsfw": false,
+      "icon": "characters",
+      "mods": [],
+      "first_published": "2026-09-26T05:19:29Z",
+      "last_updated": "2026-12-08T00:09:57Z",
+      "version": "2.8.0",
+      "history": [
+        {
+          "version": "2.8.0",
+          "commit": "be68e64df9c7aeb304f21e270c65d52d4c502a72",
+          "date": "2026-12-08T00:09:57Z",
+          "changelog": "MARAS v2 is nothing like older versions.\nIt is complete overhaul on top of previous marriage framework.\nIt now includes children(including 22 training locations), secrets, drama and affairs, other relationship types(dating, lover), home management, custom player house registration system, dashboard, matchmaking, native SkyrimNet integration(actions, bio prompts for npcs, carry over between young -> adult children memories and personalities).\nfull changelog https://github.com/tetherball88/maras/blob/master/CHANGELOG.md"
+        },
+        {
+          "version": "2.6.0",
+          "commit": "bf79f85d8240cac3a638edf1ec8c4cb3b0a02681",
+          "date": "2026-11-19T03:45:16Z",
+          "changelog": "- IMPORTANT: Switched the in-game Dashboard (Alt + B) and pop-ups from Prisma UI to Magelight UI (Prisma UI is no longer required).\n- Child Training & Grown Adult Offspring: Send young children to 22 guilds, colleges, temples, Daedric shrines, and Werewolf packs (with parent faction discounts), then spawn them as full-grown adult adventurers and followers who inherit parent looks, Werewolf Beastblood, and childhood SkyrimNet memories.\n- Multi-Language Support: Full localization system with an in-game Language selector + live Reload button, plus a complete Ukrainian translation pack.\n- Fertility Mod Improvements (FMR & Beeing Female NG): Added an interactive Child Naming window, blocked legacy MCM child buttons from breaking records, and added first-load Import Checklists for existing pregnancies and adopted kids.\n- Save Upgrade Protection & Performance: Major background speedups, smoother family relocations, automatic save-migration safety checks, and fixes for loading freezes, Intrigue Mode spoilers, shared spouse homes, and child greetings."
+        },
+        {
+          "version": "0.11.0",
+          "commit": "86fcbec28b66df804a302b404b41c6430dcf3f53",
+          "date": "2026-09-26T05:34:52Z",
+          "changelog": "replaced cover image"
+        }
+      ],
+      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/159033",
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "zh",
+        "ja",
+        "ko",
+        "pl",
+        "es",
+        "tr"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "f9ae6b9bfaf3520be29c537bf6905a5acaf2a97c",
+        "commit": "be68e64df9c7aeb304f21e270c65d52d4c502a72",
+        "width": 2048,
+        "height": 1152
+      },
+      "stats": {
+        "downloads": 240,
+        "endorsements": 2
+      }
+    },
     {
       "id": "plugins/galanx/intelengine-npc-autonomy-faction-politics",
       "plugin_id": "galanx.intelengine-npc-autonomy-faction-politics",
@@ -65,7 +136,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 716,
+        "downloads": 718,
         "endorsements": 12
       }
     },
@@ -140,7 +211,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 251,
+        "downloads": 252,
         "endorsements": 1
       }
     },
@@ -248,7 +319,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1774,
+        "downloads": 1775,
         "endorsements": 54
       }
     },
@@ -899,7 +970,7 @@
         "height": 864
       },
       "stats": {
-        "downloads": 693,
+        "downloads": 695,
         "endorsements": 10
       }
     },
@@ -1809,7 +1880,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 88,
+        "downloads": 89,
         "endorsements": 0
       }
     },
@@ -2328,7 +2399,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 127,
+        "downloads": 128,
         "endorsements": 0
       }
     },
@@ -2367,7 +2438,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 45,
+        "downloads": 46,
         "endorsements": 0
       }
     },
@@ -2411,7 +2482,7 @@
         "height": 900
       },
       "stats": {
-        "downloads": 59,
+        "downloads": 61,
         "endorsements": 2
       }
     },
@@ -2987,63 +3058,6 @@
       }
     },
     {
-      "id": "plugins/tetherball88/m-a-r-a-s-marry-anyone-rule-all-skyrim",
-      "plugin_id": "tetherball88.m-a-r-a-s-marry-anyone-rule-all-skyrim",
-      "type": "listing",
-      "title": "M.A.R.A.S — Marriage, Affairs, Relationships, Ancestry & Society",
-      "tagline": "Marry anyone, build a multi-home dynasty, train heirs into adult followers, and navigate affairs, paternity scandals, and alimony in a living Skyrim society.",
-      "author": "tetherball88",
-      "tags": [
-        "marriage",
-        "dating",
-        "relationships",
-        "polygamy",
-        "affairs",
-        "divorce",
-        "children",
-        "adoption",
-        "family",
-        "matchmaking",
-        "skyrimnet"
-      ],
-      "nsfw": false,
-      "icon": "characters",
-      "mods": [],
-      "first_published": "2026-09-26T05:19:29Z",
-      "last_updated": "2026-11-19T03:45:16Z",
-      "version": "2.6.0",
-      "history": [
-        {
-          "version": "2.6.0",
-          "commit": "bf79f85d8240cac3a638edf1ec8c4cb3b0a02681",
-          "date": "2026-11-19T03:45:16Z",
-          "changelog": "- IMPORTANT: Switched the in-game Dashboard (Alt + B) and pop-ups from Prisma UI to Magelight UI (Prisma UI is no longer required).\n- Child Training & Grown Adult Offspring: Send young children to 22 guilds, colleges, temples, Daedric shrines, and Werewolf packs (with parent faction discounts), then spawn them as full-grown adult adventurers and followers who inherit parent looks, Werewolf Beastblood, and childhood SkyrimNet memories.\n- Multi-Language Support: Full localization system with an in-game Language selector + live Reload button, plus a complete Ukrainian translation pack.\n- Fertility Mod Improvements (FMR & Beeing Female NG): Added an interactive Child Naming window, blocked legacy MCM child buttons from breaking records, and added first-load Import Checklists for existing pregnancies and adopted kids.\n- Save Upgrade Protection & Performance: Major background speedups, smoother family relocations, automatic save-migration safety checks, and fixes for loading freezes, Intrigue Mode spoilers, shared spouse homes, and child greetings."
-        },
-        {
-          "version": "0.11.0",
-          "commit": "86fcbec28b66df804a302b404b41c6430dcf3f53",
-          "date": "2026-09-26T05:34:52Z",
-          "changelog": "replaced cover image"
-        }
-      ],
-      "external_url": "https://github.com/tetherball88/maras/releases/latest",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.jpg",
-        "sha": "863ce72556269afa880f2fdb67cfe857c37b749e",
-        "commit": "bf79f85d8240cac3a638edf1ec8c4cb3b0a02681",
-        "width": 1376,
-        "height": 768
-      },
-      "stats": {
-        "downloads": 240,
-        "endorsements": 2
-      }
-    },
-    {
       "id": "plugins/phospheneoverdrive/iactions-drunk-for-skyrimnet",
       "plugin_id": "phospheneoverdrive.iactions-drunk-for-skyrimnet",
       "type": "listing",
@@ -3218,7 +3232,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 158,
+        "downloads": 159,
         "endorsements": 0
       }
     },
@@ -3329,7 +3343,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 42,
+        "downloads": 43,
         "endorsements": 1
       }
     },
@@ -3917,7 +3931,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 751,
+        "downloads": 755,
         "endorsements": 0
       }
     },
@@ -4412,7 +4426,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 549,
+        "downloads": 550,
         "endorsements": 6
       }
     },
@@ -4537,7 +4551,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1095,
+        "downloads": 1097,
         "endorsements": 0
       }
     },
@@ -4618,7 +4632,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1529,
+        "downloads": 1532,
         "endorsements": 2
       }
     },
@@ -5920,7 +5934,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1286,
+        "downloads": 1288,
         "endorsements": 5
       }
     },
@@ -6107,7 +6121,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 977,
+        "downloads": 979,
         "endorsements": 2
       }
     },
@@ -6445,7 +6459,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 421,
+        "downloads": 423,
         "endorsements": 1
       }
     },
@@ -6616,7 +6630,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3191,
+        "downloads": 3193,
         "endorsements": 2
       }
     },
@@ -6661,7 +6675,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1601,
+        "downloads": 1604,
         "endorsements": 0
       }
     },
@@ -6751,7 +6765,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5725,
+        "downloads": 5729,
         "endorsements": 6
       }
     },
@@ -6976,7 +6990,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3534,
+        "downloads": 3535,
         "endorsements": 0
       }
     },
@@ -7336,7 +7350,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 483,
+        "downloads": 484,
         "endorsements": 0
       }
     },
@@ -7741,7 +7755,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2892,
+        "downloads": 2894,
         "endorsements": 2
       }
     },
@@ -8101,7 +8115,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2142,
+        "downloads": 2145,
         "endorsements": 1
       }
     },
@@ -8506,7 +8520,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 679,
+        "downloads": 682,
         "endorsements": 0
       }
     },
@@ -8686,7 +8700,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2246,
+        "downloads": 2247,
         "endorsements": 2
       }
     },
@@ -10186,7 +10200,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1086,
+        "downloads": 1090,
         "endorsements": 0
       }
     },
@@ -10276,7 +10290,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 183,
+        "downloads": 184,
         "endorsements": 0
       }
     },
@@ -10501,7 +10515,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1036,
+        "downloads": 1037,
         "endorsements": 0
       }
     },
@@ -10771,7 +10785,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 598,
+        "downloads": 601,
         "endorsements": 1
       }
     },
@@ -10951,7 +10965,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1148,
+        "downloads": 1151,
         "endorsements": 0
       }
     },
@@ -11131,7 +11145,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3871,
+        "downloads": 3875,
         "endorsements": 2
       }
     },
@@ -12166,7 +12180,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3951,
+        "downloads": 3955,
         "endorsements": 2
       }
     },
@@ -12436,7 +12450,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3274,
+        "downloads": 3277,
         "endorsements": 2
       }
     },
@@ -12706,7 +12720,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 36,
+        "downloads": 37,
         "endorsements": 0
       }
     },
@@ -12976,7 +12990,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2283,
+        "downloads": 2286,
         "endorsements": 0
       }
     },
@@ -13021,7 +13035,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1447,
+        "downloads": 1448,
         "endorsements": 1
       }
     },
@@ -13741,7 +13755,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 816,
+        "downloads": 819,
         "endorsements": 0
       }
     },
@@ -14146,7 +14160,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 479,
+        "downloads": 480,
         "endorsements": 0
       }
     },
@@ -14731,7 +14745,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 419,
+        "downloads": 420,
         "endorsements": 1
       }
     },
@@ -14776,7 +14790,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1340,
+        "downloads": 1341,
         "endorsements": 0
       }
     },
@@ -15541,7 +15555,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 147,
+        "downloads": 148,
         "endorsements": 0
       }
     },
@@ -15586,7 +15600,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4706,
+        "downloads": 4710,
         "endorsements": 2
       }
     },
@@ -15856,7 +15870,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1195,
+        "downloads": 1199,
         "endorsements": 0
       }
     },
