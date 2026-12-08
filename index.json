@@ -1,8 +1,76 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T02:18:35.595Z",
-  "stats_as_of": "2026-12-08T02:18:35.429Z",
+  "generated_at": "2026-12-08T02:20:54.702Z",
+  "stats_as_of": "2026-12-08T02:20:54.564Z",
   "plugins": [
+    {
+      "id": "plugins/whyregister/to-the-yield",
+      "plugin_id": "whyregister.to-the-yield",
+      "type": "listing",
+      "title": "To The Yield",
+      "tagline": "Dueling Plug-in for SkyrimNet",
+      "author": "whyregister",
+      "tags": [
+        "Dueling",
+        "combat"
+      ],
+      "nsfw": false,
+      "icon": "package",
+      "mods": [],
+      "first_published": "2026-10-24T14:18:55Z",
+      "last_updated": "2026-12-08T02:20:12Z",
+      "version": "0.9.0",
+      "history": [
+        {
+          "version": "0.9.0",
+          "commit": "e0b189929a108757dbe52c83ad966b04f867a6e9",
+          "date": "2026-12-08T02:20:12Z",
+          "changelog": "0.9.0\n- New: a To the Yield card in Magelight's mod list (Magelight UI 1.11.0 or newer; press PageUp with no page open). Record shows your duel record. Arrange a duel lets you pick Combatant A and Combatant B from the people near you, you among them, and start the duel at once: you're arranging it, so nobody is asked. The page says why a pair can't fight when they can't. Without Magelight 1.11.0 there's no card; the Duel Record power still works.\n- Fix: a duelist's own summons (atronachs, familiars, raised dead) no longer call the duel off when they join in, for your duels and NPC duels alike. When the fight stops, their summons stop too. Anyone else's summon still counts as an outsider.\n- Fix: an NPC who answers a challenge by daring the challenger back now accepts it, instead of the dare being dropped.\n- Fix: if the two NPCs of a waiting challenge come to blows before answering, the fight is stopped and taken as the challenge accepted, so you're asked as usual instead of it running on as a real fight.\n- Fix: an NPC could be left a ghost (unhittable) after being a bystander in one duel and a duelist in the next. Anyone left that way is made solid when a duel starts or ends, or on loading a save.\n - Fix: {from what I can see in testing} Summons or reanimated dead no longer interupt duels. Please provide the log if they do so. \n- Update by replacing 0.8.1. Safe mid-playthrough."
+        },
+        {
+          "version": "0.8.0",
+          "commit": "bc1ef2b2645c537f6c28a325e2a585cc4244522e",
+          "date": "2026-11-11T04:06:21Z",
+          "changelog": "0.8.0\n- When your opponent yields, you answer: accept it, keep fighting, or make it a duel to the death (confirmed first; not offered against essential NPCs or your companion).\n- A killing in a duel to the death is murder. set TTY_SanctionedDeath to 1 keeps it off your vanilla bounty; a SeverActions guard who sees it can still charge you, so you'll have to talk your way out of it.\n- NPC duels: the winner answers a yield in their own words (accept, fight on, or ask for a fight to the death). You're asked about a fight to the death first: Allow, Stop it, or Stop it silently. Nobody dies without your say.\n- Duels are now \"with weapons and magic\", and the prompts no longer tell NPCs what a duel means.\n- Fix: an NPC answering another NPC's challenge could start a duel with you instead.\n- Fix: the yield page could come up without its text."
+        },
+        {
+          "version": "0.6.0",
+          "commit": "8d40e29d7d0282f32b42ce8a6938ea4db6e7eb7d",
+          "date": "2026-10-27T23:53:42Z",
+          "changelog": "Followers can duel player and each other\nAllied Factions can duel\nMagelight support continued\nStat tracking box is live (added as a lesser power)"
+        },
+        {
+          "version": "0.4.0",
+          "commit": "b0cda83fc31b761bd1befe0da77d2a5f4cc67b50",
+          "date": "2026-10-26T05:29:09Z",
+          "changelog": "Added Magelight option if installed, if not will fall back to message box\nAllies of NPCs no longer enter the fray"
+        },
+        {
+          "version": "0.3.0",
+          "commit": "200df02466819b5add5becaa3ff5c10a922bdd41",
+          "date": "2026-10-24T20:23:35Z",
+          "changelog": "Added NPC-NPC combat and bystander protection. And image"
+        },
+        {
+          "version": "0.2.3",
+          "commit": "e05481d726e38e41e1e4da41532e5fa5d6793d79",
+          "date": "2026-10-24T14:18:55Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://github.com/whyregisterme/ToTheYield",
+      "image": {
+        "file": "cover.png",
+        "sha": "9da0705ea2f5b230b4c84dc4c2bee8c2e7a10588",
+        "commit": "200df02466819b5add5becaa3ff5c10a922bdd41",
+        "width": 1672,
+        "height": 941
+      },
+      "stats": {
+        "downloads": 136,
+        "endorsements": 0
+      }
+    },
     {
       "id": "plugins/caramuru/travel-sickness-immersive-fast-travel-reactions",
       "plugin_id": "caramuru.travel-sickness-immersive-fast-travel-reactions",
@@ -3811,68 +3879,6 @@
       }
     },
     {
-      "id": "plugins/whyregister/to-the-yield",
-      "plugin_id": "whyregister.to-the-yield",
-      "type": "listing",
-      "title": "To The Yield",
-      "tagline": "Dueling Plug-in for SkyrimNet",
-      "author": "whyregister",
-      "tags": [
-        "Dueling",
-        "combat"
-      ],
-      "nsfw": false,
-      "icon": "package",
-      "mods": [],
-      "first_published": "2026-10-24T14:18:55Z",
-      "last_updated": "2026-11-11T04:06:21Z",
-      "version": "0.8.0",
-      "history": [
-        {
-          "version": "0.8.0",
-          "commit": "bc1ef2b2645c537f6c28a325e2a585cc4244522e",
-          "date": "2026-11-11T04:06:21Z",
-          "changelog": "0.8.0\n- When your opponent yields, you answer: accept it, keep fighting, or make it a duel to the death (confirmed first; not offered against essential NPCs or your companion).\n- A killing in a duel to the death is murder. set TTY_SanctionedDeath to 1 keeps it off your vanilla bounty; a SeverActions guard who sees it can still charge you, so you'll have to talk your way out of it.\n- NPC duels: the winner answers a yield in their own words (accept, fight on, or ask for a fight to the death). You're asked about a fight to the death first: Allow, Stop it, or Stop it silently. Nobody dies without your say.\n- Duels are now \"with weapons and magic\", and the prompts no longer tell NPCs what a duel means.\n- Fix: an NPC answering another NPC's challenge could start a duel with you instead.\n- Fix: the yield page could come up without its text."
-        },
-        {
-          "version": "0.6.0",
-          "commit": "8d40e29d7d0282f32b42ce8a6938ea4db6e7eb7d",
-          "date": "2026-10-27T23:53:42Z",
-          "changelog": "Followers can duel player and each other\nAllied Factions can duel\nMagelight support continued\nStat tracking box is live (added as a lesser power)"
-        },
-        {
-          "version": "0.4.0",
-          "commit": "b0cda83fc31b761bd1befe0da77d2a5f4cc67b50",
-          "date": "2026-10-26T05:29:09Z",
-          "changelog": "Added Magelight option if installed, if not will fall back to message box\nAllies of NPCs no longer enter the fray"
-        },
-        {
-          "version": "0.3.0",
-          "commit": "200df02466819b5add5becaa3ff5c10a922bdd41",
-          "date": "2026-10-24T20:23:35Z",
-          "changelog": "Added NPC-NPC combat and bystander protection. And image"
-        },
-        {
-          "version": "0.2.3",
-          "commit": "e05481d726e38e41e1e4da41532e5fa5d6793d79",
-          "date": "2026-10-24T14:18:55Z",
-          "changelog": "Initial release"
-        }
-      ],
-      "external_url": "https://github.com/whyregisterme/ToTheYield",
-      "image": {
-        "file": "cover.png",
-        "sha": "9da0705ea2f5b230b4c84dc4c2bee8c2e7a10588",
-        "commit": "200df02466819b5add5becaa3ff5c10a922bdd41",
-        "width": 1672,
-        "height": 941
-      },
-      "stats": {
-        "downloads": 136,
-        "endorsements": 0
-      }
-    },
-    {
       "id": "plugins/taka/skyrimnet-slave-auction",
       "plugin_id": "taka.skyrimnet-slave-auction",
       "type": "listing",
@@ -5963,7 +5969,7 @@
       ],
       "language": "en",
       "stats": {
-        "downloads": 42,
+        "downloads": 43,
         "endorsements": 0
       }
     },
@@ -7598,7 +7604,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1020,
+        "downloads": 1021,
         "endorsements": 1
       }
     },
@@ -8588,7 +8594,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3347,
+        "downloads": 3348,
         "endorsements": 4
       }
     },
@@ -8723,7 +8729,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 820,
+        "downloads": 821,
         "endorsements": 1
       }
     },
@@ -8768,7 +8774,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1347,
+        "downloads": 1348,
         "endorsements": 0
       }
     },
@@ -8948,7 +8954,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 667,
+        "downloads": 668,
         "endorsements": 0
       }
     },
@@ -10313,7 +10319,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1093,
+        "downloads": 1094,
         "endorsements": 0
       }
     },
@@ -11033,7 +11039,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1617,
+        "downloads": 1618,
         "endorsements": 0
       }
     },
@@ -11168,7 +11174,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3083,
+        "downloads": 3084,
         "endorsements": 6
       }
     },
@@ -11258,7 +11264,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3883,
+        "downloads": 3884,
         "endorsements": 2
       }
     },
@@ -12293,7 +12299,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3963,
+        "downloads": 3964,
         "endorsements": 2
       }
     },
@@ -12563,7 +12569,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3284,
+        "downloads": 3285,
         "endorsements": 2
       }
     },
@@ -13103,7 +13109,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2290,
+        "downloads": 2291,
         "endorsements": 0
       }
     },
@@ -13148,7 +13154,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1451,
+        "downloads": 1452,
         "endorsements": 1
       }
     },
@@ -13643,7 +13649,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 714,
+        "downloads": 715,
         "endorsements": 0
       }
     },
@@ -13913,7 +13919,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1988,
+        "downloads": 1989,
         "endorsements": 0
       }
     },
@@ -15173,7 +15179,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1802,
+        "downloads": 1803,
         "endorsements": 2
       }
     },
@@ -15578,7 +15584,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 618,
+        "downloads": 619,
         "endorsements": 0
       }
     },
@@ -15713,7 +15719,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4718,
+        "downloads": 4719,
         "endorsements": 2
       }
     },
