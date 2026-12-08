@@ -1,0 +1,39 @@
+{
+  "id": "joncazman.ostimnet-auto-talk",
+  "type": "listing",
+  "title": "OStimNet Auto-Talk",
+  "tagline": "Sit back. Let the scene talk.",
+  "description": "OStimNet brings AI-driven, position-aware dialogue to OStim, but someone still has to speak first. Usually that means typing your own lines or pressing the auto-roleplay key over and over. OStimNet Auto-Talk handles that for you. Characters talk and think during scenes on a natural rhythm, react the instant someone climaxes, and grow more breathless and urgent as excitement builds. Everything they say still comes from SkyrimNet and OStimNet's own scene awareness: position, pace, intent, roles and character bios.\n\nPlaying a female character and would rather watch than type? She'll talk on her own, and her partner answers every line automatically, so you get a real back-and-forth without touching the keyboard. Playing a male character? Your female partner does the talking, and you can reply or just enjoy it. Dialogue is also generated for nearby NPC-only scenes, so they have dirty talk and conversation instead of silence, without any input from you.\n\nAuto-Talk is built to avoid the repetition you get from pressing auto-roleplay over and over. Each automatic line starts from what's happening in the scene right now (a sensation, a want, the partner, the position, the pace) instead of riffing on the last thing said, and the starting point rotates so lines don't all sound alike. Added prompt rules stop characters echoing their partner's words back as a question (\"Broke you?\"), reusing recent phrases, or getting stuck on one topic or joke for the whole scene. After a climax, dialogue moves back to the current position instead of dwelling on it.\n\nAlmost everything is configurable, with 40 settings on SkyrimNet's plugin page that apply live and no MCM needed. Choose who speaks, thinks and reacts to climaxes by gender, separately for your character, your partners and NPC-only scenes. Set the silence between lines, random variation, a chance to stay quiet, how much faster lines come as excitement builds, and when they hold off before climax. Choose whether a climax cuts off the current line instantly, waits for it to finish, or doesn't cut in at all. Inner thoughts can come in between spoken lines or replace some of them, and NPC thoughts are voiced through SkyrimNet's Telepathy, which Auto-Talk sets up for you. Excitement-driven delivery, scene-based lines and NPC-only scenes can each be switched off, and hotkeys let you pause Auto-Talk or toggle the excitement voice in-game.",
+  "author": "joncazman",
+  "tags": [
+    "dialogue",
+    "OStim",
+    "OStimNet",
+    "automation",
+    "immersion",
+    "npc",
+    "thoughts",
+    "pornographic"
+  ],
+  "nsfw": false,
+  "icon": "heart",
+  "mods": [
+    {
+      "name": "TT_OStimNet.esp",
+      "file": "tt_ostimnet.esp",
+      "required": true
+    },
+    {
+      "name": "SkyrimNet.esp",
+      "file": "skyrimnet.esp",
+      "required": true
+    }
+  ],
+  "languages": [
+    "en"
+  ],
+  "image": "cover.png",
+  "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/202295",
+  "version": "1.0.0",
+  "changelog": "Initial release"
+}
