@@ -17,6 +17,6 @@
   ],
   "image": "cover.jpg",
   "external_url": "https://github.com/Maeyanie/RumourEngine/",
-  "version": "1.2.0",
-  "changelog": "-\"Quiet room\" cooldown before gossip starts increased from 20s to 30s, and added a 60s cooldown after the player speaks.\n-Tuned prompt to make people less likely to suddenly feel the urge to gossip mid-conversation.\n-Encouraged people to talk about rumours where they were there as if they were there.\n-Better support for Sofia and other difficult followers, plus an .ini to add more. If you encounter any, please let me know. Of all the ones I checked, only Sofia was broken."
+  "version": "1.3.0",
+  "changelog": "-Old Talk: Significant rumours which have expired to world knowledge can now be talked about by gossips when they don't have anything better to say.\n-Old News: Quests you completed before RumourEngine is installed are read and checked for becoming Old Talk.\n-Old Lore: Available as a separate download, pre-populates 13 pieces of Old Talk based on Skyrim's lore.\n-Gossip is more likely to start even when you've got followers who never shut up. There's a new slider to help if they _really_ never shut up.\n-People generally avoid talking about someone right to their face... except for the truly shameless gossips.\n-Private things are more likely to stay private.\n-People are more likely to realize they're talking about the same event.\n-News is less likely to make it to the tavern before you do.\n-Dead men tell no tales.\n\nThanks to WingedGuardian for the suggestions and PR."
 }
