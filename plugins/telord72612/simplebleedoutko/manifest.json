@@ -12,7 +12,7 @@
   "icon": "package",
   "mods": [],
   "image": "cover.jpg",
-  "external_url": "https://github.com/Telord72612/SimpleBleedoutKO/releases/tag/V2.1.0",
-  "version": "2.1.0",
-  "changelog": "-New SBKO_setting.ini to edit and change some setting, like who get KO, regen rate\n-New loot menu, sneaking and interacting with a KO NPC will open their inventory. It's not pickpocket\n-endCombat full regen should now be off on SE/AE"
+  "external_url": "https://github.com/Telord72612/SimpleBleedoutKO/releases#release-V2.2.2",
+  "version": "2.2.2",
+  "changelog": "-New SBKO_setting.ini to edit and change some setting, like who get KO, regen rate\n-New loot menu, sneaking and interacting with a KO NPC will open their inventory. It's not pickpocket\n-endCombat full regen should now be off on SE/AE\n-Compatibility update for DeD Defeat. I can't test it as DeD won't let my game load, but it detect it if DeD taking control of the defeated opponent and SBKO stand aside for it."
 }
