@@ -22,10 +22,18 @@
   "icon": "characters",
   "mods": [],
   "languages": [
-    "en"
+    "en",
+    "fr",
+    "de",
+    "zh",
+    "ja",
+    "ko",
+    "pl",
+    "es",
+    "tr"
   ],
-  "image": "cover.jpg",
-  "external_url": "https://github.com/tetherball88/maras/releases/latest",
-  "version": "2.6.0",
-  "changelog": "- IMPORTANT: Switched the in-game Dashboard (Alt + B) and pop-ups from Prisma UI to Magelight UI (Prisma UI is no longer required).\n- Child Training & Grown Adult Offspring: Send young children to 22 guilds, colleges, temples, Daedric shrines, and Werewolf packs (with parent faction discounts), then spawn them as full-grown adult adventurers and followers who inherit parent looks, Werewolf Beastblood, and childhood SkyrimNet memories.\n- Multi-Language Support: Full localization system with an in-game Language selector + live Reload button, plus a complete Ukrainian translation pack.\n- Fertility Mod Improvements (FMR & Beeing Female NG): Added an interactive Child Naming window, blocked legacy MCM child buttons from breaking records, and added first-load Import Checklists for existing pregnancies and adopted kids.\n- Save Upgrade Protection & Performance: Major background speedups, smoother family relocations, automatic save-migration safety checks, and fixes for loading freezes, Intrigue Mode spoilers, shared spouse homes, and child greetings."
+  "image": "cover.png",
+  "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/159033",
+  "version": "2.8.0",
+  "changelog": "MARAS v2 is nothing like older versions.\nIt is complete overhaul on top of previous marriage framework.\nIt now includes children(including 22 training locations), secrets, drama and affairs, other relationship types(dating, lover), home management, custom player house registration system, dashboard, matchmaking, native SkyrimNet integration(actions, bio prompts for npcs, carry over between young -> adult children memories and personalities).\nfull changelog https://github.com/tetherball88/maras/blob/master/CHANGELOG.md"
 }
