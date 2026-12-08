@@ -17,6 +17,6 @@
   "mods": [],
   "image": "cover.png",
   "external_url": "https://github.com/whyregisterme/HoursWellSpent",
-  "version": "0.3.0",
-  "changelog": "New: the Plan the Hours lesser power. Plan the hours yourself: what (type anything or pick an idea), how long, who comes along (followers and people nearby, or nobody), and an optional Focus skill. Needs Magelight UI.\nNew: Change the plan on an NPC's proposal opens the planner filled in with their idea. Change the activity, hours or company, or add a Focus; quick accept works as before.\nNew: hours spent alone. The account is remembered, without anyone being told.\nFix: on some load orders the proposal fell back to message boxes even with Magelight UI installed (\"Magelight has no prompt view\" in the Papyrus log). The page has a name of its own now.\nFix: if Magelight wasn't ready when the game loaded, the page is set up again at the next proposal.\nFix: an account the model wrapped in a code fence was lost to the plain one-line account.\nWhen the page can't be used, the Papyrus log says why.\nUpdate by replacing 0.2.0. Safe mid-playthrough; the power is added on the next load."
+  "version": "0.4.0",
+  "changelog": "- A card in Magelight's mod list (needs Magelight UI 1.11.0+): press PageUp with no page open and pick Hours Well Spent.\n- Plan the hours from the card. The card turns into the planner in place, so you don't need the power or the hotkey.\n- Journal: your last three accounts, dated in game time, so you can reread what happened.\n- Settings in the card: the planner hotkey, whether you keep the power, whether proposals use the page or message boxes, and skill gains on/off. The card's skill-gain choice is saved with your game and overrides bSkillGains in the ini."
 }
