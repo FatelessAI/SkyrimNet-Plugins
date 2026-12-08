@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T20:18:43.981Z",
-  "stats_as_of": "2026-12-08T20:18:43.880Z",
+  "generated_at": "2026-12-08T20:49:15.736Z",
+  "stats_as_of": "2026-12-08T20:46:27.567Z",
   "plugins": [
     {
       "id": "plugins/urtubesrclogged/battle-summaries",
@@ -22,9 +22,15 @@
       "icon": "sword",
       "mods": [],
       "first_published": "2026-10-05T02:53:19Z",
-      "last_updated": "2026-12-08T19:29:33Z",
-      "version": "1.7.0",
+      "last_updated": "2026-12-08T20:48:34Z",
+      "version": "1.7.1",
       "history": [
+        {
+          "version": "1.7.1",
+          "commit": "ef099c852e556d3e5d6d89e473e55495ab7079f9",
+          "date": "2026-12-08T20:48:34Z",
+          "changelog": "## 1.7.1\n\n**Bug Fixes**\n- Battle Stats now has its own icon in Magelight UI's mod list.\n- The Battle Stats Allies tab no longer lists weapons, spells and stealth, which are only recorded for your party."
+        },
         {
           "version": "1.7.0",
           "commit": "9fcf29f5aa4f969f256619f70a4151df41a580d1",
@@ -94,7 +100,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 950,
+        "downloads": 951,
         "endorsements": 15
       }
     },
@@ -153,7 +159,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 244,
+        "downloads": 245,
         "endorsements": 5
       }
     },
@@ -689,7 +695,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 258,
+        "downloads": 259,
         "endorsements": 2
       }
     },
@@ -1690,7 +1696,7 @@
         "height": 928
       },
       "stats": {
-        "downloads": 242,
+        "downloads": 243,
         "endorsements": 2
       }
     },
@@ -3245,7 +3251,7 @@
         "height": 1008
       },
       "stats": {
-        "downloads": 157,
+        "downloads": 158,
         "endorsements": 0
       }
     },
@@ -3412,7 +3418,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 181,
+        "downloads": 182,
         "endorsements": 0
       }
     },
@@ -3591,7 +3597,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 164,
+        "downloads": 165,
         "endorsements": 0
       }
     },
@@ -3702,7 +3708,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 46,
+        "downloads": 47,
         "endorsements": 1
       }
     },
@@ -5502,7 +5508,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 316,
+        "downloads": 317,
         "endorsements": 4
       }
     },
@@ -6722,7 +6728,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 685,
+        "downloads": 686,
         "endorsements": 7
       }
     },
@@ -6812,7 +6818,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1630,
+        "downloads": 1631,
         "endorsements": 0
       }
     },
@@ -6902,7 +6908,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5788,
+        "downloads": 5790,
         "endorsements": 6
       }
     },
@@ -7397,7 +7403,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1384,
+        "downloads": 1385,
         "endorsements": 1
       }
     },
@@ -8207,7 +8213,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 69,
+        "downloads": 70,
         "endorsements": 0
       }
     },
@@ -8252,7 +8258,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2164,
+        "downloads": 2165,
         "endorsements": 1
       }
     },
@@ -8837,7 +8843,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2284,
+        "downloads": 2285,
         "endorsements": 2
       }
     },
@@ -8972,7 +8978,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 679,
+        "downloads": 680,
         "endorsements": 0
       }
     },
@@ -10652,7 +10658,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1052,
+        "downloads": 1053,
         "endorsements": 0
       }
     },
@@ -11192,7 +11198,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3127,
+        "downloads": 3128,
         "endorsements": 6
       }
     },
@@ -11777,7 +11783,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 132,
+        "downloads": 133,
         "endorsements": 0
       }
     },
@@ -12902,7 +12908,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 511,
+        "downloads": 512,
         "endorsements": 0
       }
     },
@@ -13937,7 +13943,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2013,
+        "downloads": 2014,
         "endorsements": 0
       }
     },
@@ -14072,7 +14078,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 205,
+        "downloads": 206,
         "endorsements": 0
       }
     },
@@ -14297,7 +14303,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 490,
+        "downloads": 491,
         "endorsements": 0
       }
     },
@@ -15692,7 +15698,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 148,
+        "downloads": 150,
         "endorsements": 0
       }
     },
@@ -15737,7 +15743,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4774,
+        "downloads": 4775,
         "endorsements": 2
       }
     },
@@ -15827,7 +15833,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 68,
+        "downloads": 69,
         "endorsements": 0
       }
     },
