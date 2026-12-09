@@ -1,0 +1,21 @@
+{
+  "id": "solcitrin.solcitrin-actor-builder-scab",
+  "type": "listing",
+  "title": "SolCitrin Actor Builder - SCAB",
+  "tagline": "Build your own NPCs in game and bring them to life with SkyrimNet: 20 Actors, one menu, no Creation Kit.",
+  "description": "Actor Builder adds 20 Actors (Actor M1-M10 and F1-F10) who wait in their own backstage room, and one in-game menu to make each of them who you want: race, name, voice, class, combat style, spells, behaviour, follower status, and relationship.\n\nSend them out into the world, take them along as followers, bring them back when you are done. Change your mind later? Open the menu and change them, in the middle of your game: no Creation Kit and no restart.\n\n### Who is this for\nI wanted to create my own followers to be used in SkyrimNet, so I learned to use the CreationKit. I hated having to shut my game down and go back into the CK every time I wanted to change something about the follower, so instead I made this tool. You can create new actors and followers on the fly.\n\nIf you're a user of SkyrimNet, this allows you to create new characters in your roleplay adventures on the fly. Want a big bad to appear, or someone from a follower's past? Spawn them, write their bio, get on with the show.\n\n### Main features\n- **One menu for all 20 Actors:** a roster, then one page per Actor. Open it from the SKSE Menu Framework window, or set a hotkey.\n- **Race:** change an Actor's race. Vampires available, with option to remove the ugly Dawnguard vampire face.\n- **Presets:** save an Actor as a preset, or capture another NPC you are looking at (Copy NPC), and load it onto an Actor.\n- **Name, voice, class, combat style and spells:** each voice has a short sample to listen to. An Actor's level follows yours; its stats and skills grow with that level by its class.\n- **Behaviour and relationship:** aggression, confidence and more, and how the Actor feels about you. Actors can be recruitable and marriageable.\n- **Follower orders** from the menu or in dialogue: Recruit, Wait here, Follow me, Dismiss.\n- **Group edit:** change several Actors at once.\n- **Backstage room:** a hidden space where you can view the Actors on pedestals. The Backstage Access power takes you there and back.\n- **Bug report:** one button packs the logs into one .zip for you to send.\n- **Prepare to uninstall:** makes a save ready for removing the mod.\n\n### With SkyrimNet\n- SkyrimNet gives your Actors their own dialogue, personality and memories. Actor Builder was built around the usage of SkyrimNet.\n- With SkyrimNet you can give a follower a unique voice that normally can't be used (like Azura, or Sheogorath), and SkyrimNet will handle the voice cloning. Yes, you can build a Sheogorath follower if you'd like. Bring cheese.\n- I'd like to add features that connect the mod directly to SkyrimNet in the future.\n\n### What the mod does not do (yet)\n- No item selection for Actors: no gear, no outfits.\n- No new looks: I highly recommend the NPC Preset Applier mod for giving custom looks to NPCs.\n- Spells from spell tomes only, for now.\n- Not tested with other AI chat mods.\n\n### Requirements\n- Skyrim 1.6.1170 or 1.7.104. Not tested on Skyrim SE 1.5.97 or Skyrim VR.\n- SKSE64, Address Library for SKSE Plugins, Prisma UI (1.4.1+ on 1.6.1170, 1.5.0+ on 1.7.104), SKSE Menu Framework, RaceMenu.\n- Two plugins, NPCBuilder.esp and NPCBBackstageCell.esp; both need only Skyrim.esm.\n\nSafe to add mid-playthrough. Full install, uninstall and compatibility notes are on the download page.\n\nOpen source under the GPL-3.0:",
+  "author": "solcitrin",
+  "tags": [
+    "npc",
+    "followers",
+    "characters",
+    "roleplay"
+  ],
+  "nsfw": false,
+  "icon": "package",
+  "mods": [],
+  "image": "cover.png",
+  "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/202391?tab=description",
+  "version": "1.0.0",
+  "changelog": "Initial release"
+}
