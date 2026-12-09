@@ -1,8 +1,71 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T00:18:39.255Z",
-  "stats_as_of": "2026-12-09T00:17:24.000Z",
+  "generated_at": "2026-12-09T01:13:19.434Z",
+  "stats_as_of": "2026-12-09T01:09:29.328Z",
   "plugins": [
+    {
+      "id": "plugins/nosimo/and-awareness",
+      "plugin_id": "nosimo.and-awareness",
+      "type": "listing",
+      "title": "AND-Awareness",
+      "tagline": "SkyrimNet awareness of Advanced Nudity Detection's clothing and flashing states.",
+      "author": "nosimo",
+      "tags": [
+        "AND",
+        "Advanced Nudity Detection",
+        "awareness"
+      ],
+      "nsfw": true,
+      "icon": "package",
+      "mods": [
+        {
+          "name": "Advanced Nudity Detection.esp",
+          "file": "advanced nudity detection.esp",
+          "required": true
+        }
+      ],
+      "first_published": "2026-10-25T08:31:47Z",
+      "last_updated": "2026-12-09T01:12:34Z",
+      "version": "1.2.1",
+      "history": [
+        {
+          "version": "1.2.1",
+          "commit": "c1fef887d2f5673824fbe8c7aede4925dcdab720",
+          "date": "2026-12-09T01:12:34Z",
+          "changelog": "SkyrimNet 1.4 compatibility:  (DON'T UPDATE ON OLDER SN VERSIONS)\nSkyrimNet 1.4 retired the per-item description functions that Skip Garments With Vision Descriptions relied on, so on 1.4 the setting did nothing. It now reads SkyrimNet's outfit capture state: while the appearance text is a capture of the outfit worn now (OmniSight, Outfit Wardrobe), the outfit's pieces get no ORF / SLA garment line.\nBras and underwear that can be seen keep their line, and so do items in the hand, shield, neck and finger slots, which a capture leaves out."
+        },
+        {
+          "version": "1.2.0",
+          "commit": "6de760a42881ce2741fc377401324cd3c907b8de",
+          "date": "2026-11-28T21:26:05Z",
+          "changelog": "-Animals and creatures are excluded by default\n-Animals and creatures (horses, dogs, wolves, dragons...) no longer get a Clothing Coverage section, whatever A.N.D. reports or they wear. Before this, a creature that A.N.D. counted as nude could be described as nude.\n-The SKSE plugin reads the race keywords (ActorTypeAnimal / ActorTypeCreature, or no ActorTypeNPC) and serves the result to the prompt through a new decorator, and_awareness_skip_creature. ----SkyrimNet's actor_has_keyword cannot see race keywords, so this check has to live in the DLL.\n-Creatures are never tracked for flashes either, so they raise no narration and no SN_ANDFlash event.\n-New setting Describe Animals And Creatures (Clothing Descriptions), off by default. Turn it on to give creatures a Clothing Coverage section again, for example a dog in keyword-tagged barding. Creatures still never trigger flash narration, and children stay excluded at all times.\n-Compiled to be VR compatible"
+        },
+        {
+          "version": "1.1.0",
+          "commit": "941f1b15127a0f6aa4c16536b50883d3162d09a4",
+          "date": "2026-11-21T00:06:00Z",
+          "changelog": "New additions — thanks to @bondfan (Semaphor)\nbondfan contributed the ORF/SLA clothing-description feature in PR #1, including the follow-up fixes for style-only garments and the revised NearlyNaked wording.\n\n-Optional Outfit Recognition Framework (ORF_*) and SexLab Aroused (SLA_*) keywords add descriptions of garment colours, materials, fit, styles, heels, and accessories to SkyrimNet's Clothing Coverage section.\n-ORF Classy/Scruffy tags supplement clothing quality; supported ORF/SLA impression tags add outfit descriptions.\n-ORF/SLA transparency tags provide a sheer-garment description when the item has no applicable A.N.D. layer keywords. The existing A.N.D. exposure calculations and flash behavior are retained.\n-New Skip Garments With Vision Descriptions setting, enabled by default, avoids an extra keyword description when OmniSight already describes the garment.\nStyle-only tags such as dresses and harnesses now produce descriptions without needing an extra colour or material tag.\n\n\nCompiled for SE/AE/VR [VR needs testing, I have no VR setup]"
+        },
+        {
+          "version": "1.0.1",
+          "commit": "1940189873cb07b6f17403cdab125d959dd63212",
+          "date": "2026-10-25T08:31:47Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://github.com/Nosimo-SN/AND-Awareness/releases/latest",
+      "image": {
+        "file": "cover.png",
+        "sha": "cefac73807ee69660ef45ebe8123130e0add52f0",
+        "commit": "1940189873cb07b6f17403cdab125d959dd63212",
+        "width": 1280,
+        "height": 720
+      },
+      "stats": {
+        "downloads": 442,
+        "endorsements": 2
+      }
+    },
     {
       "id": "plugins/urtubesrclogged/battle-summaries",
       "plugin_id": "urtubesrclogged.battle-summaries",
@@ -219,7 +282,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 151,
+        "downloads": 152,
         "endorsements": 0
       }
     },
@@ -581,7 +644,7 @@
         "height": 760
       },
       "stats": {
-        "downloads": 503,
+        "downloads": 504,
         "endorsements": 1
       }
     },
@@ -944,7 +1007,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1807,
+        "downloads": 1809,
         "endorsements": 54
       }
     },
@@ -2704,63 +2767,6 @@
       }
     },
     {
-      "id": "plugins/nosimo/and-awareness",
-      "plugin_id": "nosimo.and-awareness",
-      "type": "listing",
-      "title": "AND-Awareness",
-      "tagline": "SkyrimNet awareness of Advanced Nudity Detection's clothing and flashing states.",
-      "author": "nosimo",
-      "tags": [
-        "AND",
-        "Advanced Nudity Detection",
-        "awareness"
-      ],
-      "nsfw": true,
-      "icon": "package",
-      "mods": [
-        {
-          "name": "Advanced Nudity Detection.esp",
-          "file": "advanced nudity detection.esp",
-          "required": true
-        }
-      ],
-      "first_published": "2026-10-25T08:31:47Z",
-      "last_updated": "2026-11-28T21:26:05Z",
-      "version": "1.2.0",
-      "history": [
-        {
-          "version": "1.2.0",
-          "commit": "6de760a42881ce2741fc377401324cd3c907b8de",
-          "date": "2026-11-28T21:26:05Z",
-          "changelog": "-Animals and creatures are excluded by default\n-Animals and creatures (horses, dogs, wolves, dragons...) no longer get a Clothing Coverage section, whatever A.N.D. reports or they wear. Before this, a creature that A.N.D. counted as nude could be described as nude.\n-The SKSE plugin reads the race keywords (ActorTypeAnimal / ActorTypeCreature, or no ActorTypeNPC) and serves the result to the prompt through a new decorator, and_awareness_skip_creature. ----SkyrimNet's actor_has_keyword cannot see race keywords, so this check has to live in the DLL.\n-Creatures are never tracked for flashes either, so they raise no narration and no SN_ANDFlash event.\n-New setting Describe Animals And Creatures (Clothing Descriptions), off by default. Turn it on to give creatures a Clothing Coverage section again, for example a dog in keyword-tagged barding. Creatures still never trigger flash narration, and children stay excluded at all times.\n-Compiled to be VR compatible"
-        },
-        {
-          "version": "1.1.0",
-          "commit": "941f1b15127a0f6aa4c16536b50883d3162d09a4",
-          "date": "2026-11-21T00:06:00Z",
-          "changelog": "New additions — thanks to @bondfan (Semaphor)\nbondfan contributed the ORF/SLA clothing-description feature in PR #1, including the follow-up fixes for style-only garments and the revised NearlyNaked wording.\n\n-Optional Outfit Recognition Framework (ORF_*) and SexLab Aroused (SLA_*) keywords add descriptions of garment colours, materials, fit, styles, heels, and accessories to SkyrimNet's Clothing Coverage section.\n-ORF Classy/Scruffy tags supplement clothing quality; supported ORF/SLA impression tags add outfit descriptions.\n-ORF/SLA transparency tags provide a sheer-garment description when the item has no applicable A.N.D. layer keywords. The existing A.N.D. exposure calculations and flash behavior are retained.\n-New Skip Garments With Vision Descriptions setting, enabled by default, avoids an extra keyword description when OmniSight already describes the garment.\nStyle-only tags such as dresses and harnesses now produce descriptions without needing an extra colour or material tag.\n\n\nCompiled for SE/AE/VR [VR needs testing, I have no VR setup]"
-        },
-        {
-          "version": "1.0.1",
-          "commit": "1940189873cb07b6f17403cdab125d959dd63212",
-          "date": "2026-10-25T08:31:47Z",
-          "changelog": "Initial release"
-        }
-      ],
-      "external_url": "https://github.com/Nosimo-SN/AND-Awareness/releases/latest",
-      "image": {
-        "file": "cover.png",
-        "sha": "cefac73807ee69660ef45ebe8123130e0add52f0",
-        "commit": "1940189873cb07b6f17403cdab125d959dd63212",
-        "width": 1280,
-        "height": 720
-      },
-      "stats": {
-        "downloads": 442,
-        "endorsements": 2
-      }
-    },
-    {
       "id": "plugins/taka/sn-sexual-memories",
       "plugin_id": "taka.sn-sexual-memories",
       "type": "listing",
@@ -3036,7 +3042,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 137,
+        "downloads": 138,
         "endorsements": 0
       }
     },
@@ -4138,7 +4144,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 784,
+        "downloads": 786,
         "endorsements": 0
       }
     },
@@ -4569,7 +4575,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 555,
+        "downloads": 556,
         "endorsements": 6
       }
     },
@@ -4694,7 +4700,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1126,
+        "downloads": 1127,
         "endorsements": 0
       }
     },
@@ -4775,7 +4781,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1568,
+        "downloads": 1572,
         "endorsements": 2
       }
     },
@@ -4923,7 +4929,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 567,
+        "downloads": 568,
         "endorsements": 0
       }
     },
@@ -6077,7 +6083,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1323,
+        "downloads": 1326,
         "endorsements": 5
       }
     },
@@ -6264,7 +6270,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 997,
+        "downloads": 999,
         "endorsements": 2
       }
     },
@@ -6334,7 +6340,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1473,
+        "downloads": 1476,
         "endorsements": 1
       }
     },
@@ -6542,7 +6548,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 793,
+        "downloads": 795,
         "endorsements": 1
       }
     },
@@ -6602,7 +6608,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 431,
+        "downloads": 432,
         "endorsements": 1
       }
     },
@@ -6773,7 +6779,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3255,
+        "downloads": 3257,
         "endorsements": 2
       }
     },
@@ -6818,7 +6824,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1638,
+        "downloads": 1639,
         "endorsements": 0
       }
     },
@@ -6908,7 +6914,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5815,
+        "downloads": 5817,
         "endorsements": 6
       }
     },
@@ -7133,7 +7139,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3585,
+        "downloads": 3588,
         "endorsements": 0
       }
     },
@@ -7403,7 +7409,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1389,
+        "downloads": 1392,
         "endorsements": 1
       }
     },
@@ -7628,7 +7634,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1046,
+        "downloads": 1048,
         "endorsements": 1
       }
     },
@@ -7853,7 +7859,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 46,
+        "downloads": 47,
         "endorsements": 0
       }
     },
@@ -7898,7 +7904,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2933,
+        "downloads": 2936,
         "endorsements": 2
       }
     },
@@ -8618,7 +8624,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3403,
+        "downloads": 3406,
         "endorsements": 4
       }
     },
@@ -8753,7 +8759,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 842,
+        "downloads": 844,
         "endorsements": 1
       }
     },
@@ -8798,7 +8804,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1374,
+        "downloads": 1375,
         "endorsements": 0
       }
     },
@@ -8843,7 +8849,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2287,
+        "downloads": 2289,
         "endorsements": 2
       }
     },
@@ -8978,7 +8984,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 685,
+        "downloads": 686,
         "endorsements": 0
       }
     },
@@ -9608,7 +9614,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 229,
+        "downloads": 230,
         "endorsements": 0
       }
     },
@@ -9653,7 +9659,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1137,
+        "downloads": 1138,
         "endorsements": 0
       }
     },
@@ -10343,7 +10349,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1113,
+        "downloads": 1114,
         "endorsements": 0
       }
     },
@@ -10388,7 +10394,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 30,
+        "downloads": 31,
         "endorsements": 0
       }
     },
@@ -10433,7 +10439,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 185,
+        "downloads": 186,
         "endorsements": 0
       }
     },
@@ -10478,7 +10484,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 31,
+        "downloads": 32,
         "endorsements": 0
       }
     },
@@ -10703,7 +10709,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 46,
+        "downloads": 47,
         "endorsements": 0
       }
     },
@@ -10928,7 +10934,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 610,
+        "downloads": 611,
         "endorsements": 1
       }
     },
@@ -11063,7 +11069,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1642,
+        "downloads": 1644,
         "endorsements": 0
       }
     },
@@ -11108,7 +11114,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1180,
+        "downloads": 1181,
         "endorsements": 0
       }
     },
@@ -11198,7 +11204,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3149,
+        "downloads": 3153,
         "endorsements": 6
       }
     },
@@ -11288,7 +11294,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3948,
+        "downloads": 3952,
         "endorsements": 2
       }
     },
@@ -11468,7 +11474,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 43,
+        "downloads": 44,
         "endorsements": 0
       }
     },
@@ -11873,7 +11879,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 15,
+        "downloads": 16,
         "endorsements": 0
       }
     },
@@ -12188,7 +12194,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 143,
+        "downloads": 144,
         "endorsements": 0
       }
     },
@@ -12323,7 +12329,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4034,
+        "downloads": 4038,
         "endorsements": 2
       }
     },
@@ -12593,7 +12599,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3337,
+        "downloads": 3341,
         "endorsements": 2
       }
     },
@@ -12863,7 +12869,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 37,
+        "downloads": 38,
         "endorsements": 0
       }
     },
@@ -12908,7 +12914,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 512,
+        "downloads": 513,
         "endorsements": 0
       }
     },
@@ -13133,7 +13139,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2333,
+        "downloads": 2336,
         "endorsements": 0
       }
     },
@@ -13178,7 +13184,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1480,
+        "downloads": 1482,
         "endorsements": 1
       }
     },
@@ -13628,7 +13634,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 50,
+        "downloads": 51,
         "endorsements": 0
       }
     },
@@ -13673,7 +13679,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 733,
+        "downloads": 734,
         "endorsements": 0
       }
     },
@@ -13943,7 +13949,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2025,
+        "downloads": 2026,
         "endorsements": 0
       }
     },
@@ -14078,7 +14084,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 206,
+        "downloads": 207,
         "endorsements": 0
       }
     },
@@ -14303,7 +14309,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 496,
+        "downloads": 497,
         "endorsements": 0
       }
     },
@@ -14753,7 +14759,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 818,
+        "downloads": 819,
         "endorsements": 0
       }
     },
@@ -14888,7 +14894,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 424,
+        "downloads": 425,
         "endorsements": 1
       }
     },
@@ -14933,7 +14939,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1373,
+        "downloads": 1374,
         "endorsements": 0
       }
     },
@@ -15023,7 +15029,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 442,
+        "downloads": 443,
         "endorsements": 0
       }
     },
@@ -15203,7 +15209,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1836,
+        "downloads": 1838,
         "endorsements": 2
       }
     },
@@ -15608,7 +15614,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 639,
+        "downloads": 640,
         "endorsements": 0
       }
     },
@@ -15698,7 +15704,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 150,
+        "downloads": 151,
         "endorsements": 0
       }
     },
@@ -15743,7 +15749,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4788,
+        "downloads": 4793,
         "endorsements": 2
       }
     },
@@ -16013,7 +16019,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1218,
+        "downloads": 1220,
         "endorsements": 0
       }
     },
