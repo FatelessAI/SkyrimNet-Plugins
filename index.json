@@ -1,8 +1,107 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T04:18:44.725Z",
-  "stats_as_of": "2026-12-09T04:18:44.430Z",
+  "generated_at": "2026-12-09T04:21:58.829Z",
+  "stats_as_of": "2026-12-09T04:21:58.660Z",
   "plugins": [
+    {
+      "id": "plugins/solcitrin/solcitrin-actor-builder-scab",
+      "plugin_id": "solcitrin.solcitrin-actor-builder-scab",
+      "type": "listing",
+      "title": "SolCitrin Actor Builder - SCAB",
+      "tagline": "Build your own NPCs in game and bring them to life with SkyrimNet: 20 Actors, one menu, no Creation Kit.",
+      "author": "solcitrin",
+      "tags": [
+        "npc",
+        "followers",
+        "characters",
+        "roleplay"
+      ],
+      "nsfw": false,
+      "icon": "package",
+      "mods": [],
+      "first_published": "2026-12-09T04:21:12Z",
+      "last_updated": "2026-12-09T04:21:12Z",
+      "version": "1.0.0",
+      "history": [
+        {
+          "version": "1.0.0",
+          "commit": "1a568b22b17f00a735f44e35372fad49c51bfcae",
+          "date": "2026-12-09T04:21:12Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/202391?tab=description",
+      "image": {
+        "file": "cover.png",
+        "sha": "37d6468138676a3a9bee41bc6ecbb3a3b22cf366",
+        "commit": "1a568b22b17f00a735f44e35372fad49c51bfcae",
+        "width": 1280,
+        "height": 720
+      },
+      "stats": {
+        "downloads": 0,
+        "endorsements": 0
+      }
+    },
+    {
+      "id": "plugins/joncazman/ostimnet-auto-talk",
+      "plugin_id": "joncazman.ostimnet-auto-talk",
+      "type": "listing",
+      "title": "OStimNet Auto-Talk",
+      "tagline": "Sit back. Let the scene talk.",
+      "author": "joncazman",
+      "tags": [
+        "dialogue",
+        "thought",
+        "pornographic",
+        "npc",
+        "automation",
+        "immersion",
+        "ostimnet",
+        "nsfw"
+      ],
+      "nsfw": true,
+      "icon": "heart",
+      "mods": [
+        {
+          "name": "TT_OStimNet.esp",
+          "file": "tt_ostimnet.esp",
+          "required": true
+        },
+        {
+          "name": "SkyrimNet.esp",
+          "file": "skyrimnet.esp",
+          "required": true
+        }
+      ],
+      "first_published": "2026-12-09T04:21:06Z",
+      "last_updated": "2026-12-09T04:21:06Z",
+      "version": "1.0.0",
+      "history": [
+        {
+          "version": "1.0.0",
+          "commit": "72bda97a61333ad434e7d18b98eec27661dc8a03",
+          "date": "2026-12-09T04:21:06Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/202295",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "0facb051808b39ced54e4189150f393d25019e73",
+        "commit": "72bda97a61333ad434e7d18b98eec27661dc8a03",
+        "width": 1577,
+        "height": 887
+      },
+      "stats": {
+        "downloads": 0,
+        "endorsements": 0
+      }
+    },
     {
       "id": "plugins/nosimo/and-awareness",
       "plugin_id": "nosimo.and-awareness",
