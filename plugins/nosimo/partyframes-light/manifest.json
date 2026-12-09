@@ -3,7 +3,7 @@
   "type": "listing",
   "title": "PartyFrames Light",
   "tagline": "Magelight UI based Party Frames",
-  "description": "Simple party frames, optional portrait pulled from severs actions, status bars, member direction/distance arrow and sever's survival needs indicators. Expand vertically or horizontally, drag and drop where you want them, shift F8 default for setup. Only tested with Sever's actions, may not support other follower frameworks. Requires magelight.",
+  "description": "Simple party frames, optional portrait pulled from severs actions, status bars, member direction/distance arrow and sever's survival needs indicators. Expand vertically or horizontally, drag and drop where you want them. Only tested with Sever's actions, may not support other follower frameworks. Requires magelight.",
   "author": "nosimo",
   "tags": [
     "party",
@@ -25,6 +25,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://github.com/Nosimo-SN/PartyFrames-Light/releases/latest",
-  "version": "0.4.7",
-  "changelog": "# Added SKSE menuframework menu to change keybinding or directly open magelight settings page"
+  "version": "0.4.8",
+  "changelog": "__Magelight main menu card added, requires Magelight UI 1.11+__\n* Settings keybind is unset on fresh install, existing keybinds remain, clear keybind buttons added\n* SKSE menu framework for setting keybind remains (soft dependancy, optional)"
 }
