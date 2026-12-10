@@ -17,6 +17,6 @@
   ],
   "image": "cover.jpg",
   "external_url": "https://github.com/JykeJ/IntelLite/releases",
-  "version": "0.1.1",
-  "changelog": "Improved the staged non-essential assassination path with a dedicated hold package, collision handling around the scene, and a retry/teleport recovery for refused attempts."
+  "version": "0.1.2",
+  "changelog": "On Magelight 1.11+, the panel is listed in Magelight's mod list (PageUp by default). No fallback hotkey is bound by default; set one in settings.json for a direct key. Update Magelight UI to 1.11.0+ for the mod-list entry; older hosts still work with a fallback key."
 }
