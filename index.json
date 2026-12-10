@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T10:18:47.845Z",
-  "stats_as_of": "2026-12-10T10:18:47.728Z",
+  "generated_at": "2026-12-10T11:18:45.185Z",
+  "stats_as_of": "2026-12-10T11:18:45.090Z",
   "plugins": [
     {
       "id": "plugins/awesmdiver/skyrimnet-multiproxy",
@@ -492,7 +492,7 @@
         "height": 887
       },
       "stats": {
-        "downloads": 19,
+        "downloads": 20,
         "endorsements": 1
       }
     },
@@ -555,7 +555,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 462,
+        "downloads": 463,
         "endorsements": 3
       }
     },
@@ -656,7 +656,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 989,
+        "downloads": 990,
         "endorsements": 16
       }
     },
@@ -2291,7 +2291,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 832,
+        "downloads": 834,
         "endorsements": 12
       }
     },
@@ -7041,7 +7041,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5926,
+        "downloads": 5927,
         "endorsements": 6
       }
     },
@@ -7266,7 +7266,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3637,
+        "downloads": 3639,
         "endorsements": 0
       }
     },
@@ -7536,7 +7536,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1413,
+        "downloads": 1414,
         "endorsements": 1
       }
     },
@@ -8931,7 +8931,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1407,
+        "downloads": 1408,
         "endorsements": 0
       }
     },
@@ -12456,7 +12456,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4102,
+        "downloads": 4103,
         "endorsements": 2
       }
     },
@@ -13266,7 +13266,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2371,
+        "downloads": 2372,
         "endorsements": 0
       }
     },
@@ -15876,7 +15876,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4872,
+        "downloads": 4873,
         "endorsements": 2
       }
     },
