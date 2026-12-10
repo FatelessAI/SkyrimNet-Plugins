@@ -2,35 +2,38 @@
   "id": "awesmdiver.skyrimnet-multiproxy",
   "type": "listing",
   "title": "SkyrimNet MultiProxy",
-  "tagline": "Your game, your AI. Mix and match cloud AI and local models for SkyrimNet. Just set it up once, and it’s ready every time you play.",
-  "description": "Playing Skyrim with SkyrimNet and tired of fiddling with AI settings? **MultiProxy** is the one place to set it all up, just once. It quietly sits in your system tray and starts up with Skyrim.\n\n**Why you'll want it**\n* **Use the AI you already have:** Connect your Claude, ChatGPT, Google, or SuperGrok subscription. You can also use your own keys or run free local models on your graphics card. Pick a different AI for each job, complete with backups.\n* **Voices at home:** NPCs speak using voices generated right on your PC. Hear each one before you choose!\n* **Borrow a spare PC:** Got a laptop? Its graphics card can help share the heavy lifting.\n* **Easy to run:** It installs like a normal app, with a friendly dashboard and built-in help to guide you.\n\nFind the full list of AIs, setup steps, and every setting on GitHub.",
+  "tagline": "More ways to run, route, and watch every AI behind SkyrimNet.",
+  "description": "> **One local hub for every AI behind SkyrimNet.** Connect SkyrimNet once, then mix and match local models, 7 local voice engines, spare PCs, and cloud subscriptions from a single browser dashboard.\n\n!Local AI !Voice Engines !Cloud & Subs !Multi-PC\n\nSkyrimNet gives your NPCs AI dialogue, but juggling local models, local voices, spare PCs, and extra cloud providers alongside Skyrim quickly turns into a headache. **MultiProxy** sits between SkyrimNet and every AI you want to use—so you set things up once and control everything in one place.\n\n---\n\n### 🖥️ Run Your Entire Local AI Stack\n- 🧠 **All-in-one local runner:** Download and run chat models (`llama.cpp`), quick-decision models, and push-to-talk speech-to-text (`Qwen3-ASR`, `Moonshine`) straight from one dashboard—no separate server apps required.\n- 🎙️ **7 local voice engines:** Run **Breeze**, **Higgs**, **Qwen3-TTS**, **Fish Audio**, **Chatterbox**, **VoxCPM2**, and **MOSS-TTS Nano** right on your own hardware.\n- 🖧 **Multi-PC offloading:** Pair spare PCs on your home network using **MultiProxy Courier** to offload models and voices from your gaming rig.\n- 🛡️ **VRAM guard & bring-your-own:** Live graphics memory tracking stops local models before VRAM runs out so Skyrim always keeps room to run. **Ollama**, **LM Studio**, and existing model files work here too.\n\n---\n\n### ☁️ Use AI Services SkyrimNet Doesn't Support\n- ✨ **Subscriptions (no API key needed):** Connect the **Claude**, **ChatGPT**, **Google AI Pro**, or **SuperGrok** account you already pay for.\n- 🔑 **API key providers:** Plug in keys for **GLM (z.ai)**, **Nano-GPT**, **OpenAI**, **DeepSeek**, **Gemini**, **xAI**, **Continuum**, **Kilo Gateway**, **TypeSafe**, **Qwen Cloud**, **Inworld** (chat, decisions, voice, and speech-to-text), and **Perplexity** (quick decisions).\n- 🆓 **Free cloud allowances:** Use free tiers from **Cloudflare Workers AI**, **Mistral**, and **Groq**.\n\n---\n\n### 🔀 Switch, Route & Protect Your Game\n- ⚡ **Quick Switch:** Swap models for chat, decisions, voice, and speech-to-text in seconds, mixing local and cloud freely.\n- 🧭 **Smart Routing:** Set automatic fallbacks, load balancing, and custom per-character routes.\n- ✅ **Built-in reliability:** Automatic tag fixing, connection retries, context trimming, **Quick test**, and live **Speeds** tracking keep NPCs talking without silent failures.\n\n> 💻 **Ready out of the box:** MultiProxy installs like a normal program and sits quietly by your clock.",
   "author": "awesmdiver",
   "tags": [
+    "skyrimnet",
     "proxy",
-    "ai providers",
+    "local-ai",
+    "ai-providers",
+    "llm",
+    "tts",
+    "stt",
+    "voice",
     "claude",
     "chatgpt",
     "gemini",
     "grok",
     "deepseek",
-    "glm",
     "ollama",
-    "local ai",
-    "voice",
-    "performance",
+    "llamacpp",
     "utility",
-    "benchmark",
-    "tts",
-    "breeze"
+    "performance",
+    "benchmark"
   ],
   "nsfw": false,
   "icon": "ai",
   "mods": [],
   "languages": [
-    "en"
+    "en",
+    "he"
   ],
   "image": "cover.jpg",
   "external_url": "https://github.com/awesmdiver/skyrimnet-multiproxy/releases/latest",
-  "version": "5.0.0",
-  "changelog": "## What's New\n\nPick all your models in one spot, hear lines sooner, and enjoy a fresh look.\n\n* **Quick Switch:** Pick models for chat, decisions, voice, and speech to text on one tab, and swap back anytime with **Undo**.\n* **Routing:** View and edit each job's route on a map, save setups as presets, and build custom routes for the characters you choose.\n* **Streaming voice:** With Breeze, lines start playing sooner while they're still being made.\n* **New Voice tab:** Choose your voice and how it should sound, from **Subtle** to **Dramatic**.\n* **Ready voices:** Your companions and followers stay warmed up and ready to speak.\n* **More voices & speech:** VoxCPM2 and MOSS-TTS Nano join the voice lineup, and Qwen3-ASR or Moonshine can run speech to text on your own PC.\n* **One Inworld key:** Use one key for chat, decisions, voice, and speech to text.\n* **Local decisions:** Run NPC decisions right on your own PC with d3-nano and d1-3B.\n* **A fresh look:** Every tab now uses clear, tidy cards.\n* **Good to know:** Install the new Skyrim mod too, and click **Update Courier** on your other PCs."
+  "version": "5.1.0",
+  "changelog": "> **Give your NPCs voices of their own.** MultiProxy 5.1 adds automatic and custom NPC voices, local Fish Audio with streaming, custom providers, and cross-device tools.\n\n---\n\n### 🎭 New NPC Voices\n- ✨ **Automatic & custom:** Nearby NPCs get voices built from their SkyrimNet profile—or describe a custom voice, audition takes, and keep your favorite.\n- 🎙️ **Flexible engines:** Run **Breeze**, **Fish Audio**, **VoxCPM2**, or **Qwen3-TTS** on your PCs, or use **Breeze** in the cloud (including as a backup).\n- 🎛️ **Full control:** See who uses each game voice, exclude or restore NPCs, and retry failed ones.\n\n---\n\n### 🔊 Voices\n- ⚡ **Fish Audio & streaming:** Run **Fish Audio** locally with streaming; **Inworld** voices now stream too.\n- 🎚️ **Fine-tuning & backups:** Even out voice volume, tune emotion strength and mood words per NPC, add custom voice models, and set a fallback voice.\n- ⏸️ **Smart pausing:** Background voice work pauses while you play, talk, or fight.\n\n---\n\n### 🧠 Providers, Local Models & Tools\n- 🔌 **Providers:** Add any compatible custom provider, plus built-in **Qwen Cloud** for chat and decisions.\n- 💻 **Local models:** Two new roleplay models, larger starting context, and warnings when SkyrimNet prompts outgrow it.\n- 🛠️ **Quick Test & tools:** Replay recent in-game lines, write custom decision tests, view pending updates and download logs for all devices, and try experimental memory freeing while you play.\n- 🎨 **Polish:** Cleaner dashboard UI and stability fixes for Courier updates, second PCs, and local models.\n\n---\n\n### 📌 Good to Know\n- 🔄 **Courier:** Press **Update Courier** on your other PCs.\n- 🧩 **Skyrim mod:** Install the new **SkyrimNet MultiProxy** mod so background voice work pauses while you play."
 }
