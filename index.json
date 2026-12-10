@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T09:18:47.546Z",
-  "stats_as_of": "2026-12-10T09:16:56.710Z",
+  "generated_at": "2026-12-10T09:35:36.786Z",
+  "stats_as_of": "2026-12-10T09:35:36.678Z",
   "plugins": [
     {
       "id": "plugins/awesmdiver/skyrimnet-multiproxy",
@@ -34,14 +34,14 @@
       "icon": "ai",
       "mods": [],
       "first_published": "2026-09-30T19:06:36Z",
-      "last_updated": "2026-12-10T08:30:33Z",
+      "last_updated": "2026-12-10T09:34:50Z",
       "version": "5.1.0",
       "history": [
         {
           "version": "5.1.0",
-          "commit": "0d803f87bd371aae40707197443c63ac237bb729",
-          "date": "2026-12-10T08:30:33Z",
-          "changelog": "> **Give your NPCs voices of their own.** MultiProxy 5.1 adds automatic and custom NPC voices, local Fish Audio with streaming, custom providers, and cross-device tools.\n\n---\n\n### 🎭 New NPC Voices\n- ✨ **Automatic & custom:** Nearby NPCs get voices built from their SkyrimNet profile—or describe a custom voice, audition takes, and keep your favorite.\n- 🎙️ **Flexible engines:** Run **Breeze**, **Fish Audio**, **VoxCPM2**, or **Qwen3-TTS** on your PCs, or use **Breeze** in the cloud (including as a backup).\n- 🎛️ **Full control:** See who uses each game voice, exclude or restore NPCs, and retry failed ones.\n\n---\n\n### 🔊 Voices\n- ⚡ **Fish Audio & streaming:** Run **Fish Audio** locally with streaming; **Inworld** voices now stream too.\n- 🎚️ **Fine-tuning & backups:** Even out voice volume, tune emotion strength and mood words per NPC, add custom voice models, and set a fallback voice.\n- ⏸️ **Smart pausing:** Background voice work pauses while you play, talk, or fight.\n\n---\n\n### 🧠 Providers, Local Models & Tools\n- 🔌 **Providers:** Add any compatible custom provider, plus built-in **Qwen Cloud** for chat and decisions.\n- 💻 **Local models:** Two new roleplay models, larger starting context, and warnings when SkyrimNet prompts outgrow it.\n- 🛠️ **Quick Test & tools:** Replay recent in-game lines, write custom decision tests, view pending updates and download logs for all devices, and try experimental memory freeing while you play.\n- 🎨 **Polish:** Cleaner dashboard UI and stability fixes for Courier updates, second PCs, and local models.\n\n---\n\n### 📌 Good to Know\n- 🔄 **Courier:** Press **Update Courier** on your other PCs.\n- 🧩 **Skyrim mod:** Install the new **SkyrimNet MultiProxy** mod so background voice work pauses while you play."
+          "commit": "b8e6ab1163c27d815b5b20da13826afff3433267",
+          "date": "2026-12-10T09:34:50Z",
+          "changelog": "**Give your NPCs voices of their own.** MultiProxy 5.1 adds automatic and custom NPC voices, local Fish Audio with streaming, custom providers, and cross-device tools.\n\n### 🎭 New NPC Voices\n- ✨ **Automatic & custom:** Nearby NPCs get voices built from their SkyrimNet profile—or describe a custom voice, audition takes, and keep your favorite.\n- 🎙️ **Flexible engines:** Run **Breeze**, **Fish Audio**, **VoxCPM2**, or **Qwen3-TTS** on your PCs, or use **Breeze** in the cloud (including as a backup).\n- 🎛️ **Full control:** See who uses each game voice, exclude or restore NPCs, and retry failed ones.\n\n### 🔊 Voices\n- ⚡ **Fish Audio & streaming:** Run **Fish Audio** locally with streaming; **Inworld** voices now stream too.\n- 🎚️ **Fine-tuning & backups:** Even out voice volume, tune emotion strength and mood words per NPC, add custom voice models, and set a fallback voice.\n- ⏸️ **Smart pausing:** Background voice work pauses while you play, talk, or fight.\n\n### 🧠 Providers, Local Models & Tools\n- 🔌 **Providers:** Add any compatible custom provider, plus built-in **Qwen Cloud** for chat and decisions.\n- 💻 **Local models:** Two new roleplay models, larger starting context, and warnings when SkyrimNet prompts outgrow it.\n- 🛠️ **Quick Test & tools:** Replay recent in-game lines, write custom decision tests, view pending updates and download logs for all devices, and try experimental memory freeing while you play.\n- 🎨 **Polish:** Cleaner dashboard UI and stability fixes for Courier updates, second PCs, and local models.\n\n### 📌 Good to Know\n- 🔄 **Courier:** Press **Update Courier** on your other PCs.\n- 🧩 **Skyrim mod:** Install the new **SkyrimNet MultiProxy** mod so background voice work pauses while you play."
         },
         {
           "version": "5.0.0",
@@ -94,8 +94,8 @@
       "language": "en",
       "image": {
         "file": "cover.jpg",
-        "sha": "778d592629ac426ea3032c8b68a5408d0777b881",
-        "commit": "f152296e9ccfb79f534e073607306e46cc6b8a9e",
+        "sha": "716573802938bf5a1c2a0d1a26fc7bb1ac2828dc",
+        "commit": "b8e6ab1163c27d815b5b20da13826afff3433267",
         "width": 1920,
         "height": 1080
       },
@@ -433,7 +433,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 19,
+        "downloads": 20,
         "endorsements": 0
       }
     },
@@ -1429,7 +1429,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1832,
+        "downloads": 1833,
         "endorsements": 54
       }
     },
@@ -1915,7 +1915,7 @@
         "height": 864
       },
       "stats": {
-        "downloads": 703,
+        "downloads": 704,
         "endorsements": 11
       }
     },
@@ -5936,7 +5936,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 137,
+        "downloads": 138,
         "endorsements": 0
       }
     },
@@ -6906,7 +6906,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3319,
+        "downloads": 3320,
         "endorsements": 2
       }
     },
@@ -7761,7 +7761,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1073,
+        "downloads": 1074,
         "endorsements": 1
       }
     },
@@ -8031,7 +8031,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2989,
+        "downloads": 2990,
         "endorsements": 2
       }
     },
@@ -8751,7 +8751,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3468,
+        "downloads": 3469,
         "endorsements": 4
       }
     },
@@ -8931,7 +8931,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1406,
+        "downloads": 1407,
         "endorsements": 0
       }
     },
@@ -8976,7 +8976,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2320,
+        "downloads": 2321,
         "endorsements": 2
       }
     },
@@ -9381,7 +9381,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 640,
+        "downloads": 641,
         "endorsements": 0
       }
     },
@@ -10476,7 +10476,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1135,
+        "downloads": 1136,
         "endorsements": 0
       }
     },
@@ -11196,7 +11196,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1672,
+        "downloads": 1673,
         "endorsements": 0
       }
     },
@@ -11331,7 +11331,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3211,
+        "downloads": 3212,
         "endorsements": 6
       }
     },
@@ -11421,7 +11421,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4021,
+        "downloads": 4022,
         "endorsements": 2
       }
     },
@@ -12276,7 +12276,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 640,
+        "downloads": 641,
         "endorsements": 1
       }
     },
@@ -12456,7 +12456,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4098,
+        "downloads": 4100,
         "endorsements": 2
       }
     },
@@ -12726,7 +12726,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3399,
+        "downloads": 3400,
         "endorsements": 2
       }
     },
@@ -12951,7 +12951,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 271,
+        "downloads": 272,
         "endorsements": 0
       }
     },
@@ -13041,7 +13041,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 520,
+        "downloads": 521,
         "endorsements": 0
       }
     },
@@ -13311,7 +13311,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1511,
+        "downloads": 1512,
         "endorsements": 1
       }
     },
@@ -14076,7 +14076,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2063,
+        "downloads": 2064,
         "endorsements": 0
       }
     },
@@ -14886,7 +14886,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 834,
+        "downloads": 835,
         "endorsements": 0
       }
     },
@@ -15066,7 +15066,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1398,
+        "downloads": 1399,
         "endorsements": 0
       }
     },
@@ -15336,7 +15336,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1869,
+        "downloads": 1870,
         "endorsements": 2
       }
     },
@@ -15471,7 +15471,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 558,
+        "downloads": 559,
         "endorsements": 0
       }
     },
@@ -15876,7 +15876,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4869,
+        "downloads": 4871,
         "endorsements": 2
       }
     },
