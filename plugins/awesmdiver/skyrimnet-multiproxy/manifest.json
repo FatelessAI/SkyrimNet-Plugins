@@ -2,8 +2,8 @@
   "id": "awesmdiver.skyrimnet-multiproxy",
   "type": "listing",
   "title": "SkyrimNet MultiProxy",
-  "tagline": "Your game, your AI. Mix and match cloud AI and local models for SkyrimNet. Just set it up once, and it’s ready every time you play.",
-  "description": "Playing Skyrim with SkyrimNet and tired of fiddling with AI settings? **MultiProxy** is the one place to set it all up, just once. It quietly sits in your system tray and starts up with Skyrim.\n\n**Why you'll want it**\n* **Use the AI you already have:** Connect your Claude, ChatGPT, Google, or SuperGrok subscription. You can also use your own keys or run free local models on your graphics card. Pick a different AI for each job, complete with backups.\n* **Voices at home:** NPCs speak using voices generated right on your PC. Hear each one before you choose!\n* **Borrow a spare PC:** Got a laptop? Its graphics card can help share the heavy lifting.\n* **Easy to run:** It installs like a normal app, with a friendly dashboard and built-in help to guide you.\n\nFind the full list of AIs, setup steps, and every setting on GitHub.",
+  "tagline": "More ways to run, route, and watch every AI behind SkyrimNet.",
+  "description": "SkyrimNet gives your NPCs AI dialogue, but running local models, local voices, spare PCs, and extra cloud providers alongside Skyrim quickly turns into a juggling act. **MultiProxy** sits between SkyrimNet and every AI you want to use, giving you one local hub in your browser so you only have to connect SkyrimNet once.\n\n**Why use MultiProxy?**\n\n- **Run your entire local AI stack without the headache:** Download and run local chat models (`llama.cpp`), quick-decision models, push-to-talk speech-to-text (`Qwen3-ASR`, `Moonshine`), and seven local voice engines (**Breeze**, **Higgs**, **Qwen3-TTS**, **Fish Audio**, **Chatterbox**, **VoxCPM2**, **MOSS-TTS Nano**) right from one dashboard—no separate server apps required. MultiProxy watches your graphics memory so Skyrim keeps room to run, stops local models before VRAM runs out, and lets you offload models or voices to **spare PCs on your home network** using **MultiProxy Courier**. Ollama, LM Studio, and your own existing model files work here too.\n- **Use AI services SkyrimNet doesn't natively support:** Connect the subscriptions you already pay for—**Claude**, **ChatGPT**, **Google AI Pro**, or **SuperGrok** (no API key needed)—or plug in API keys for **GLM (z.ai)**, **Nano-GPT**, **OpenAI**, **DeepSeek**, **Gemini**, **xAI**, **Continuum**, **Kilo Gateway**, **TypeSafe**, **Qwen Cloud**, **Inworld** (chat, decisions, voice, and speech-to-text), and **Perplexity** (quick decisions), plus free allowances from **Cloudflare Workers AI**, **Mistral**, and **Groq**.\n- **Switch, route, and protect your game in one place:** Mix and match local and cloud models freely. Use **Quick Switch** to change models for chat, decisions, voice, and speech-to-text in seconds, or open **Routing** to set automatic backups, load balancing, and custom per-character routes. Built-in tag fixing, retries, context trimming, **Quick test**, and live **Speeds** tracking keep NPCs talking without silent failures.\n\nMultiProxy installs like a normal program, sits quietly by your clock, and is ready out of the box.",
   "author": "awesmdiver",
   "tags": [
     "proxy",
@@ -21,16 +21,18 @@
     "utility",
     "benchmark",
     "tts",
-    "breeze"
+    "breeze",
+    "llm",
+    "stt",
+    "tts",
+    "llamacpp",
+    "audiocpp"
   ],
   "nsfw": false,
   "icon": "ai",
   "mods": [],
-  "languages": [
-    "en"
-  ],
   "image": "cover.jpg",
   "external_url": "https://github.com/awesmdiver/skyrimnet-multiproxy/releases/latest",
-  "version": "5.0.0",
-  "changelog": "## What's New\n\nPick all your models in one spot, hear lines sooner, and enjoy a fresh look.\n\n* **Quick Switch:** Pick models for chat, decisions, voice, and speech to text on one tab, and swap back anytime with **Undo**.\n* **Routing:** View and edit each job's route on a map, save setups as presets, and build custom routes for the characters you choose.\n* **Streaming voice:** With Breeze, lines start playing sooner while they're still being made.\n* **New Voice tab:** Choose your voice and how it should sound, from **Subtle** to **Dramatic**.\n* **Ready voices:** Your companions and followers stay warmed up and ready to speak.\n* **More voices & speech:** VoxCPM2 and MOSS-TTS Nano join the voice lineup, and Qwen3-ASR or Moonshine can run speech to text on your own PC.\n* **One Inworld key:** Use one key for chat, decisions, voice, and speech to text.\n* **Local decisions:** Run NPC decisions right on your own PC with d3-nano and d1-3B.\n* **A fresh look:** Every tab now uses clear, tidy cards.\n* **Good to know:** Install the new Skyrim mod too, and click **Update Courier** on your other PCs."
+  "version": "5.1.0",
+  "changelog": "## ✨ What's New in MultiProxy 5.1\n\n**Give your NPCs voices of their own.**\n\n### New NPC voices\n- **Automatic & custom:** Nearby NPCs get voices built from their SkyrimNet profile, or describe a custom voice, audition takes, and keep your favorite.\n- **Flexible engines:** Run Breeze, Fish Audio, VoxCPM2, or Qwen3-TTS on your PCs, or use Breeze in the cloud (including as a backup).\n- **Full control:** See who uses each game voice, exclude or restore NPCs, and retry failed ones.\n\n### Voices\n- **Fish Audio & streaming:** Run Fish Audio locally with streaming; Inworld's voice now streams too.\n- **More control:** Even out voice volume, tune emotion strength and mood words per NPC, add custom voice models, and set a fallback voice.\n- **Smart pausing:** Background voice work waits while you play, talk, or fight.\n\n### Providers, local models & tools\n- **Providers:** Add any compatible custom provider, plus built-in Qwen Cloud for chat and decisions.\n- **Local models:** Two new roleplay models, more starting context room, and warnings if SkyrimNet prompts outgrow it.\n- **Quick Test & tools:** Replay recent in-game lines, write custom decision tests, see pending updates and download logs for all devices, and try experimental memory freeing while you play.\n- **Polish:** Cleaner UI across the dashboard and stability fixes for Courier updates, second PCs, and local models.\n\n### Good to know\n- **Courier:** Press **Update Courier** on your other PCs.\n- **Mod:** Install the new SkyrimNet MultiProxy mod so background voice work pauses while you play."
 }
