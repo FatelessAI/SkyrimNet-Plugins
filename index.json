@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T18:18:41.765Z",
-  "stats_as_of": "2026-12-10T18:18:41.561Z",
+  "generated_at": "2026-12-10T19:18:46.622Z",
+  "stats_as_of": "2026-12-10T19:18:46.530Z",
   "plugins": [
     {
       "id": "plugins/awesmdiver/skyrimnet-multiproxy",
@@ -656,7 +656,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 999,
+        "downloads": 1000,
         "endorsements": 16
       }
     },
@@ -1137,7 +1137,7 @@
         "height": 760
       },
       "stats": {
-        "downloads": 513,
+        "downloads": 514,
         "endorsements": 2
       }
     },
@@ -1246,7 +1246,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 760,
+        "downloads": 761,
         "endorsements": 13
       }
     },
@@ -1429,7 +1429,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1840,
+        "downloads": 1841,
         "endorsements": 54
       }
     },
@@ -4107,7 +4107,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 184,
+        "downloads": 185,
         "endorsements": 0
       }
     },
@@ -4702,7 +4702,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 569,
+        "downloads": 570,
         "endorsements": 6
       }
     },
@@ -6861,7 +6861,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 698,
+        "downloads": 700,
         "endorsements": 7
       }
     },
@@ -6906,7 +6906,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3330,
+        "downloads": 3331,
         "endorsements": 2
       }
     },
@@ -7041,7 +7041,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5937,
+        "downloads": 5940,
         "endorsements": 6
       }
     },
@@ -15066,7 +15066,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1407,
+        "downloads": 1409,
         "endorsements": 0
       }
     },
