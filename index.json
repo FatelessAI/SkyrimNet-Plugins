@@ -1,8 +1,69 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T19:30:57.348Z",
-  "stats_as_of": "2026-12-10T19:30:57.235Z",
+  "generated_at": "2026-12-10T19:36:18.499Z",
+  "stats_as_of": "2026-12-10T19:36:18.348Z",
   "plugins": [
+    {
+      "id": "plugins/jykej/revenge-and-respawn",
+      "plugin_id": "jykej.revenge-and-respawn",
+      "type": "listing",
+      "title": "Revenge and Respawn ",
+      "tagline": "Immersive and configurable death alternative system with SkyrimNet integration.",
+      "author": "jykej",
+      "tags": [
+        "death alternative",
+        "respawn",
+        "revenge"
+      ],
+      "nsfw": false,
+      "icon": "skull",
+      "mods": [],
+      "first_published": "2026-09-30T16:20:12Z",
+      "last_updated": "2026-12-10T19:35:33Z",
+      "version": "1.3.0",
+      "history": [
+        {
+          "version": "1.3.0",
+          "commit": "43ffe95d7f890123e8a180ba542ba914b316a34d",
+          "date": "2026-12-10T19:35:33Z",
+          "changelog": "General improvements and bugfixes:\n- Fixed rare edge cases where the wrong enemy became your nemesis, where the nemesis could get stuck invulnerable and where a second defeat during the respawn wait could be handled incorrectly.\n- QoL changes to debug tools.\n- Fixed the MCM item-loss min/max sliders; empty Protected items / No-nemesis fields now clear correctly.\n- Improved loot tracking and revenge objectives when dying to the same enemy multiple times.\n- Improved fallback nemesis reliability."
+        },
+        {
+          "version": "1.2.0",
+          "commit": "f5fe311640d19ea7c62ab971de79334de95f0921",
+          "date": "2026-11-02T22:49:59Z",
+          "changelog": "Fixed a bug where the revenge quest could remain active against an enemy that no longer existed."
+        },
+        {
+          "version": "1.1.0",
+          "commit": "3385d1571f3da7867af79a1360c7d8ee1596d3b8",
+          "date": "2026-10-04T14:46:32Z",
+          "changelog": "Added an optional Weakened state debuff and small QoL fixes."
+        },
+        {
+          "version": "1.0.0",
+          "commit": "b3504e4ccb6314f60d13b359bc99dc87393007d9",
+          "date": "2026-09-30T16:20:12Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/193087",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.jpg",
+        "sha": "f60bf96b45227a8e87de006a5f050a3b53aa75c2",
+        "commit": "b3504e4ccb6314f60d13b359bc99dc87393007d9",
+        "width": 1920,
+        "height": 1080
+      },
+      "stats": {
+        "downloads": 77,
+        "endorsements": 1
+      }
+    },
     {
       "id": "plugins/jykej/intellite",
       "plugin_id": "jykej.intellite",
@@ -53,7 +114,7 @@
         "height": 688
       },
       "stats": {
-        "downloads": 214,
+        "downloads": 215,
         "endorsements": 0
       }
     },
@@ -4602,61 +4663,6 @@
       }
     },
     {
-      "id": "plugins/jykej/revenge-and-respawn",
-      "plugin_id": "jykej.revenge-and-respawn",
-      "type": "listing",
-      "title": "Revenge and Respawn ",
-      "tagline": "Immersive and configurable death alternative system with SkyrimNet integration.",
-      "author": "jykej",
-      "tags": [
-        "death alternative",
-        "respawn",
-        "revenge"
-      ],
-      "nsfw": false,
-      "icon": "skull",
-      "mods": [],
-      "first_published": "2026-09-30T16:20:12Z",
-      "last_updated": "2026-11-02T22:49:59Z",
-      "version": "1.2.0",
-      "history": [
-        {
-          "version": "1.2.0",
-          "commit": "f5fe311640d19ea7c62ab971de79334de95f0921",
-          "date": "2026-11-02T22:49:59Z",
-          "changelog": "Fixed a bug where the revenge quest could remain active against an enemy that no longer existed."
-        },
-        {
-          "version": "1.1.0",
-          "commit": "3385d1571f3da7867af79a1360c7d8ee1596d3b8",
-          "date": "2026-10-04T14:46:32Z",
-          "changelog": "Added an optional Weakened state debuff and small QoL fixes."
-        },
-        {
-          "version": "1.0.0",
-          "commit": "b3504e4ccb6314f60d13b359bc99dc87393007d9",
-          "date": "2026-09-30T16:20:12Z",
-          "changelog": "Initial release"
-        }
-      ],
-      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/193087",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.jpg",
-        "sha": "f60bf96b45227a8e87de006a5f050a3b53aa75c2",
-        "commit": "b3504e4ccb6314f60d13b359bc99dc87393007d9",
-        "width": 1920,
-        "height": 1080
-      },
-      "stats": {
-        "downloads": 77,
-        "endorsements": 1
-      }
-    },
-    {
       "id": "plugins/kaleth/sexist-men-of-skyrim",
       "plugin_id": "kaleth.sexist-men-of-skyrim",
       "type": "bundle",
@@ -4914,7 +4920,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1623,
+        "downloads": 1624,
         "endorsements": 2
       }
     },
@@ -5062,7 +5068,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 583,
+        "downloads": 584,
         "endorsements": 0
       }
     },
@@ -6216,7 +6222,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1358,
+        "downloads": 1359,
         "endorsements": 6
       }
     },
@@ -6681,7 +6687,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 811,
+        "downloads": 812,
         "endorsements": 1
       }
     },
@@ -6912,7 +6918,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3331,
+        "downloads": 3332,
         "endorsements": 2
       }
     },
@@ -6957,7 +6963,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1675,
+        "downloads": 1676,
         "endorsements": 0
       }
     },
@@ -7047,7 +7053,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5942,
+        "downloads": 5943,
         "endorsements": 6
       }
     },
@@ -7767,7 +7773,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1078,
+        "downloads": 1079,
         "endorsements": 1
       }
     },
@@ -8757,7 +8763,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3480,
+        "downloads": 3481,
         "endorsements": 4
       }
     },
@@ -8892,7 +8898,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 867,
+        "downloads": 868,
         "endorsements": 1
       }
     },
@@ -8937,7 +8943,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1413,
+        "downloads": 1414,
         "endorsements": 0
       }
     },
@@ -9117,7 +9123,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 699,
+        "downloads": 700,
         "endorsements": 0
       }
     },
