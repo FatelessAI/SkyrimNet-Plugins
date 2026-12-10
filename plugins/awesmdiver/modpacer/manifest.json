@@ -15,13 +15,14 @@
     "SkyrimVR",
     "SkyrimAE",
     "LoversLab",
-    "GitHub"
+    "GitHub",
+    "local files"
   ],
   "nsfw": false,
   "icon": "wrench",
   "mods": [],
   "image": "cover.png",
   "external_url": "https://github.com/awesmdiver/modpacer/releases/latest",
-  "version": "2.0.1",
-  "changelog": "## ✨ What's New\n- **Mod Organizer 2 names**: Turn on **Fill in download details for Mod Organizer 2** (also offered in first-time setup) so downloads install under the right mod name.\n- **Mod variants**: Mod rows now show their Vortex variant beside the version and offer newer variant builds.\n\n## 🔧 Improvements & Polish\n(For mods you follow yourself with **Add a mod**, still in beta.)\n- **Active Vortex copy**: ModPacer follows the copy switched on in Vortex and leaves your other copies alone when updating.\n- **Folder mods**: They install or update in one click, and newer numbered builds (like dev9, then dev10) are offered.\n- **No double rows**: Followed mods also on the Plugin Hub now show once and update through your followed row.\n- **Fixed**: Downloaded updates no longer sit there without a button.\n\n## 🤝 Special Thanks\n- **deadohiosky**: Thank you for testing early builds and telling me what worked and what went wrong."
+  "version": "2.1.0",
+  "changelog": "## ✨ What's New\n\n- **New Vortex Bridge:** 2.1.0 comes with the newest Vortex Bridge (0.37.0). Drop its zip onto Vortex's Extensions page again to update it.\n- **Import file**: Install a newer `.zip`, `.7z`, or `.rar` update you downloaded manually, leaving the original untouched (Vortex only).\n- **Choose file**: Asks which download to use when a GitHub release has several possible mod files.\n\n## Improvements & Polish\n- **Better picks**: More reliably finds the right mod download in GitHub releases.\n- **Steady columns**: Status messages no longer shift the mod list."
 }
