@@ -18,6 +18,6 @@
   ],
   "image": "cover.jpg",
   "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/193087",
-  "version": "1.2.0",
-  "changelog": "Fixed a bug where the revenge quest could remain active against an enemy that no longer existed."
+  "version": "1.3.0",
+  "changelog": "General improvements and bugfixes:\n- Fixed rare edge cases where the wrong enemy became your nemesis, where the nemesis could get stuck invulnerable and where a second defeat during the respawn wait could be handled incorrectly.\n- QoL changes to debug tools.\n- Fixed the MCM item-loss min/max sliders; empty Protected items / No-nemesis fields now clear correctly.\n- Improved loot tracking and revenge objectives when dying to the same enemy multiple times.\n- Improved fallback nemesis reliability."
 }
