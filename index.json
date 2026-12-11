@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T09:18:40.800Z",
-  "stats_as_of": "2026-12-11T09:18:40.686Z",
+  "generated_at": "2026-12-11T10:18:45.274Z",
+  "stats_as_of": "2026-12-11T10:18:45.137Z",
   "plugins": [
     {
       "id": "plugins/jykej/revenge-and-respawn",
@@ -771,7 +771,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1009,
+        "downloads": 1010,
         "endorsements": 16
       }
     },
@@ -1252,7 +1252,7 @@
         "height": 760
       },
       "stats": {
-        "downloads": 519,
+        "downloads": 520,
         "endorsements": 2
       }
     },
@@ -2030,7 +2030,7 @@
         "height": 864
       },
       "stats": {
-        "downloads": 709,
+        "downloads": 710,
         "endorsements": 11
       }
     },
@@ -2219,7 +2219,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 463,
+        "downloads": 464,
         "endorsements": 1
       }
     },
@@ -4386,7 +4386,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 813,
+        "downloads": 814,
         "endorsements": 0
       }
     },
@@ -4920,7 +4920,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1634,
+        "downloads": 1635,
         "endorsements": 2
       }
     },
@@ -8088,7 +8088,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 186,
+        "downloads": 187,
         "endorsements": 0
       }
     },
@@ -11703,7 +11703,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 30,
+        "downloads": 31,
         "endorsements": 0
       }
     },
@@ -12963,7 +12963,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 275,
+        "downloads": 276,
         "endorsements": 0
       }
     },
@@ -14988,7 +14988,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 58,
+        "downloads": 59,
         "endorsements": 0
       }
     },
@@ -15078,7 +15078,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1421,
+        "downloads": 1422,
         "endorsements": 0
       }
     },
@@ -16518,7 +16518,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 108,
+        "downloads": 109,
         "endorsements": 0
       }
     }
