@@ -1,0 +1,53 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Iron, quicksilver, and silver - the rival mines of Dawnstar and the lonely workings out in the snow.",
+    "entry_count": 2,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Mines of the Pale",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "Iron-Breaker Mine is the iron mine of Dawnstar, owned by Beitild, a Nord woman who drives her miners hard. Bodil, Gjak and Karl work it, and Beitild swears it is worth three times the Quicksilver Mine.",
+        "display_name": "Iron-Breaker Mine - Iron (Beitild)",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "mine.pale.ironbreaker",
+        "location": "",
+        "tags": [
+          "Iron-Breaker Mine",
+          "iron",
+          "Dawnstar",
+          "Beitild",
+          "miners"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "iron-breaker-mine-iron-beitild"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionPale\")",
+        "content": "Quicksilver Mine is the quicksilver mine of Dawnstar, owned by Leigelf, a Nord man who is Beitild's husband. The couple are bitter rivals, and he and Beitild each swear their own mine is the better one.",
+        "display_name": "Quicksilver Mine - Quicksilver (Leigelf)",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "mine.pale.quicksilver",
+        "location": "",
+        "tags": [
+          "Quicksilver Mine",
+          "quicksilver",
+          "Dawnstar",
+          "Leigelf",
+          "Beitild",
+          "rivalry"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "quicksilver-mine-quicksilver-leigelf"
+      }
+    ]
+  }
+}

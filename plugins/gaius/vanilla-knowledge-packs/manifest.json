@@ -1,0 +1,41 @@
+{
+  "id": "gaius.vanilla-knowledge-packs",
+  "type": "bundle",
+  "title": "vanilla-knowledge-packs",
+  "tagline": "Gaius' Vanilla Knowledge Packs",
+  "description": "World knowledge for SkyrimNet covering vanilla Skyrim, Dawnguard and Dragonborn: 64 knowledge packs, 1,748 entries.\n\nWhat's covered\n- The people of all nine cities and of the villages, farms, mills and camps around them\n- City buildings, dungeons, mines and the four Orc strongholds\n- Every hold's quests, plus the main story, the Companions, the College of Winterhold, the Thieves Guild, the Dark Brotherhood, the Civil War and Dawnguard\n- The people, places and quests of Solstheim, and the people and places of the vampire war\n\nBuilt around who would know what\n- Every entry is faction-scoped. A Riften guard never hears Solitude's business, and village guards know their own village.\n- Secrets are split by who knows: the town gets the rumour, the people involved get the truth.\n- 713 entries change with quest stages across 319 quests, so NPCs speak to where a quest stands now, not its setup. Quest progress stays with the people involved; towns hear public outcomes.\n- Places tell only what a local would know: where they are, what kind of place they are, and their reputation. Never what lies inside.\n- Importance falls as an entry's audience grows, so widely known facts don't crowd your prompts.\n\nChecked against the game\nNames, races, factions, quest IDs and stage numbers are checked against the records of Skyrim.esm, Dawnguard.esm and Dragonborn.esm. There is no content from other mods, and it works alongside other knowledge packs.\n\nReleases, the full changelog, and the packs as plain .sknpack files for manual import:",
+  "author": "gaius",
+  "tags": [
+    "knowledge",
+    "lore",
+    "vanilla",
+    "quests",
+    "npcs"
+  ],
+  "nsfw": false,
+  "icon": "world",
+  "mods": [
+    {
+      "name": "Skyrim.esm",
+      "file": "skyrim.esm",
+      "required": true
+    },
+    {
+      "name": "Dawnguard.esm",
+      "file": "dawnguard.esm",
+      "required": true
+    },
+    {
+      "name": "Dragonborn.esm",
+      "file": "dragonborn.esm",
+      "required": true
+    }
+  ],
+  "languages": [
+    "en"
+  ],
+  "image": "cover.png",
+  "version": "2.0.0",
+  "changelog": "**Vanilla Knowledge Packs 2.0** (changes since 1.0.1)\n\n64 packs, 1,748 entries (was 45 packs, 844 entries). Every pack was rebuilt from the game's own records.\n\n**20 new packs**\n- Notable People in each hold's settlements (x9): Riverwood, Ivarstead, Karthwasten and everyone else outside the capitals\n- Storyline quests (x7): Main Story, Companions, College of Winterhold, Thieves Guild, Dark Brotherhood, Civil War, Dawnguard\n- Solstheim Quests, Dawnguard People and Places, Solstheim People and Places\n- Mines of Winterhold Hold\n\n**Fixes**\n- Races, sex and family ties checked against the NPC records. People who aren't in the game were removed; people who only appear mid-quest now show up from that quest stage.\n- Quest entries that described the wrong errand were fixed: seven Riften favors and three Solitude quests.\n- Morthal's guard faction doesn't exist in the game, so 29 conditions never fired. Fixed.\n- Dungeons and mines moved to the hold they're actually in. Mor Khazgur Mine is in the Reach, so Mines of Haafingar is gone.\n\n**Smarter scoping**\n- Guards know their own post: a Riften guard doesn't hear Solitude's business.\n- Secrets are split by who knows: the town gets the rumour, insiders get the truth.\n- 713 entries follow quest stages across 319 quests. Quest progress stays with the people involved; towns hear public outcomes.\n- Places tell only what a local would know, never what's inside.\n- Importance scales with audience, and big news is one rolling entry, so widely known facts don't crowd prompts.\n\n**Removed**\n- The old Bulk Importer. Use SkyrimNet's built-in bulk import.\n\n**Upgrading:** re-import every pack, replacing the old ones, then delete `_VKP - Mines of Haafingar` by hand.\n\nhttps://github.com/gaius-alt/GaiusKnowledgePacks/releases/tag/2.0",
+  "min_skyrimnet_version": "1.4.0"
+}

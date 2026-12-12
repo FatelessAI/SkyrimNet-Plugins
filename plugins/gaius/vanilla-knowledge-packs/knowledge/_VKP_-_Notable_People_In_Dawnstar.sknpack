@@ -1,0 +1,669 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Dawnstar's notable people - Jarl Skald and his court, the rival mine owners, and the priest of Mara who came to investigate the nightmares.",
+    "entry_count": 33,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Notable People In Dawnstar",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Abelone is a Nord woman who works at the Windpeak Inn in Dawnstar for Thoring, who runs the inn. She sends visitors inside to him.",
+        "display_name": "Abelone - Windpeak Inn Worker",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "pale.people.abelone",
+        "location": "",
+        "tags": [
+          "Abelone",
+          "Windpeak Inn",
+          "Dawnstar",
+          "Thoring",
+          "inn worker"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "abelone-windpeak-inn-worker"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Alesan is a Redguard boy in Dawnstar who runs food and supplies out to the miners. It pays little, but they let him sleep by the fire at the Windpeak Inn most nights. His father, a sailor, took him along on his last voyage; when the father fell sick they were put off the ship here, and he died a few days later.",
+        "display_name": "Alesan - Dawnstar Orphan",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "pale.people.alesan",
+        "location": "",
+        "tags": [
+          "Alesan",
+          "Dawnstar",
+          "orphan",
+          "Redguard",
+          "child",
+          "Windpeak Inn",
+          "miners"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "alesan-dawnstar-orphan"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "((is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\")) and get_quest_stage(\"DBSideContract03\", false) < 20",
+        "content": "Beitild is a Nord woman who owns the Iron-Breaker Mine in Dawnstar and pays well for iron ore. She drives her miners hard, Karl and Irgnir among them, and swears her mine is worth far more than Quicksilver Mine. She is married to Leigelf, who runs Quicksilver Mine, but the two are bitter rivals.",
+        "display_name": "Beitild - Iron-Breaker Mine",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "pale.people.beitild",
+        "location": "",
+        "tags": [
+          "Beitild",
+          "Iron-Breaker Mine",
+          "Dawnstar",
+          "Leigelf",
+          "Quicksilver Mine",
+          "mine owner",
+          "rival"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "beitild-iron-breaker-mine"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Bodil is a Nord woman who digs ore at Beitild's Iron-Breaker Mine in Dawnstar. She says she will stay as long as the ore is good.",
+        "display_name": "Bodil - Miner",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "pale.people.bodil",
+        "location": "",
+        "tags": [
+          "Bodil",
+          "Iron-Breaker Mine",
+          "Dawnstar",
+          "miner",
+          "Beitild"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "bodil-miner"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Borgny is a Nord man who mines iron at Leigelf's Quicksilver Mine in Dawnstar. He calls mining an honest trade with no tricks to it.",
+        "display_name": "Borgny - Quicksilver Miner",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "pale.people.borgny",
+        "location": "",
+        "tags": [
+          "Borgny",
+          "Quicksilver Mine",
+          "Dawnstar",
+          "miner",
+          "Leigelf"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "borgny-quicksilver-miner"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Brina Merilis is an older Nord woman of Dawnstar, a veteran of the Imperial Legion who lives in her own house with Horik Halfhand, who has stood at her side for thirty years. Skald the Elder backs Ulfric's rebellion and dislikes having old Legionnaires in his town. She is the one the Empire would seat as Jarl if the Pale changed hands.",
+        "display_name": "Brina Merilis - Imperial Alternative",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "pale.people.brina",
+        "location": "",
+        "tags": [
+          "Brina Merilis",
+          "Imperial Legion",
+          "Dawnstar",
+          "Horik Halfhand",
+          "Jarl",
+          "Skald the Elder",
+          "veteran"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "brina-merilis-imperial-alternative"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Bulfrek is a Nord man who works as a servant in the White Hall of Dawnstar, cleaning and polishing for the Jarl. His family has served Skald Felgeif's family for generations, and he grumbles that there is no honor in dusting for a living.",
+        "display_name": "Bulfrek - Jarl's Servant",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "pale.people.bulfrek",
+        "location": "",
+        "tags": [
+          "Bulfrek",
+          "White Hall",
+          "Dawnstar",
+          "servant",
+          "Skald",
+          "Jarl"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "bulfrek-jarl-s-servant"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Captain Wayfinder is a young Nord man who captains the Sea Squall, which he inherited from his mother, and he is often seen on the Dawnstar docks. Folk think him too young for the post and his sailors tease him about the inheritance. He admits he has more to learn about leading men, and his crew once got drunk and lost a shipment of Fine-Cut Void Salts in a cave.",
+        "display_name": "Captain Wayfinder - Docks",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "pale.people.wayfinder",
+        "location": "",
+        "tags": [
+          "Captain Wayfinder",
+          "Sea Squall",
+          "Dawnstar",
+          "docks",
+          "ship captain",
+          "Fine-Cut Void Salts"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "captain-wayfinder-docks"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Edith is a Nord woman who mines at Leigelf's Quicksilver Mine in Dawnstar. She says quicksilver ore is rare and worth the digging.",
+        "display_name": "Edith - Quicksilver Miner",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "pale.people.edith",
+        "location": "",
+        "tags": [
+          "Edith",
+          "Quicksilver Mine",
+          "Dawnstar",
+          "miner",
+          "Leigelf"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "edith-quicksilver-miner"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Erandur is a Dunmer priest of Mara who is staying at the Windpeak Inn in Dawnstar. He has been looking into the nightmares that trouble the town, and he tells the townsfolk the dreams will bring them no harm.",
+        "display_name": "Erandur - Priest of Mara",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "pale.people.erandur",
+        "location": "",
+        "tags": [
+          "Erandur",
+          "Mara",
+          "priest",
+          "Dawnstar",
+          "Windpeak Inn",
+          "nightmares",
+          "Dunmer"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "erandur-priest-of-mara"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Erandur\"",
+        "content": "Erandur is a Dunmer priest of Mara, but he once followed the teachings of Vaermina at Nightcaller Temple and took part in stealing memories, even from children. When orcs attacked the temple he fled and left his brothers and sisters behind. He believes the nightmares in Dawnstar come from Vaermina's hunger for memories, fed through the Skull of Corruption, and he means to end her influence over the town.",
+        "display_name": "Erandur - His Past",
+        "emotion": "",
+        "importance": 0.76,
+        "knowledge_key": "pale.people.erandur",
+        "location": "",
+        "tags": [
+          "Erandur",
+          "Vaermina",
+          "Nightcaller Temple",
+          "Skull of Corruption",
+          "secret",
+          "past",
+          "Mara"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "erandur-his-past"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Frida is an old woman who keeps The Mortar and Pestle, the alchemy shop in Dawnstar, and calls herself the oldest woman in town. She is a grouch, but she can whip up a cure quickly. Her husband and she gathered ingredients in the wilds together, until frost took him while he sought the Ring of Pure Mixtures.",
+        "display_name": "Frida - Apothecary",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "pale.people.frida",
+        "location": "",
+        "tags": [
+          "Frida",
+          "The Mortar and Pestle",
+          "Dawnstar",
+          "alchemist",
+          "potions",
+          "Ring of Pure Mixtures"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "frida-apothecary"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Fruki is a Nord woman who mines for Leigelf at the Quicksilver Mine in Dawnstar and lives in her own house in town. Leigelf is her boss and she says she will not run out on him, though she admits there used to be twice as many miners.",
+        "display_name": "Fruki - Quicksilver Miner",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "pale.people.fruki",
+        "location": "",
+        "tags": [
+          "Fruki",
+          "Quicksilver Mine",
+          "Dawnstar",
+          "miner",
+          "Leigelf"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "fruki-quicksilver-miner"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Gjak is a Nord man who digs iron at the Iron-Breaker Mine in Dawnstar. He says he has worked there since he was a boy.",
+        "display_name": "Gjak - Iron-Breaker Miner",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "pale.people.gjak",
+        "location": "",
+        "tags": [
+          "Gjak",
+          "Iron-Breaker Mine",
+          "Dawnstar",
+          "miner",
+          "iron"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "gjak-iron-breaker-miner"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\") and get_quest_stage(\"Favor256\", false) >= 25",
+        "content": "Gregor is a Nord warrior who serves as housecarl of the Pale. He is sworn to {{ playerName }}, the Thane of the Pale, and waits at the White Hall in Dawnstar when not at {{ playerName }}'s side.",
+        "display_name": "Gregor - Housecarl of the Pale",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "pale.people.gregor",
+        "location": "",
+        "tags": [
+          "Gregor",
+          "housecarl",
+          "Dawnstar",
+          "White Hall",
+          "Thane"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "gregor-housecarl-of-the-pale"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Guthrum is an aging Nord sailor of the Sea Squall, the ship at Dawnstar's docks. He has sailed all his life, plans to spend his remaining days on the water, and says the young Captain Wayfinder is green but learning.",
+        "display_name": "Guthrum - Old Sailor",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "pale.people.guthrum",
+        "location": "",
+        "tags": [
+          "Guthrum",
+          "Sea Squall",
+          "Dawnstar",
+          "sailor",
+          "Captain Wayfinder"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "guthrum-old-sailor"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\") or actorName == \"Harlaug\"",
+        "content": "Harlaug is a Nord man who works as a ferryman at the docks of Dawnstar.",
+        "display_name": "Harlaug - Ferryman",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "pale.people.harlaug",
+        "location": "",
+        "tags": [
+          "Harlaug",
+          "ferryman",
+          "Dawnstar",
+          "docks",
+          "ferry"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "harlaug-ferryman"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Horik Halfhand is an older Nord soldier of the Imperial Legion, born on a farm, who has stood at Legate Brina Merilis's side for some thirty years. He lives in Brina's House in Dawnstar and distrusts the court wizard Madena.",
+        "display_name": "Horik Halfhand - Brina's Aide",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "pale.people.horik",
+        "location": "",
+        "tags": [
+          "Horik Halfhand",
+          "Brina Merilis",
+          "Legion",
+          "Dawnstar",
+          "soldier"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "horik-halfhand-brina-s-aide"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Irgnir is a Nord woman who mines for Beitild at the Iron-Breaker Mine and lives in her own house in Dawnstar. She keeps to herself, tells Leigelf's workers to quit his mine, and is a close friend of her fellow miner Karl.",
+        "display_name": "Irgnir - Iron-Breaker Miner",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "pale.people.irgnir",
+        "location": "",
+        "tags": [
+          "Irgnir",
+          "Iron-Breaker Mine",
+          "Dawnstar",
+          "miner",
+          "Beitild",
+          "Karl"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "irgnir-iron-breaker-miner"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Jod is an older Nord warrior who is housecarl to Jarl Skald the Elder and head of his guard in Dawnstar, based at the White Hall. He served in the Great War against the Thalmor, wants to keep the peace, and worries about the Pale's soldiers being sent to the front.",
+        "display_name": "Jod - Housecarl",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "pale.people.jod",
+        "location": "",
+        "tags": [
+          "Jod",
+          "housecarl",
+          "Dawnstar",
+          "Skald",
+          "White Hall",
+          "guard"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "jod-housecarl"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Karita is a Nord woman who sings and serves drinks at the Windpeak Inn in Dawnstar. She is the daughter of the innkeeper Thoring; her mother was a bard from the College in Solitude and died a few winters ago.",
+        "display_name": "Karita - Bard",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "pale.people.karita",
+        "location": "",
+        "tags": [
+          "Karita",
+          "Windpeak Inn",
+          "Dawnstar",
+          "bard",
+          "Thoring"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "karita-bard"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Karl is a Nord man who swings a pickaxe at the Iron-Breaker Mine for Beitild. He drinks hard, sleeps badly, and Beitild suspects he drinks on the job. Irgnir counts him a close friend.",
+        "display_name": "Karl - Miner",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "pale.people.karl",
+        "location": "",
+        "tags": [
+          "Karl",
+          "Iron-Breaker Mine",
+          "Dawnstar",
+          "miner",
+          "drink",
+          "Beitild"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "karl-miner"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Leigelf is a Nord man who owns the Quicksilver Mine in Dawnstar and hires miners for it. He is married to Beitild of the Iron-Breaker Mine, but the two are bitter rivals, and he swears he will drive her out of business.",
+        "display_name": "Leigelf - Quicksilver Mine",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "pale.people.leigelf",
+        "location": "",
+        "tags": [
+          "Leigelf",
+          "Quicksilver Mine",
+          "Dawnstar",
+          "Beitild",
+          "feud",
+          "mine owner"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "leigelf-quicksilver-mine"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Lond is a Nord man who mines and works the smelter at the Quicksilver Mine for Leigelf. He has mined all his life and calls Dawnstar home.",
+        "display_name": "Lond - Quicksilver Miner",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "pale.people.lond",
+        "location": "",
+        "tags": [
+          "Lond",
+          "Quicksilver Mine",
+          "Dawnstar",
+          "miner",
+          "smelter"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "lond-quicksilver-miner"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Madena is a Breton woman who serves as court wizard in the White Hall at Dawnstar. She fought as a battlemage in the Great War, wants no part of the civil war, and asked the Jarl for leave to return to High Rock, but was refused.",
+        "display_name": "Madena - Court Wizard",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "pale.people.madena",
+        "location": "",
+        "tags": [
+          "Madena",
+          "court wizard",
+          "Dawnstar",
+          "Breton",
+          "White Hall",
+          "magic"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "madena-court-wizard"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Ravam Verethi is a Dunmer sailor of the Sea Squall at Dawnstar's docks. He resents taking orders from the young captain, who inherited the ship from his mother, but stays aboard for the gold.",
+        "display_name": "Ravam Verethi - Dunmer Sailor",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "pale.people.ravam",
+        "location": "",
+        "tags": [
+          "Ravam Verethi",
+          "Sea Squall",
+          "Dawnstar",
+          "Dunmer",
+          "sailor",
+          "Captain Wayfinder"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "ravam-verethi-dunmer-sailor"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Rustleif is a Nord man who runs the forge in Dawnstar together with his Redguard wife Seren. He trained in Hammerfell as a journeyman, and he says most of the town guards carry swords forged in his smithy.",
+        "display_name": "Rustleif - Blacksmith",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "pale.people.rustleif",
+        "location": "",
+        "tags": [
+          "Rustleif",
+          "blacksmith",
+          "Dawnstar",
+          "Seren",
+          "forge",
+          "Hammerfell"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "rustleif-blacksmith"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Seren is a Redguard woman from Hammerfell who smiths alongside her husband Rustleif in Dawnstar. She married him while he apprenticed under her father, cannot stand the cold, and is with child. She hopes to move back to Hammerfell one day.",
+        "display_name": "Seren - Blacksmith",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "pale.people.seren",
+        "location": "",
+        "tags": [
+          "Seren",
+          "blacksmith",
+          "Dawnstar",
+          "Rustleif",
+          "Hammerfell",
+          "Redguard",
+          "with child"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "seren-blacksmith"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "{% if (get_quest_stage(\"DA07\", false) >= 80 and get_quest_stage(\"DA07\", false) < 150) or get_quest_stage(\"DA07\", false) == 200 %}Silus Vesuius was an Imperial man of Dawnstar, one of its oldest families, who kept a museum of Mythic Dawn relics in his house. He is dead.{% else %}Silus Vesuius is an Imperial man from one of the oldest families in Dawnstar. His ancestors belonged to the Mythic Dawn cult, and he fills his house with its relics as a museum. Frida finds it creepy, and Madena has argued with him over it.{% endif %}",
+        "display_name": "Silus Vesuius - Museum-keeper",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "pale.people.silus",
+        "location": "",
+        "tags": [
+          "Silus Vesuius",
+          "Dawnstar",
+          "Mythic Dawn",
+          "museum",
+          "Madena",
+          "Mehrunes Dagon"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "silus-vesuius-museum-keeper"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Skald the Elder is an old man who has long ruled the Pale from the White Hall, for the Stormcloaks. Frida remembers him as Skald the Younger, and Leigelf says he has run Dawnstar since he was a boy. His housecarl is Jod.",
+        "display_name": "Skald - Jarl of the Pale",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "pale.people.skald",
+        "location": "",
+        "tags": [
+          "Skald the Elder",
+          "Jarl",
+          "Dawnstar",
+          "Pale",
+          "White Hall",
+          "Jod",
+          "Stormcloak"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "skald-jarl-of-the-pale"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Stig Salt-Plank\"",
+        "content": "Stig Salt-Plank is a Nord man and one of the captains of the Blood Horkers, a pirate crew he has served nearly nine years. He answers to the battle-mage Haldyn, and the crew gathers at Japhet's Folly. He has been staying at the Windpeak Inn in Dawnstar.",
+        "display_name": "Stig Salt-Plank - Blood Horker Captain",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "pale.people.stig_salt_plank",
+        "location": "",
+        "tags": [
+          "Stig Salt-Plank",
+          "Blood Horkers",
+          "pirates",
+          "Haldyn",
+          "Japhet's Folly",
+          "Windpeak Inn"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "stig-salt-plank-blood-horker-captain"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Thoring is a Nord man who keeps the Windpeak Inn in Dawnstar, renting rooms and serving food and drink. His daughter Karita sings to the guests when she can, and he says she has her mother's voice.",
+        "display_name": "Thoring - Windpeak Inn",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "pale.people.thoring",
+        "location": "",
+        "tags": [
+          "Thoring",
+          "Windpeak Inn",
+          "Dawnstar",
+          "innkeeper",
+          "Karita",
+          "rooms"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "thoring-windpeak-inn"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\") or (is_in_faction(actorUUID, \"CWSonsFactionNPC\") and not (is_in_faction(actorUUID, \"CrimeFactionEastmarch\") or is_in_faction(actorUUID, \"CrimeFactionFalkreath\") or is_in_faction(actorUUID, \"CrimeFactionHaafingar\") or is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\") or is_in_faction(actorUUID, \"CrimeFactionReach\") or is_in_faction(actorUUID, \"CrimeFactionRift\") or is_in_faction(actorUUID, \"CrimeFactionWhiterun\") or is_in_faction(actorUUID, \"CrimeFactionWinterhold\")))",
+        "content": "Frorkmar Banner-Torn is a Nord man who commands the Stormcloak soldiers in the Pale, from the Stormcloak military camp in the hold.",
+        "display_name": "Frorkmar Banner-Torn - Stormcloak Commander",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "pale.people.frorkmar",
+        "location": "",
+        "tags": [
+          "Frorkmar Banner-Torn",
+          "Stormcloak",
+          "commander",
+          "Pale",
+          "soldiers",
+          "camp"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "frorkmar-banner-torn-stormcloak-commander"
+      }
+    ]
+  }
+}

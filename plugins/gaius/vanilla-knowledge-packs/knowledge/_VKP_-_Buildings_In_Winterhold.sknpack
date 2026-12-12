@@ -1,0 +1,136 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Layouts of Winterhold's surviving buildings - the Jarl's Longhouse, the Frozen Hearth, and what the Great Collapse left standing.",
+    "entry_count": 6,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Buildings In Winterhold",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "The Jarl's Longhouse is the hall where the Jarl of Winterhold holds court, with a throne, many chairs, racks of weapons along the walls and a few beds. Korir has long held the seat, for the Stormcloaks. His Nord wife Thaena, their son Assur and the steward Malur Seloth live and work inside.",
+        "display_name": "Winterhold Jarl's Longhouse - Layout",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "winterhold.building.jarls_longhouse",
+        "location": "",
+        "tags": [
+          "Jarl's Longhouse",
+          "Winterhold",
+          "Korir",
+          "Thaena",
+          "Assur",
+          "Malur Seloth",
+          "throne"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "winterhold-jarl-s-longhouse-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "The Frozen Hearth is the inn of Winterhold. Dagur is the innkeeper and rents rooms, and Haran and Eirid are about the place. The common room has benches, chairs and counters to lean on, there are beds for guests, and a door leads down to a cellar with two more beds. The mage Nelacar, who sells spells, lodges there.",
+        "display_name": "The Frozen Hearth - Layout",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "winterhold.building.frozen_hearth",
+        "location": "",
+        "tags": [
+          "Frozen Hearth",
+          "Winterhold",
+          "Dagur",
+          "Haran",
+          "Eirid",
+          "Nelacar",
+          "inn"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "the-frozen-hearth-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\"",
+        "content": "Birna's Oddments is a small shop in Winterhold where Birna sells goods across a counter. It is also her home: she and Ranmir live in the same single room, which holds a table, a cooking pot and only one bed.",
+        "display_name": "Birna's Oddments - Layout",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "winterhold.building.birnas_oddments",
+        "location": "",
+        "tags": [
+          "Birna's Oddments",
+          "Winterhold",
+          "Birna",
+          "Ranmir",
+          "shop",
+          "oddments"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "birna-s-oddments-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"WinterholdKraldarsHouseFaction\")",
+        "content": "Kraldar's house is a small home in Winterhold with two beds, a table, a chair and a cooking pot. Kraldar, who sides with the Empire and is the one the Empire would seat as Jarl if Winterhold changed hands, lives here with his housecarl Thonjolf.",
+        "display_name": "Kraldar's House - Layout",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "winterhold.building.kraldars_house",
+        "location": "",
+        "tags": [
+          "Kraldar's House",
+          "Winterhold",
+          "Kraldar",
+          "Thonjolf",
+          "Empire"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "kraldar-s-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWinterhold\")",
+        "content": "The Shrine of Azura lies south of Winterhold, a shrine to Azura built by the Dunmer who fled Morrowind after Vvardenfell erupted. Aranea Ienith, a Dunmer woman, tends it and holds to her visions of the future, though the others who first came to the shrine drifted away one by one.",
+        "display_name": "Shrine of Azura - Layout",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "winterhold.building.shrine_of_azura",
+        "location": "",
+        "tags": [
+          "Shrine of Azura",
+          "Winterhold",
+          "Aranea Ienith",
+          "Azura",
+          "Dunmer",
+          "visions"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "shrine-of-azura-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownWinterholdFaction\") or (is_in_faction(actorUUID, \"CrimeFactionWinterhold\") and is_in_faction(actorUUID, \"IsGuardFaction\")) or actorName == \"Nelacar\") or is_in_faction(actorUUID, \"CollegeofWinterholdFaction\")",
+        "content": "The College of Winterhold stands northeast of the town. Ancano is usually in the Hall of the Elements, which leads to the Arch-Mage's Quarters, where Savos Aren keeps an enchanter and an alchemy lab, and to the Arcanaeum, Urag gro-Shub's library. Mirabelle Ervine, Tolfdir and the students live in the Hall of Attainment; Faralda and other masters live in the Hall of Countenance, which has a door down to the Midden.",
+        "display_name": "College of Winterhold - Layout",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "winterhold.building.college_hall_of_attainment",
+        "location": "",
+        "tags": [
+          "College of Winterhold",
+          "Hall of the Elements",
+          "Arch-Mage's Quarters",
+          "Arcanaeum",
+          "Mirabelle Ervine",
+          "Tolfdir",
+          "Faralda"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "college-of-winterhold-layout"
+      }
+    ]
+  }
+}

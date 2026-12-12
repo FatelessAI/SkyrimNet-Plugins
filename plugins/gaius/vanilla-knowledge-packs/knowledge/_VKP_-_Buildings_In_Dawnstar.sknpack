@@ -1,0 +1,271 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Layouts of Dawnstar's buildings - the White Hall, Windpeak Inn, the two competing mines, and Silus Vesuius's strange little museum.",
+    "entry_count": 13,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Buildings In Dawnstar",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "The White Hall is the Jarl's seat in Dawnstar. Inside stand a throne, long benches and many chairs, three beds and an arcane enchanter. Skald the Elder has long held court here as Jarl, with Jod as his housecarl, Bulfrek attending the court, and the court wizard Madena, who sells spells.",
+        "display_name": "Dawnstar White Hall - Layout",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "pale.building.white_hall",
+        "location": "",
+        "tags": [
+          "White Hall",
+          "Dawnstar",
+          "Skald the Elder",
+          "Bulfrek",
+          "Jod",
+          "Madena",
+          "court"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "dawnstar-white-hall-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Windpeak Inn is the inn of Dawnstar. Thoring and Karita keep it and rent rooms; the common room has benches, chairs, a bar counter and three beds, and Karita sings there. Abelone and Alesan are also found at the inn, and Erandur is a regular visitor.",
+        "display_name": "Windpeak Inn - Layout",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "pale.building.windpeak_inn",
+        "location": "",
+        "tags": [
+          "Windpeak Inn",
+          "Dawnstar",
+          "Thoring",
+          "Karita",
+          "Erandur",
+          "inn",
+          "rent a room"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "windpeak-inn-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Iron-Breaker Mine is a single iron mine entered from outside Dawnstar, with six iron ore veins, a few chairs and one bedroll. Bodil, Gjak and Karl work there, and Beitild and Irgnir are counted among its miners.",
+        "display_name": "Iron-Breaker Mine - Layout",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "pale.building.iron_breaker_mine",
+        "location": "",
+        "tags": [
+          "Iron-Breaker Mine",
+          "Dawnstar",
+          "Beitild",
+          "iron",
+          "mine",
+          "Bodil",
+          "Gjak",
+          "Karl"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "iron-breaker-mine-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Quicksilver Mine is Dawnstar's other mine, with five quicksilver ore veins. Borgny, Edith and Lond work there with Leigelf, who is married to Beitild of the rival Iron-Breaker Mine; the two bitterly compete for business.",
+        "display_name": "Quicksilver Mine - Layout",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "pale.building.quicksilver_mine",
+        "location": "",
+        "tags": [
+          "Quicksilver Mine",
+          "Dawnstar",
+          "Leigelf",
+          "quicksilver",
+          "mine",
+          "Borgny",
+          "Edith",
+          "Lond"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "quicksilver-mine-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "Silus Vesuius, an Imperial man of one of Dawnstar's oldest families, keeps a museum of Mythic Dawn relics in his house. His family once belonged to that cult, as he openly says, and he displays a copy of the Mysterium Xarxes and a case for Mehrunes' Razor. The house is small, with one bed and a cooking pot, and some in town find it creepy.",
+        "display_name": "Mythic Dawn Museum (Silus's House) - Layout",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "pale.building.silus_museum",
+        "location": "",
+        "tags": [
+          "Silus Vesuius",
+          "Dawnstar",
+          "Mythic Dawn",
+          "museum",
+          "Mehrunes' Razor",
+          "Mysterium Xarxes"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "mythic-dawn-museum-silus-s-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Beitild\" or actorName == \"Leigelf\"",
+        "content": "Beitild's house in Dawnstar is a single small room with a bed, a table, a chair and a cooking pot. Only she lives there; her husband Leigelf keeps his own house, and the two compete over their mines.",
+        "display_name": "Beitild's House - Layout",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "pale.building.beitilds_house",
+        "location": "",
+        "tags": [
+          "Beitild",
+          "Dawnstar",
+          "Leigelf",
+          "house",
+          "Iron-Breaker Mine"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "beitild-s-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DawnstarBrinaHouseFaction\")",
+        "content": "Brina Merilis, a Nord woman and retired Legion commander, lives in a small house in Dawnstar with the soldier Horik Halfhand. It has two beds, three chairs, a table and a cooking pot. She is the one the Empire would seat as Jarl if the Pale changed hands.",
+        "display_name": "Brina Merilis's House - Layout",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "pale.building.brina_merilis_house",
+        "location": "",
+        "tags": [
+          "Brina Merilis",
+          "Dawnstar",
+          "Horik Halfhand",
+          "retired",
+          "Legion",
+          "house"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "brina-merilis-s-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "The Mortar and Pestle is Frida's apothecary shop in Dawnstar. It has a counter, an alchemy lab, a table and a bed, and Frida is the only one placed there.",
+        "display_name": "The Mortar and Pestle - Layout",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "pale.building.mortar_and_pestle",
+        "location": "",
+        "tags": [
+          "Mortar and Pestle",
+          "Frida",
+          "Dawnstar",
+          "alchemy",
+          "apothecary"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "the-mortar-and-pestle-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownDawnstarFaction\") or is_in_faction(actorUUID, \"GuardFactionDawnstar\") or actorName == \"Erandur\" or actorName == \"Silus Vesuius\"",
+        "content": "The Dawnstar barracks house the town guards, with three beds and four chairs, and a door leads down to the jail. The jail holds three bedrolls, a bench and a chair.",
+        "display_name": "Dawnstar Barracks and Jail - Layout",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "pale.building.dawnstar_barracks",
+        "location": "",
+        "tags": [
+          "Dawnstar",
+          "barracks",
+          "jail",
+          "guards",
+          "prison"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "dawnstar-barracks-and-jail-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Leigelf\" or actorName == \"Beitild\"",
+        "content": "Leigelf's house in Dawnstar is a small home with one bed, a table, two chairs and a cooking pot. He lives there alone, apart from his wife Beitild.",
+        "display_name": "Leigelf's House - Layout",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "pale.building.leigelfs_house",
+        "location": "",
+        "tags": [
+          "Leigelf",
+          "Dawnstar",
+          "house",
+          "Beitild"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "leigelf-s-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DawnstarRustleifsHouseFaction\")",
+        "content": "Rustleif's house in Dawnstar is a small home where he lives with Seren. It has one bed, a table, two chairs and a cooking pot; the smithy trade is not done inside.",
+        "display_name": "Rustleif's House - Layout",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "pale.building.rustleifs_house",
+        "location": "",
+        "tags": [
+          "Rustleif",
+          "Seren",
+          "Dawnstar",
+          "house",
+          "blacksmith"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "rustleif-s-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Fruki\"",
+        "content": "Fruki is a miner who lives alone in a small house in Dawnstar with two beds, two chairs, a table and a cooking pot.",
+        "display_name": "Fruki's House - Layout",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "pale.building.frukis_house",
+        "location": "",
+        "tags": [
+          "Fruki",
+          "Dawnstar",
+          "house",
+          "miner"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "fruki-s-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Irgnir\"",
+        "content": "Irgnir is a miner of the Iron-Breaker Mine who lives alone in a small house in Dawnstar with one bed, four chairs, a table and a cooking pot.",
+        "display_name": "Irgnir's House - Layout",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "pale.building.irgnirs_house",
+        "location": "",
+        "tags": [
+          "Irgnir",
+          "Dawnstar",
+          "house",
+          "miner",
+          "Iron-Breaker Mine"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "irgnir-s-house-layout"
+      }
+    ]
+  }
+}
