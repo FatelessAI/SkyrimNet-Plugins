@@ -1,0 +1,72 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Corundum, ebony, and iron - Eastmarch's mines feed the Stormcloak war effort, and one feeds Malacath's Orcs.",
+    "entry_count": 3,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Mines of Eastmarch",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Steamscorch Mine is the mine at Kynesgrove, with seven malachite veins. Roggi Knot-Beard, Ganna Uriel and Gemma Uriel are found there.",
+        "display_name": "Steamscorch Mine - Malachite",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "mine.eastmarch.steamscorch",
+        "location": "",
+        "tags": [
+          "Steamscorch Mine",
+          "malachite",
+          "Kynesgrove",
+          "Roggi Knot-Beard",
+          "Ganna Uriel"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "steamscorch-mine-malachite"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Goldenrock Mine at Darkwater Crossing is a small corundum mine with four veins. Sondas Drenim, Hrefna and Tormir are found there.",
+        "display_name": "Goldenrock Mine - Corundum",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "mine.eastmarch.goldenrock",
+        "location": "",
+        "tags": [
+          "Goldenrock Mine",
+          "corundum",
+          "Darkwater Crossing",
+          "Sondas Drenim",
+          "Hrefna",
+          "Tormir"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "goldenrock-mine-corundum"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionEastmarch\")",
+        "content": "Gloombound Mine belongs to the Orc stronghold of Narzulbur, east of Kynesgrove, and is worked for ebony, with a little iron.",
+        "display_name": "Gloombound Mine - Ebony",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "mine.eastmarch.gloombound",
+        "location": "",
+        "tags": [
+          "Gloombound Mine",
+          "ebony",
+          "Narzulbur",
+          "Orc stronghold",
+          "iron"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "gloombound-mine-ebony"
+      }
+    ]
+  }
+}

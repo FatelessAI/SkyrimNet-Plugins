@@ -1,0 +1,375 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Layouts of Windhelm's major buildings - the Palace of the Kings, Candlehearth Hall, the Gray Quarter clubs, the great clan houses, and Hjerim.",
+    "entry_count": 18,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Buildings In Windhelm",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or actorName == \"Belyn Hlaalu\" or actorName == \"Faryl Atheron\" or actorName == \"Torsten Cruel-Sea\" or actorName == \"Alfarinn\"",
+        "content": "The Palace of the Kings is the great hall of Windhelm, where Ulfric Stormcloak holds court from his throne. Galmar Stone-Fist, Jorleif the steward, Captain Lonely-Gale, Sifnar Ironkettle and Wuunferth the Unliving are all found here. Stairs lead up to rooms with beds, an alchemy lab and an arcane enchanter, and a door leads down to the Windhelm barracks.",
+        "display_name": "Palace of the Kings - Layout",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "eastmarch.building.palace_of_the_kings",
+        "location": "",
+        "tags": [
+          "Palace of the Kings",
+          "Windhelm",
+          "Ulfric Stormcloak",
+          "Jorleif",
+          "Galmar Stone-Fist",
+          "Wuunferth the Unliving",
+          "throne"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "palace-of-the-kings-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or actorName == \"Belyn Hlaalu\" or actorName == \"Faryl Atheron\" or actorName == \"Torsten Cruel-Sea\" or actorName == \"Alfarinn\"",
+        "content": "Candlehearth Hall is the inn of Windhelm. Elda Early-Dawn, a Nord woman, runs it with old Nils, and rooms are let to travelers; there are three beds, a bar with stools, and a cooking pot. The bard Luaffyn plays here, and patrons such as Adonato Leotelli and Rolff Stone-Fist drink at its tables.",
+        "display_name": "Candlehearth Hall - Layout",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "eastmarch.building.candlehearth_hall",
+        "location": "",
+        "tags": [
+          "Candlehearth Hall",
+          "Windhelm",
+          "Elda Early-Dawn",
+          "Nils",
+          "Luaffyn",
+          "inn",
+          "tavern"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "candlehearth-hall-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or actorName == \"Belyn Hlaalu\" or actorName == \"Faryl Atheron\" or actorName == \"Torsten Cruel-Sea\" or actorName == \"Alfarinn\"",
+        "content": "Sadri's Used Wares is a small shop in Windhelm kept by Revyn Sadri, a Dunmer man who sells miscellaneous goods from behind a counter and teaches Speechcraft. He keeps a bed in the shop itself. His sister is Idesa Sadri.",
+        "display_name": "Sadri's Used Wares - Layout",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "eastmarch.building.sadris_used_wares",
+        "location": "",
+        "tags": [
+          "Sadri's Used Wares",
+          "Windhelm",
+          "Revyn Sadri",
+          "Idesa Sadri",
+          "Dunmer",
+          "shop"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "sadri-s-used-wares-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or actorName == \"Belyn Hlaalu\" or actorName == \"Faryl Atheron\" or actorName == \"Torsten Cruel-Sea\" or actorName == \"Alfarinn\"",
+        "content": "The New Gnisis Cornerclub is the Dunmer tavern of Windhelm, run by Ambarys Rendar with Malthyr Elenil. It has a bar with stools, many chairs and a single bed. Regulars include Revyn Sadri, Belyn Hlaalu and the Atheron siblings.",
+        "display_name": "New Gnisis Cornerclub - Layout",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "eastmarch.building.new_gnisis_cornerclub",
+        "location": "",
+        "tags": [
+          "New Gnisis Cornerclub",
+          "Windhelm",
+          "Ambarys Rendar",
+          "Malthyr Elenil",
+          "Dunmer",
+          "cornerclub",
+          "tavern"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "new-gnisis-cornerclub-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or actorName == \"Belyn Hlaalu\" or actorName == \"Faryl Atheron\" or actorName == \"Torsten Cruel-Sea\" or actorName == \"Alfarinn\"",
+        "content": "Oengul War-Anvil, a Nord man, is the blacksmith of Windhelm and sells weapons and armor. Hermir Strong-Heart, a Nord woman, works the smithy with him. The two live in the Blacksmith Quarters, a small house with two beds, weapon racks and a cooking spit.",
+        "display_name": "Oengul's Smithy / Blacksmith Quarters - Layout",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "eastmarch.building.oengul_smithy",
+        "location": "",
+        "tags": [
+          "Oengul War-Anvil",
+          "Hermir Strong-Heart",
+          "Windhelm",
+          "blacksmith",
+          "smithy",
+          "Blacksmith Quarters"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "oengul-s-smithy-blacksmith-quarters-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or actorName == \"Belyn Hlaalu\" or actorName == \"Faryl Atheron\" or actorName == \"Torsten Cruel-Sea\" or actorName == \"Alfarinn\"",
+        "content": "The Aretino Residence is a small house in Windhelm with one bed, a bench and a few chairs. A Nord boy, Aventus Aretino, lives there alone. Folk say strange chanting comes from the place, and talk is that the boy is trying to contact the Dark Brotherhood.",
+        "display_name": "Aretino Residence - Layout",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "eastmarch.building.aretino_residence",
+        "location": "",
+        "tags": [
+          "Aretino Residence",
+          "Windhelm",
+          "Aventus Aretino",
+          "chanting",
+          "Dark Brotherhood",
+          "rumor"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "aretino-residence-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Aventus Aretino\"",
+        "content": "Aventus is a Nord boy whose mother died, after which he was sent to the orphanage in Riften. He ran away and shut himself in the Aretino house, where he performs the Black Sacrament over and over, praying the Dark Brotherhood will come and kill Grelod the Kind, the cruel headmistress of Honorhall Orphanage.",
+        "display_name": "Aventus Aretino - His Sacrament",
+        "emotion": "",
+        "importance": 0.76,
+        "knowledge_key": "eastmarch.building.aretino_residence",
+        "location": "",
+        "tags": [
+          "Aventus Aretino",
+          "Black Sacrament",
+          "Grelod the Kind",
+          "Honorhall Orphanage",
+          "Dark Brotherhood",
+          "secret"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "aventus-aretino-his-sacrament"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or actorName == \"Belyn Hlaalu\" or actorName == \"Faryl Atheron\" or actorName == \"Torsten Cruel-Sea\" or actorName == \"Alfarinn\"",
+        "content": "Hjerim is a large house in Windhelm with many bookshelves, six beds, weapon racks and mannequins, and room for children to play. {% if get_quest_stage(\"MS11\", false) >= 90 %}It was searched during the hunt for the Butcher of Windhelm, with Viola Giordano, and clues to the murders were found inside.{% else %}No one lives there now.{% endif %}",
+        "display_name": "Hjerim - Layout",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "eastmarch.building.hjerim",
+        "location": "",
+        "tags": [
+          "Hjerim",
+          "Windhelm",
+          "house",
+          "Butcher of Windhelm",
+          "Viola Giordano"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "hjerim-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"WindhelmShatterShieldFaction\")",
+        "content": "The House of Clan Shatter-Shield is the family home in Windhelm of Torbjorn and his wife Tova, both Nords, and their daughter Nilsine. It has three beds, a long set of chairs and a bench around the hearth. Torbjorn teaches Two-Handed combat.",
+        "display_name": "House of Clan Shatter-Shield - Layout",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "eastmarch.building.house_of_clan_shatter_shield",
+        "location": "",
+        "tags": [
+          "House of Clan Shatter-Shield",
+          "Windhelm",
+          "Torbjorn",
+          "Tova",
+          "Nilsine",
+          "Shatter-Shield"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "house-of-clan-shatter-shield-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"WindhelmCruelSeaFaction\")",
+        "content": "The House of Clan Cruel-Sea in Windhelm is home to Torsten Cruel-Sea and his wife Hillevi, both Nords, their son Grimvar, and Idesa Sadri, a Dunmer woman. It has four beds, benches, weapon racks and a cooking spit. Hillevi sells goods as a street vendor.",
+        "display_name": "House of Clan Cruel-Sea - Layout",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "eastmarch.building.house_of_clan_cruel_sea",
+        "location": "",
+        "tags": [
+          "House of Clan Cruel-Sea",
+          "Windhelm",
+          "Torsten Cruel-Sea",
+          "Hillevi Cruel-Sea",
+          "Grimvar",
+          "Idesa Sadri"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "house-of-clan-cruel-sea-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"WindhelmAtheronFamilyFaction\")",
+        "content": "The Atheron Residence is the Windhelm home of three Dunmer siblings: Suvaris, Aval and Faryl Atheron. It has three beds, a cooking pot, a table and many chairs.",
+        "display_name": "Atheron Residence - Layout",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "eastmarch.building.atheron_residence",
+        "location": "",
+        "tags": [
+          "Atheron Residence",
+          "Windhelm",
+          "Suvaris Atheron",
+          "Aval Atheron",
+          "Faryl Atheron",
+          "Dunmer"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "atheron-residence-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or actorName == \"Belyn Hlaalu\" or actorName == \"Faryl Atheron\" or actorName == \"Torsten Cruel-Sea\" or actorName == \"Alfarinn\"",
+        "content": "Windhelm's stables lie outside the city walls. Ulundil, an Altmer man, keeps the horses and sells them, and he is married to Arivanya, an Altmer woman. The stable has one bed, a cooking spit and a ledger.",
+        "display_name": "Windhelm Stables - Layout",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "eastmarch.building.windhelm_stables",
+        "location": "",
+        "tags": [
+          "Windhelm Stables",
+          "Windhelm",
+          "Ulundil",
+          "Arivanya",
+          "horses",
+          "stable"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "windhelm-stables-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or actorName == \"Belyn Hlaalu\" or actorName == \"Faryl Atheron\" or actorName == \"Torsten Cruel-Sea\" or actorName == \"Alfarinn\"",
+        "content": "Windhelm's Hall of the Dead is the house of Arkay in the city, with a shrine of Arkay, a bench, chairs and one bed. Helgird, an old woman, is the priestess who tends the dead there.",
+        "display_name": "Windhelm Hall of the Dead - Layout",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "eastmarch.building.hall_of_the_dead",
+        "location": "",
+        "tags": [
+          "Windhelm Hall of the Dead",
+          "Windhelm",
+          "Helgird",
+          "Arkay",
+          "shrine",
+          "priestess"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "windhelm-hall-of-the-dead-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or actorName == \"Belyn Hlaalu\" or actorName == \"Faryl Atheron\" or actorName == \"Torsten Cruel-Sea\" or actorName == \"Alfarinn\"",
+        "content": "The Temple of Talos in Windhelm holds a shrine of Talos, four benches and one bed. Jora, a Nord woman, and her husband Lortheim serve as its priests.",
+        "display_name": "Temple of Talos - Layout",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "eastmarch.building.temple_of_talos",
+        "location": "",
+        "tags": [
+          "Temple of Talos",
+          "Windhelm",
+          "Jora",
+          "Lortheim",
+          "shrine",
+          "priests"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "temple-of-talos-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or actorName == \"Belyn Hlaalu\" or actorName == \"Faryl Atheron\" or actorName == \"Torsten Cruel-Sea\" or actorName == \"Alfarinn\"",
+        "content": "The White Phial is the apothecary shop of Windhelm, where Nurelion and Quintus Navale sell potions and ingredients. It has an alchemy lab, a counter, a table and two beds.",
+        "display_name": "The White Phial - Layout",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "eastmarch.building.the_white_phial",
+        "location": "",
+        "tags": [
+          "The White Phial",
+          "Windhelm",
+          "Nurelion",
+          "Quintus Navale",
+          "apothecary",
+          "alchemy"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "the-white-phial-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or actorName == \"Belyn Hlaalu\" or actorName == \"Faryl Atheron\" or actorName == \"Torsten Cruel-Sea\" or actorName == \"Alfarinn\"",
+        "content": "The Windhelm barracks hold the city guard, with four beds, hay piles, chairs and six weapon racks. A door leads up to the Palace of the Kings and another to the street.",
+        "display_name": "Windhelm Barracks - Layout",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "eastmarch.building.windhelm_barracks",
+        "location": "",
+        "tags": [
+          "Windhelm Barracks",
+          "Windhelm",
+          "guards",
+          "city guard",
+          "Palace of the Kings"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "windhelm-barracks-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownWindhelmFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\") or actorName == \"Belyn Hlaalu\" or actorName == \"Faryl Atheron\" or actorName == \"Torsten Cruel-Sea\" or actorName == \"Alfarinn\"",
+        "content": "The East Empire Company keeps an office in Windhelm run by Orthus Endario, with a trade ledger on the desk, and a separate warehouse beside it.",
+        "display_name": "East Empire Company Office - Layout",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "eastmarch.building.east_empire_company",
+        "location": "",
+        "tags": [
+          "East Empire Company",
+          "Windhelm",
+          "Orthus Endario",
+          "warehouse",
+          "trade"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "east-empire-company-office-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"WindhelmArgonianFaction\") or is_in_faction(actorUUID, \"GuardFactionWindhelm\")",
+        "content": "The Argonian Assemblage is the home of the Argonians of Windhelm, outside the city walls. Neetrenaza, Scouts-Many-Marshes, Shahvee and Stands-In-Shallows live there, with five beds, benches and chairs. Scouts-Many-Marshes teaches Light Armor.",
+        "display_name": "Argonian Assemblage - Layout",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "eastmarch.building.argonian_assemblage",
+        "location": "",
+        "tags": [
+          "Argonian Assemblage",
+          "Windhelm",
+          "Neetrenaza",
+          "Scouts-Many-Marshes",
+          "Shahvee",
+          "Stands-In-Shallows",
+          "Argonians"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "argonian-assemblage-layout"
+      }
+    ]
+  }
+}

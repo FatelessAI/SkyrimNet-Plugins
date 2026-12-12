@@ -1,0 +1,33 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Iron mines of Falkreath Hold - what they yield and who works them.",
+    "entry_count": 1,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Mines of Falkreath Hold",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "Bilegulch Mine lies in the mountains northwest of Falkreath, south of Rorikstead. Its veins hold orichalcum ore, and bandits have made it their camp.",
+        "display_name": "Bilegulch Mine - Orichalcum",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "mine.falkreath.bilegulch",
+        "location": "",
+        "tags": [
+          "Bilegulch Mine",
+          "orichalcum",
+          "Falkreath Hold",
+          "bandits",
+          "Rorikstead"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "bilegulch-mine-orichalcum"
+      }
+    ]
+  }
+}

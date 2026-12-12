@@ -1,0 +1,131 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Gold, silver, moonstone - the Reach's mines are why the Silver-Bloods rule it and why the Forsworn fight for it.",
+    "entry_count": 6,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Mines of the Reach",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Cidhna Mine lies beneath Markarth and is both a silver mine and a prison, watched by Silver-Blood guards. Its prisoners include Madanach, a Breton who tells the others to fight the Nords, Borkul the Beast and Grisvar the Unlucky.",
+        "display_name": "Cidhna Mine - Silver (Prison)",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "mine.reach.cidhna",
+        "location": "",
+        "tags": [
+          "Cidhna Mine",
+          "silver",
+          "Markarth",
+          "prison",
+          "Madanach",
+          "Silver-Blood"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "cidhna-mine-silver-prison"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "{% if get_quest_stage(\"FreeformKolskeggrA\", false) < 100 %}Kolskeggr Mine is a gold mine a short way east of Markarth, with many gold veins. The Forsworn hold it, and Pavo Attius, an Imperial, and Gat gro-Shargakh, an Orc, are its miners, sheltering at Left Hand Mine until it is retaken.{% else %}Kolskeggr Mine is a gold mine a short way east of Markarth, with many gold veins. The Forsworn have been cleared out, and Pavo Attius, an Imperial, and Gat gro-Shargakh, an Orc, are mining there again.{% endif %}",
+        "display_name": "Kolskeggr Mine - Gold",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "mine.reach.kolskeggr",
+        "location": "",
+        "tags": [
+          "Kolskeggr Mine",
+          "gold",
+          "Pavo Attius",
+          "Gat gro-Shargakh",
+          "Forsworn"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "kolskeggr-mine-gold"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "{% if get_quest_stage(\"FreeformKarthwastenA\", false) < 100 %}Sanuarach Mine in Karthwasten is a silver mine, and it is closed. Atar, a Nord sent by the Silver-Blood family with some mercenaries, holds it and wants Ainethach, a Breton and the mine's owner, to hand his land over.{% elif get_quest_stage(\"FreeformKarthwastenA\", false) == 100 %}Sanuarach Mine in Karthwasten is a silver mine owned by Ainethach, a Breton. The dispute over it has been settled, and Ainethach's mines are open again.{% else %}Sanuarach Mine in Karthwasten is a silver mine that Ainethach, a Breton, owned. The dispute over it with the Silver-Blood family has ended.{% endif %}",
+        "display_name": "Sanuarach Mine - Silver (Karthwasten)",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "mine.reach.sanuarach",
+        "location": "",
+        "tags": [
+          "Sanuarach Mine",
+          "silver",
+          "Karthwasten",
+          "Ainethach",
+          "Atar",
+          "Silver-Blood"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "sanuarach-mine-silver-karthwasten"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "{% if get_quest_stage(\"FreeformSoljundsSinkholeA\", false) < 100 %}Soljund's Sinkhole is a moonstone mine well east of Markarth, near Old Hroldan. A crypt lies beneath it, and Perth, a Breton miner, keeps the mine closed until the draugr are cleared out.{% else %}Soljund's Sinkhole is a moonstone mine well east of Markarth, near Old Hroldan. The crypt beneath it has been cleared of draugr, and Perth, a Breton miner, and the others are back at work.{% endif %}",
+        "display_name": "Soljund's Sinkhole - Moonstone",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "mine.reach.soljunds_sinkhole",
+        "location": "",
+        "tags": [
+          "Soljund's Sinkhole",
+          "moonstone",
+          "Perth",
+          "draugr",
+          "crypt",
+          "Rorikstead"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "soljund-s-sinkhole-moonstone"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Left Hand Mine is a small iron mine just southeast of Markarth, with a settlement of miners beside it. Skaggi Scar-Face is in charge of it.",
+        "display_name": "Left Hand Mine - Iron",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "mine.reach.left_hand",
+        "location": "",
+        "tags": [
+          "Left Hand Mine",
+          "iron",
+          "Karthwasten",
+          "miners",
+          "Pavo Attius"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "left-hand-mine-iron"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionReach\")",
+        "content": "Mor Khazgur Mine lies inside the Orc stronghold of Mor Khazgur, well north of Markarth, and has orichalcum veins. Ghamorz and Gul work there, under Chief Larak.",
+        "display_name": "Mor Khazgur Mine - Orichalcum",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "mine.reach.mor_khazgur",
+        "location": "",
+        "tags": [
+          "Mor Khazgur Mine",
+          "orichalcum",
+          "Mor Khazgur",
+          "Chief Larak",
+          "Orc"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "mor-khazgur-mine-orichalcum"
+      }
+    ]
+  }
+}
