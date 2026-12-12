@@ -1,8 +1,91 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T02:18:46.476Z",
-  "stats_as_of": "2026-12-12T02:18:46.423Z",
+  "generated_at": "2026-12-12T02:23:00.858Z",
+  "stats_as_of": "2026-12-12T02:23:00.731Z",
   "plugins": [
+    {
+      "id": "plugins/tetherball88/m-a-r-a-s-marry-anyone-rule-all-skyrim",
+      "plugin_id": "tetherball88.m-a-r-a-s-marry-anyone-rule-all-skyrim",
+      "type": "listing",
+      "title": "M.A.R.A.S — Marriage, Affairs, Relationships, Ancestry & Society",
+      "tagline": "Marry anyone, build a multi-home dynasty, train heirs into adult followers, and navigate affairs, paternity scandals, and alimony in a living Skyrim society.",
+      "author": "tetherball88",
+      "tags": [
+        "marriage",
+        "dating",
+        "relationships",
+        "polygamy",
+        "affairs",
+        "divorce",
+        "children",
+        "adoption",
+        "family",
+        "matchmaking",
+        "skyrimnet"
+      ],
+      "nsfw": true,
+      "icon": "characters",
+      "mods": [],
+      "first_published": "2026-09-26T05:19:29Z",
+      "last_updated": "2026-12-12T02:22:21Z",
+      "version": "2.10.0",
+      "history": [
+        {
+          "version": "2.10.0",
+          "commit": "9fd4b5ca6e4d3db888f6d475c6b52723effa1b12",
+          "date": "2026-12-12T02:22:21Z",
+          "changelog": "## M.A.R.A.S v2.10.0\n\n### ✨ Added\n- **Personal History Timelines (`History` Tab)**: New per-save timeline on every NPC & Player detail sheet tracking relationships, affection (with *\"Today's Affection\"*), child milestones, **OStim / SexLab / AWWW!** intimacy, hierarchy shifts, house moves, open/closed agreements, declined proposals, and M.A.R.A.S + optional **SkyrimNet** memories—with filters and **Intrigue Mode** masking (clearing `\"Secret\"` badges once revealed).\n- **Expanded Chronicle & Activity Feed**: Added world-wide house moves, custody transfers, open/closed agreements, child growth & graduations, pregnancy losses, and bereavements.\n- **Built-In Patch — *Ashe - Crystal Heart***: Bundled archetype overrides and romance-quest sync (`Ashe - Fire and Blood.esp`) transitioning **Ashe** to `Dating` while protecting her questline.\n- **Unadopted Bio-Parent Assignment**: Assigning a Bio Mother/Father to an unregistered child in the Dashboard now creates a biological-only record without forcing guardianship or adoption.\n\n### 🐛 Fixed\n- **Skyrim VR & Modals**: Replaced blocking VR SKSE task queuing with a lock-free ring queue and hardened modal DOM/menu guards.\n- **Child Gifts, Allowances & Move-Home**: Fixed Hearthfire clothing gifts equipping & persisting (moving old outfits/non-gifts to the child chest), allowance gold checks, and single-parent *\"Time to move to a new home\"* dialogue.\n- **Pets, Critters & Spouse Hellos**: Fixed stray pet rehire dialogue, pet ForceGreet cleanup, missing critter name prompts on existing saves, and spouse hello conditions.\n- **Custom Follower Teammate Tracking**: Fixed custom followers (e.g. Serana) flickering teammate status, buffs, and package overrides when sandboxing or idling."
+        },
+        {
+          "version": "2.9.2",
+          "commit": "22890048c70ebda9619c6f1e9aff5e4f9a5706ae",
+          "date": "2026-12-10T07:56:19Z",
+          "changelog": "## M.A.R.A.S v2.9.0 - v2.9.2\n\n### Added\n- **Native *IDE Hearthfire* Integration (Zero Patch ESP):** Auto-detects `IDE Hearthfire.esp`, syncs child counts (incl. Serana), rotates spouse *\"How's <Child> doing?\"* dialogue across 3+ children with real names, extends city banter to manors & custom homes, assigns personalities to all children (FMR, Beeing Female, M.O.R.W.H.A, custom), integrates IDE welcome-home events & Serana's critter scene, and adds an update health check.\n- **Custom-Home Adoption Dialogue:** Added vanilla-voiced in-world adoption dialogue (Hearthfire SharedInfo audio + subtitle fallbacks for unique/custom voices) so vanilla and modded kids can be adopted straight into M.A.R.A.S custom homes without buying a vanilla house first.\n- **Unique & Custom-Voiced Child Support:** Removed voice-type locks on child dialogues/ForceGreets (supporting Aventus Aretino & modded kids) and prioritized vanilla-voiced children for welcome-home ForceGreets in mixed homes.\n- **Pacing, Persistence & Patches:** Added a 1-day per-house welcome-home cooldown + anti-repetition, automatic persistence for dynamic (`0xFF`) household actors, *FDE Faralda* compatibility, and updated all 9 translation packs.\n\n### Fixed\n- **Street Urchins & Custom Child UI:** Fixed initial migration breaking street urchins' intro/donation/adoption lines and bedroom flags (with auto-repair on existing saves), and expanded child indexing so custom-race/non-`Child`-class/non-`Unique` modded kids appear in the Dashboard UI.\n- **CTDs:** Fixed Skyrim AE gold-check CTD (`Gold001` counting) and dangling `ExtraLinkedRef` CTD on non-player child follow packages.\n- **Greetings & Integrations:** Excluded player-born children from adoption thank-you greetings, fixed repeat adoption greetings, hardened post-load IDE/sandbox convergence, and fixed *Lover's Ledger* dialogue intimacy bonuses."
+        },
+        {
+          "version": "2.8.0",
+          "commit": "be68e64df9c7aeb304f21e270c65d52d4c502a72",
+          "date": "2026-12-08T00:09:57Z",
+          "changelog": "MARAS v2 is nothing like older versions.\nIt is complete overhaul on top of previous marriage framework.\nIt now includes children(including 22 training locations), secrets, drama and affairs, other relationship types(dating, lover), home management, custom player house registration system, dashboard, matchmaking, native SkyrimNet integration(actions, bio prompts for npcs, carry over between young -> adult children memories and personalities).\nfull changelog https://github.com/tetherball88/maras/blob/master/CHANGELOG.md"
+        },
+        {
+          "version": "2.6.0",
+          "commit": "bf79f85d8240cac3a638edf1ec8c4cb3b0a02681",
+          "date": "2026-11-19T03:45:16Z",
+          "changelog": "- IMPORTANT: Switched the in-game Dashboard (Alt + B) and pop-ups from Prisma UI to Magelight UI (Prisma UI is no longer required).\n- Child Training & Grown Adult Offspring: Send young children to 22 guilds, colleges, temples, Daedric shrines, and Werewolf packs (with parent faction discounts), then spawn them as full-grown adult adventurers and followers who inherit parent looks, Werewolf Beastblood, and childhood SkyrimNet memories.\n- Multi-Language Support: Full localization system with an in-game Language selector + live Reload button, plus a complete Ukrainian translation pack.\n- Fertility Mod Improvements (FMR & Beeing Female NG): Added an interactive Child Naming window, blocked legacy MCM child buttons from breaking records, and added first-load Import Checklists for existing pregnancies and adopted kids.\n- Save Upgrade Protection & Performance: Major background speedups, smoother family relocations, automatic save-migration safety checks, and fixes for loading freezes, Intrigue Mode spoilers, shared spouse homes, and child greetings."
+        },
+        {
+          "version": "0.11.0",
+          "commit": "86fcbec28b66df804a302b404b41c6430dcf3f53",
+          "date": "2026-09-26T05:34:52Z",
+          "changelog": "replaced cover image"
+        }
+      ],
+      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/159033",
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "zh",
+        "ja",
+        "ko",
+        "pl",
+        "es",
+        "tr"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "f9ae6b9bfaf3520be29c537bf6905a5acaf2a97c",
+        "commit": "be68e64df9c7aeb304f21e270c65d52d4c502a72",
+        "width": 2048,
+        "height": 1152
+      },
+      "stats": {
+        "downloads": 277,
+        "endorsements": 2
+      }
+    },
     {
       "id": "plugins/jykej/revenge-and-respawn",
       "plugin_id": "jykej.revenge-and-respawn",
@@ -217,83 +300,6 @@
       "stats": {
         "downloads": 92,
         "endorsements": 0
-      }
-    },
-    {
-      "id": "plugins/tetherball88/m-a-r-a-s-marry-anyone-rule-all-skyrim",
-      "plugin_id": "tetherball88.m-a-r-a-s-marry-anyone-rule-all-skyrim",
-      "type": "listing",
-      "title": "M.A.R.A.S — Marriage, Affairs, Relationships, Ancestry & Society",
-      "tagline": "Marry anyone, build a multi-home dynasty, train heirs into adult followers, and navigate affairs, paternity scandals, and alimony in a living Skyrim society.",
-      "author": "tetherball88",
-      "tags": [
-        "marriage",
-        "dating",
-        "relationships",
-        "polygamy",
-        "affairs",
-        "divorce",
-        "children",
-        "adoption",
-        "family",
-        "matchmaking",
-        "skyrimnet"
-      ],
-      "nsfw": false,
-      "icon": "characters",
-      "mods": [],
-      "first_published": "2026-09-26T05:19:29Z",
-      "last_updated": "2026-12-10T07:56:19Z",
-      "version": "2.9.2",
-      "history": [
-        {
-          "version": "2.9.2",
-          "commit": "22890048c70ebda9619c6f1e9aff5e4f9a5706ae",
-          "date": "2026-12-10T07:56:19Z",
-          "changelog": "## M.A.R.A.S v2.9.0 - v2.9.2\n\n### Added\n- **Native *IDE Hearthfire* Integration (Zero Patch ESP):** Auto-detects `IDE Hearthfire.esp`, syncs child counts (incl. Serana), rotates spouse *\"How's <Child> doing?\"* dialogue across 3+ children with real names, extends city banter to manors & custom homes, assigns personalities to all children (FMR, Beeing Female, M.O.R.W.H.A, custom), integrates IDE welcome-home events & Serana's critter scene, and adds an update health check.\n- **Custom-Home Adoption Dialogue:** Added vanilla-voiced in-world adoption dialogue (Hearthfire SharedInfo audio + subtitle fallbacks for unique/custom voices) so vanilla and modded kids can be adopted straight into M.A.R.A.S custom homes without buying a vanilla house first.\n- **Unique & Custom-Voiced Child Support:** Removed voice-type locks on child dialogues/ForceGreets (supporting Aventus Aretino & modded kids) and prioritized vanilla-voiced children for welcome-home ForceGreets in mixed homes.\n- **Pacing, Persistence & Patches:** Added a 1-day per-house welcome-home cooldown + anti-repetition, automatic persistence for dynamic (`0xFF`) household actors, *FDE Faralda* compatibility, and updated all 9 translation packs.\n\n### Fixed\n- **Street Urchins & Custom Child UI:** Fixed initial migration breaking street urchins' intro/donation/adoption lines and bedroom flags (with auto-repair on existing saves), and expanded child indexing so custom-race/non-`Child`-class/non-`Unique` modded kids appear in the Dashboard UI.\n- **CTDs:** Fixed Skyrim AE gold-check CTD (`Gold001` counting) and dangling `ExtraLinkedRef` CTD on non-player child follow packages.\n- **Greetings & Integrations:** Excluded player-born children from adoption thank-you greetings, fixed repeat adoption greetings, hardened post-load IDE/sandbox convergence, and fixed *Lover's Ledger* dialogue intimacy bonuses."
-        },
-        {
-          "version": "2.8.0",
-          "commit": "be68e64df9c7aeb304f21e270c65d52d4c502a72",
-          "date": "2026-12-08T00:09:57Z",
-          "changelog": "MARAS v2 is nothing like older versions.\nIt is complete overhaul on top of previous marriage framework.\nIt now includes children(including 22 training locations), secrets, drama and affairs, other relationship types(dating, lover), home management, custom player house registration system, dashboard, matchmaking, native SkyrimNet integration(actions, bio prompts for npcs, carry over between young -> adult children memories and personalities).\nfull changelog https://github.com/tetherball88/maras/blob/master/CHANGELOG.md"
-        },
-        {
-          "version": "2.6.0",
-          "commit": "bf79f85d8240cac3a638edf1ec8c4cb3b0a02681",
-          "date": "2026-11-19T03:45:16Z",
-          "changelog": "- IMPORTANT: Switched the in-game Dashboard (Alt + B) and pop-ups from Prisma UI to Magelight UI (Prisma UI is no longer required).\n- Child Training & Grown Adult Offspring: Send young children to 22 guilds, colleges, temples, Daedric shrines, and Werewolf packs (with parent faction discounts), then spawn them as full-grown adult adventurers and followers who inherit parent looks, Werewolf Beastblood, and childhood SkyrimNet memories.\n- Multi-Language Support: Full localization system with an in-game Language selector + live Reload button, plus a complete Ukrainian translation pack.\n- Fertility Mod Improvements (FMR & Beeing Female NG): Added an interactive Child Naming window, blocked legacy MCM child buttons from breaking records, and added first-load Import Checklists for existing pregnancies and adopted kids.\n- Save Upgrade Protection & Performance: Major background speedups, smoother family relocations, automatic save-migration safety checks, and fixes for loading freezes, Intrigue Mode spoilers, shared spouse homes, and child greetings."
-        },
-        {
-          "version": "0.11.0",
-          "commit": "86fcbec28b66df804a302b404b41c6430dcf3f53",
-          "date": "2026-09-26T05:34:52Z",
-          "changelog": "replaced cover image"
-        }
-      ],
-      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/159033",
-      "languages": [
-        "en",
-        "fr",
-        "de",
-        "zh",
-        "ja",
-        "ko",
-        "pl",
-        "es",
-        "tr"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.png",
-        "sha": "f9ae6b9bfaf3520be29c537bf6905a5acaf2a97c",
-        "commit": "be68e64df9c7aeb304f21e270c65d52d4c502a72",
-        "width": 2048,
-        "height": 1152
-      },
-      "stats": {
-        "downloads": 277,
-        "endorsements": 2
       }
     },
     {
@@ -670,7 +676,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 473,
+        "downloads": 474,
         "endorsements": 3
       }
     },
@@ -771,7 +777,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1017,
+        "downloads": 1019,
         "endorsements": 16
       }
     },
@@ -1080,7 +1086,7 @@
         "height": 1008
       },
       "stats": {
-        "downloads": 314,
+        "downloads": 315,
         "endorsements": 3
       }
     },
@@ -1361,7 +1367,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 774,
+        "downloads": 775,
         "endorsements": 13
       }
     },
@@ -1544,7 +1550,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1860,
+        "downloads": 1861,
         "endorsements": 55
       }
     },
@@ -1821,7 +1827,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 317,
+        "downloads": 318,
         "endorsements": 7
       }
     },
@@ -2219,7 +2225,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 466,
+        "downloads": 467,
         "endorsements": 1
       }
     },
@@ -2267,7 +2273,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 315,
+        "downloads": 316,
         "endorsements": 1
       }
     },
@@ -2524,7 +2530,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 472,
+        "downloads": 473,
         "endorsements": 7
       }
     },
@@ -2693,7 +2699,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 114,
+        "downloads": 115,
         "endorsements": 1
       }
     },
@@ -3004,7 +3010,7 @@
         "height": 768
       },
       "stats": {
-        "downloads": 321,
+        "downloads": 322,
         "endorsements": 2
       }
     },
@@ -3720,7 +3726,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 274,
+        "downloads": 275,
         "endorsements": 3
       }
     },
@@ -3957,7 +3963,7 @@
       },
       "stats": {
         "downloads": 50,
-        "endorsements": 1
+        "endorsements": 2
       }
     },
     {
@@ -4016,7 +4022,7 @@
         "height": 1008
       },
       "stats": {
-        "downloads": 267,
+        "downloads": 268,
         "endorsements": 3
       }
     },
@@ -4512,7 +4518,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 265,
+        "downloads": 266,
         "endorsements": 3
       }
     },
@@ -4594,7 +4600,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 163,
+        "downloads": 164,
         "endorsements": 3
       }
     },
@@ -5194,7 +5200,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 280,
+        "downloads": 281,
         "endorsements": 3
       }
     },
@@ -5248,7 +5254,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 145,
+        "downloads": 146,
         "endorsements": 1
       }
     },
@@ -5796,7 +5802,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 159,
+        "downloads": 160,
         "endorsements": 1
       }
     },
@@ -6611,7 +6617,7 @@
         "height": 900
       },
       "stats": {
-        "downloads": 386,
+        "downloads": 387,
         "endorsements": 5
       }
     },
