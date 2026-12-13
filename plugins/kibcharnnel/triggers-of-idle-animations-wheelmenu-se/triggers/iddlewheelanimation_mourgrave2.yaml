@@ -13,7 +13,7 @@ eventCriteria:
 audience: nearby_npcs
 response:
   type: direct_narration
-  content: "{{ originator }} crosses his arms behind his back, showing respect"
+  content: "{{ originator }} crosses his/her arms behind his back, showing respect"
 enabled: true
 cooldownSeconds: 5
 priority: 4

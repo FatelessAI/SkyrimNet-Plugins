@@ -15,4 +15,5 @@ response:
   type: direct_narration
   content: "{{ originator }} points his finger in front of him/her."
 enabled: true
+cooldownSeconds: 1
 priority: 5

@@ -15,4 +15,5 @@ response:
   type: direct_narration
   content: "{{ originator }} points with his/her hand slightly downwards, as if pointing down but still in front of him/her."
 enabled: true
+cooldownSeconds: 1
 priority: 5

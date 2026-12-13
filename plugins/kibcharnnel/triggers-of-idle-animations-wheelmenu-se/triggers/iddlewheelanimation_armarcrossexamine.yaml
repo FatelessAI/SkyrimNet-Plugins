@@ -13,7 +13,7 @@ eventCriteria:
 audience: nearby_npcs
 response:
   type: direct_narration
-  content: "{{ originator }} folds his/her arms across his/her chest. {{ originator }}He also looks with a searching gaze."
+  content: "{{ originator }} folds his/her arms across his/her chest. {{ originator }} also looks with a searching gaze."
 enabled: true
 cooldownSeconds: 1
 priority: 4
