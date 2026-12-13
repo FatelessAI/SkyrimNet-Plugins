@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T14:18:47.543Z",
-  "stats_as_of": "2026-12-13T14:18:47.413Z",
+  "generated_at": "2026-12-13T14:33:11.010Z",
+  "stats_as_of": "2026-12-13T14:30:48.169Z",
   "plugins": [
     {
       "id": "plugins/goodprovider/skyrimnet-sexlab",
@@ -184,7 +184,7 @@
         "height": 432
       },
       "stats": {
-        "downloads": 538,
+        "downloads": 540,
         "endorsements": 6
       }
     },
@@ -316,7 +316,7 @@
         "height": 768
       },
       "stats": {
-        "downloads": 337,
+        "downloads": 339,
         "endorsements": 2
       }
     },
@@ -6699,7 +6699,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 846,
+        "downloads": 847,
         "endorsements": 1
       }
     },
@@ -6930,7 +6930,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3467,
+        "downloads": 3468,
         "endorsements": 2
       }
     },
@@ -7065,7 +7065,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 6131,
+        "downloads": 6133,
         "endorsements": 6
       }
     },
@@ -7560,7 +7560,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1461,
+        "downloads": 1463,
         "endorsements": 1
       }
     },
@@ -8055,7 +8055,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3104,
+        "downloads": 3105,
         "endorsements": 2
       }
     },
