@@ -13,7 +13,7 @@ eventCriteria:
 audience: nearby_npcs
 response:
   type: direct_narration
-  content: "{{ originator }} raises his left hand and presses it to his forehead, as if looking into the distance."
+  content: "{{ originator }} raises his/her left hand and presses it to his/her forehead, as if looking into the distance."
 enabled: true
 cooldownSeconds: 5
 priority: 3

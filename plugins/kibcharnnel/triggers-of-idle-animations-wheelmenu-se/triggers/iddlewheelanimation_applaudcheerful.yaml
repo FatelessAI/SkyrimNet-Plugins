@@ -13,7 +13,7 @@ eventCriteria:
 audience: nearby_npcs
 response:
   type: direct_narration
-  content: "{{ originator }} starts clapping his hands very actively."
+  content: "{{ originator }} starts clapping his/her hands very actively."
 enabled: true
 cooldownSeconds: 5
 priority: 7

@@ -17,7 +17,7 @@
       "required": true
     }
   ],
-  "version": "1.0.1",
-  "changelog": "I cannot add a link, but I added a name of a needed plugin.",
-  "min_skyrimnet_version": "0.26.0"
+  "version": "1.0.2",
+  "changelog": "Response content changed to gender neutral",
+  "min_skyrimnet_version": "1.4.2"
 }

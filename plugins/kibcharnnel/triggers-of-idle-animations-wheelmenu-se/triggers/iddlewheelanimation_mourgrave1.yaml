@@ -13,7 +13,7 @@ eventCriteria:
 audience: nearby_npcs
 response:
   type: direct_narration
-  content: "{{ originator }} stands up straight and crosses his hands at his waist, as if paying tribute to the deceased"
+  content: "{{ originator }} stands up straight and crosses his/her hands at his/her waist, as if paying tribute to the deceased"
 enabled: true
 cooldownSeconds: 5
 priority: 4
