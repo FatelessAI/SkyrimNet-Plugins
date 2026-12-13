@@ -1,0 +1,16 @@
+{
+  "id": "everythin97.ppa-voices-skyrimnet-compatibility-patch",
+  "type": "listing",
+  "title": "PPA Voices - SkyrimNet Compatibility Patch.",
+  "tagline": "PPA, Sexlab, Ostim.",
+  "description": "This is a small compatibility plugin that prevents SkyrimNet from suppressing PPA Voices audio during supported adult scenes.",
+  "author": "everythin97",
+  "tags": [],
+  "nsfw": true,
+  "icon": "wrench",
+  "mods": [],
+  "image": "cover.png",
+  "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/201669?tab=description",
+  "version": "1.0.0",
+  "changelog": "Initial release"
+}
