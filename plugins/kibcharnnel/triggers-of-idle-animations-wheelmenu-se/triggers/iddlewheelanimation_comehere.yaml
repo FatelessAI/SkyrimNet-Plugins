@@ -13,7 +13,7 @@ eventCriteria:
 audience: nearby_npcs
 response:
   type: direct_narration
-  content: "{{ originator }} makes a beckoning gesture with his right hand. He beckons, as if to say, \"Come here.\""
+  content: "{{ originator }} makes a beckoning gesture with his/her right hand. He/she beckons, as if to say, \"Come here.\""
 enabled: true
 cooldownSeconds: 5
 priority: 4

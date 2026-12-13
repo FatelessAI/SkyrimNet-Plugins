@@ -13,7 +13,7 @@ eventCriteria:
 audience: nearby_npcs
 response:
   type: direct_narration
-  content: "{{ originator }} waves his hands slightly, showing that he is glad to see you."
+  content: "{{ originator }} waves his/her hands slightly, showing that he is glad to see you."
 enabled: true
 cooldownSeconds: 5
 priority: 4

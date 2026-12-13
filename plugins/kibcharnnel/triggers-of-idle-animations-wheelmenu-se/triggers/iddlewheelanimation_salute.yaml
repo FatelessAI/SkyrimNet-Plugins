@@ -15,4 +15,5 @@ response:
   type: direct_narration
   content: "{{ originator }} presses his/her right hand to his/her heart, making a brief gesture of salute."
 enabled: true
+cooldownSeconds: 1
 priority: 5
