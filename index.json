@@ -1,8 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T19:18:42.970Z",
-  "stats_as_of": "2026-12-13T19:18:42.883Z",
+  "generated_at": "2026-12-13T19:56:32.527Z",
+  "stats_as_of": "2026-12-13T19:56:32.410Z",
   "plugins": [
+    {
+      "id": "plugins/kibcharnnel/triggers-of-idle-animations-wheelmenu-se",
+      "plugin_id": "kibcharnnel.triggers-of-idle-animations-wheelmenu-se",
+      "type": "bundle",
+      "title": "Triggers of Idle Animations WheelMenu SE",
+      "tagline": "Use WheelMenu to perfome and everyone around you will react!",
+      "author": "kibcharnnel",
+      "tags": [
+        "triggers trigger animation reaction emotes"
+      ],
+      "nsfw": false,
+      "icon": "sparkles",
+      "mods": [
+        {
+          "name": "IdlePlayWheelMenu.esp",
+          "file": "idleplaywheelmenu.esp",
+          "required": true
+        }
+      ],
+      "first_published": "2026-09-20T06:31:24Z",
+      "last_updated": "2026-12-13T19:55:53Z",
+      "version": "1.0.2",
+      "min_skyrimnet_version": "1.4.2",
+      "history": [
+        {
+          "version": "1.0.2",
+          "commit": "c3c77940e07f4f91b17e6a99c00b0918985f75e2",
+          "date": "2026-12-13T19:55:53Z",
+          "changelog": "Response content changed to gender neutral"
+        },
+        {
+          "version": "1.0.1",
+          "commit": "9437e2b4f371a5d98d0e0aa9f1f993eb4ac05b4d",
+          "date": "2026-10-07T07:15:43Z",
+          "changelog": "I cannot add a link, but I added a name of a needed plugin."
+        },
+        {
+          "version": "1.0.0",
+          "commit": "95e6db5c95d164121f3c874724c645c7dbec5f27",
+          "date": "2026-09-23T06:13:18Z",
+          "changelog": "Link to the mod was missing"
+        }
+      ],
+      "contents": {
+        "triggers": 70,
+        "actions": 0,
+        "prompts": 0,
+        "bios": 0,
+        "knowledge": 0,
+        "entities": 0,
+        "config": 0
+      },
+      "stats": {
+        "downloads": 279,
+        "endorsements": 1
+      }
+    },
     {
       "id": "plugins/goodprovider/skyrimnet-sexlab",
       "plugin_id": "goodprovider.skyrimnet-sexlab",
@@ -3113,7 +3170,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 387,
+        "downloads": 388,
         "endorsements": 2
       }
     },
@@ -3857,7 +3914,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 176,
+        "downloads": 177,
         "endorsements": 0
       }
     },
@@ -4398,7 +4455,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 850,
+        "downloads": 851,
         "endorsements": 0
       }
     },
@@ -4726,7 +4783,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 584,
+        "downloads": 585,
         "endorsements": 6
       }
     },
@@ -4851,7 +4908,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1229,
+        "downloads": 1230,
         "endorsements": 0
       }
     },
@@ -4932,7 +4989,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1723,
+        "downloads": 1724,
         "endorsements": 2
       }
     },
@@ -6234,59 +6291,8 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1423,
+        "downloads": 1424,
         "endorsements": 6
-      }
-    },
-    {
-      "id": "plugins/kibcharnnel/triggers-of-idle-animations-wheelmenu-se",
-      "plugin_id": "kibcharnnel.triggers-of-idle-animations-wheelmenu-se",
-      "type": "bundle",
-      "title": "Triggers of Idle Animations WheelMenu SE",
-      "tagline": "Use WheelMenu to perfome and everyone around you will react!",
-      "author": "kibcharnnel",
-      "tags": [
-        "triggers trigger animation reaction emotes"
-      ],
-      "nsfw": false,
-      "icon": "sparkles",
-      "mods": [
-        {
-          "name": "IdlePlayWheelMenu.esp",
-          "file": "idleplaywheelmenu.esp",
-          "required": true
-        }
-      ],
-      "first_published": "2026-09-20T06:31:24Z",
-      "last_updated": "2026-10-07T07:15:43Z",
-      "version": "1.0.1",
-      "min_skyrimnet_version": "0.26.0",
-      "history": [
-        {
-          "version": "1.0.1",
-          "commit": "9437e2b4f371a5d98d0e0aa9f1f993eb4ac05b4d",
-          "date": "2026-10-07T07:15:43Z",
-          "changelog": "I cannot add a link, but I added a name of a needed plugin."
-        },
-        {
-          "version": "1.0.0",
-          "commit": "95e6db5c95d164121f3c874724c645c7dbec5f27",
-          "date": "2026-09-23T06:13:18Z",
-          "changelog": "Link to the mod was missing"
-        }
-      ],
-      "contents": {
-        "triggers": 70,
-        "actions": 0,
-        "prompts": 0,
-        "bios": 0,
-        "knowledge": 0,
-        "entities": 0,
-        "config": 0
-      },
-      "stats": {
-        "downloads": 279,
-        "endorsements": 1
       }
     },
     {
@@ -6421,7 +6427,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1066,
+        "downloads": 1067,
         "endorsements": 2
       }
     },
@@ -6759,7 +6765,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 458,
+        "downloads": 459,
         "endorsements": 1
       }
     },
@@ -6930,7 +6936,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3476,
+        "downloads": 3478,
         "endorsements": 2
       }
     },
@@ -6975,7 +6981,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1744,
+        "downloads": 1746,
         "endorsements": 0
       }
     },
@@ -7065,7 +7071,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 6147,
+        "downloads": 6150,
         "endorsements": 6
       }
     },
@@ -7290,7 +7296,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3812,
+        "downloads": 3813,
         "endorsements": 0
       }
     },
@@ -7650,7 +7656,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 530,
+        "downloads": 531,
         "endorsements": 0
       }
     },
@@ -7830,7 +7836,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 502,
+        "downloads": 503,
         "endorsements": 0
       }
     },
@@ -8055,7 +8061,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3115,
+        "downloads": 3116,
         "endorsements": 2
       }
     },
@@ -8415,7 +8421,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2275,
+        "downloads": 2277,
         "endorsements": 1
       }
     },
@@ -8775,7 +8781,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3638,
+        "downloads": 3639,
         "endorsements": 4
       }
     },
@@ -8820,7 +8826,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 723,
+        "downloads": 725,
         "endorsements": 0
       }
     },
@@ -9405,7 +9411,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 671,
+        "downloads": 672,
         "endorsements": 0
       }
     },
@@ -9810,7 +9816,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1216,
+        "downloads": 1217,
         "endorsements": 0
       }
     },
@@ -10500,7 +10506,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1187,
+        "downloads": 1188,
         "endorsements": 0
       }
     },
@@ -10815,7 +10821,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1120,
+        "downloads": 1121,
         "endorsements": 0
       }
     },
@@ -11085,7 +11091,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 654,
+        "downloads": 655,
         "endorsements": 1
       }
     },
@@ -11265,7 +11271,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1279,
+        "downloads": 1283,
         "endorsements": 0
       }
     },
@@ -11355,7 +11361,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3367,
+        "downloads": 3368,
         "endorsements": 6
       }
     },
@@ -11445,7 +11451,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4198,
+        "downloads": 4201,
         "endorsements": 2
       }
     },
@@ -12480,7 +12486,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4290,
+        "downloads": 4291,
         "endorsements": 2
       }
     },
@@ -12750,7 +12756,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3550,
+        "downloads": 3553,
         "endorsements": 2
       }
     },
@@ -13290,7 +13296,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2475,
+        "downloads": 2476,
         "endorsements": 0
       }
     },
@@ -14055,7 +14061,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 874,
+        "downloads": 875,
         "endorsements": 0
       }
     },
@@ -14100,7 +14106,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2166,
+        "downloads": 2168,
         "endorsements": 0
       }
     },
@@ -15090,7 +15096,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1468,
+        "downloads": 1469,
         "endorsements": 0
       }
     },
@@ -15360,7 +15366,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1977,
+        "downloads": 1980,
         "endorsements": 2
       }
     },
@@ -15900,7 +15906,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5108,
+        "downloads": 5111,
         "endorsements": 2
       }
     },
@@ -16170,7 +16176,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1284,
+        "downloads": 1285,
         "endorsements": 0
       }
     },
