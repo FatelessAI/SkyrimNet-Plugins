@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T05:44:16.429Z",
-  "stats_as_of": "2026-12-14T05:44:16.370Z",
+  "generated_at": "2026-12-14T06:18:43.302Z",
+  "stats_as_of": "2026-12-14T06:17:00.382Z",
   "plugins": [
     {
       "id": "plugins/s709/milk-maid-economy-extensions",
@@ -1351,7 +1351,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1056,
+        "downloads": 1057,
         "endorsements": 17
       }
     },
@@ -7803,7 +7803,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1137,
+        "downloads": 1138,
         "endorsements": 1
       }
     },
@@ -9018,7 +9018,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2431,
+        "downloads": 2432,
         "endorsements": 2
       }
     },
@@ -11283,7 +11283,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1292,
+        "downloads": 1293,
         "endorsements": 0
       }
     },
@@ -12318,7 +12318,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 667,
+        "downloads": 668,
         "endorsements": 1
       }
     },
