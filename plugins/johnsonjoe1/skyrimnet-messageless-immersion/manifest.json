@@ -9,7 +9,8 @@
     "immersion",
     "player-thoughts",
     "triggers",
-    "SKSE"
+    "SKSE",
+    "classic/legacy mod integration"
   ],
   "nsfw": true,
   "icon": "package",
@@ -242,6 +243,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://github.com/johnsonjoe1/SkyrimNetMessagelessImmersion/releases",
-  "version": "0.7.4",
-  "changelog": "See full changelog on the GitHub.\nShort summary here:\n- Fixed potential crashes from effects without a caster.\n- Reduced repeated thoughts and false comments after loading saves.\n- Added arousal thoughts with clearer reasons for changes.\n- Added reactions to more device effects and frostbite-spider venom.\n- Improved creature-scene comments and delayed some fashion/device thoughts until quieter moments."
+  "version": "0.7.5",
+  "changelog": "- Added a master enable switch, individual toggles for recurring thoughts\n- Configurable cooldowns for most recurring thought categories and detailed switches for the constant whining feature.\n- Improved BattleFuck scene tracking and added a timeout to clear stale scene state.\n- Added recurring thoughts for high arousal and Apropos2 wear. Severe disease complaints now check for active effects.\n- Fixed swapped footwear and hobble-skirt thoughts"
 }
