@@ -1,0 +1,53 @@
+{
+  "id": "nosimo.skyrimnet-casual-sex",
+  "type": "listing",
+  "title": "Skyrimnet Casual Sex",
+  "tagline": "SkyrimNet aware matchmaking",
+  "description": "# SkyrimNet Casual Encounters (SNCasual)\n\n**Adults only.** Aroused adult NPCs around you notice each other, and SkyrimNet's AI decides what happens next. No ESP, no MCM: every setting is on one Magelight UI page.\n\n## How it plays\n\n**AI-driven (default):** an NPC walks over to someone they like, both learn the other is interested, and the conversation decides. They may agree and SkyrimNet SexLab starts the scene, or get turned down. Each rejection makes them keener, and after enough of them they give up and go solo, and remember why.\n\n**Classic:** SNCasual starts the scene itself and tells SkyrimNet, so the pair remember it. If you are picked, you are asked first.\n\n## Features\n\n- Pairs and small groups, picked by (base game) relationship, arousal and distance\n- Respects marriages and orientation (SexLab sexuality), with an optional \"experiment when desperate\"\n- Skips sleeping, quest-busy and essential NPCs, bards, chosen races and factions\n- Never starts near children, during combat, or in the first minute after you enter a new place\n- Location blacklist (temples and jails by default; optional towns, inns and castles) and a time-of-day window\n- Relationships can grow after scenes; uses SexLab Eager NPCs when installed\n- Every text sent to SkyrimNet is editable\n- Named settings profiles, plus a `Default` profile for new games\n- Mod events (`SNCasual_pair`, `_approach`, `_scene`, `_approachsuccess`, `_failedapproach` with reasons) for SkyrimNet triggers and other mods\n- Keep anyone out with `SNCasual_Native.SetExcluded` or the `SNCasual_Exclude` keyword (works with SPID)\n\n## Requirements\n\n- SKSE and Address Library\n- SexLab Framework 1.62+\n- Magelight UI 1.11.0+\n- powerofthree's Papyrus Extender\n- SkyrimNet (C++ API v11+) for AI-driven mode; Classic works without it\n- Recommended: SkyrimNet SexLab\n- Optional: SexLab Aroused or OSL Aroused (otherwise built-in arousal), SexLab Eager NPCs\n\n## Status\n\n**Beta.** The SexLab path is tested. **OStim** support is experimental and untested: testers welcome. **VR** and **SexLab P+** are untested.\n\n## Install and uninstall\n\nInstall with MO2 or Vortex. No ESP, so load order doesn't matter. To remove it, turn the mod off, let running scenes end, save, then uninstall.\n\nDocs, source and bug reports: GitHub. Please attach `SKSE/SNCasual.log` at Debug.",
+  "author": "nosimo",
+  "tags": [
+    "NSFW",
+    "sexlab",
+    "ostim",
+    "sex",
+    "match"
+  ],
+  "nsfw": true,
+  "icon": "heart",
+  "mods": [
+    {
+      "name": "SkyrimNet.esp",
+      "file": "skyrimnet.esp",
+      "required": true
+    },
+    {
+      "name": "SkyrimNet_SexLab.esp",
+      "file": "skyrimnet_sexlab.esp",
+      "required": false
+    },
+    {
+      "name": "OAroused.esp",
+      "file": "oaroused.esp",
+      "required": false
+    },
+    {
+      "name": "OSLAroused.esp",
+      "file": "oslaroused.esp",
+      "required": false
+    },
+    {
+      "name": "SexLabAroused.esm",
+      "file": "sexlabaroused.esm",
+      "required": false
+    },
+    {
+      "name": "SexLab.esm",
+      "file": "sexlab.esm",
+      "required": false
+    }
+  ],
+  "image": "cover.png",
+  "external_url": "https://github.com/Nosimo-SN/SkyrimNet-Casual-Encounters/releases/latest",
+  "version": "0.9.0",
+  "changelog": "Tested and developed with OSL arousal, Sexlab, SkyrimNet Sexlab.  Ostim, SLP+, and other arousal mods functionality requires testing.  Compiled with -VR but untested."
+}
