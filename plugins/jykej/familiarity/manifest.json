@@ -1,0 +1,21 @@
+{
+  "id": "jykej.familiarity",
+  "type": "listing",
+  "title": "Familiarity",
+  "tagline": "NPCs remember when they met you, when they last spoke, and whether they know your name.",
+  "description": "Adds a short familiarity section to each NPC's character bio and limits how much a stranger knows about you. More info on GitHub.",
+  "author": "jykej",
+  "tags": [
+    "familiarity"
+  ],
+  "nsfw": false,
+  "icon": "brain",
+  "mods": [],
+  "languages": [
+    "en"
+  ],
+  "image": "cover.png",
+  "external_url": "https://github.com/JykeJ/Familiarity/releases",
+  "version": "0.1.0",
+  "changelog": "Initial release"
+}
