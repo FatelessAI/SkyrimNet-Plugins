@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T03:03:33.614Z",
-  "stats_as_of": "2026-12-14T03:03:29.310Z",
+  "generated_at": "2026-12-14T03:18:41.835Z",
+  "stats_as_of": "2026-12-14T03:18:39.184Z",
   "plugins": [
     {
       "id": "plugins/s709/milk-maid-economy-extensions",
@@ -524,7 +524,7 @@
         "height": 432
       },
       "stats": {
-        "downloads": 548,
+        "downloads": 549,
         "endorsements": 6
       }
     },
@@ -8838,7 +8838,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 728,
+        "downloads": 729,
         "endorsements": 0
       }
     },
