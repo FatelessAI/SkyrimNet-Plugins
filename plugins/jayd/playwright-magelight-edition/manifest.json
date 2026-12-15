@@ -1,0 +1,64 @@
+{
+  "id": "jayd.playwright-magelight-edition",
+  "type": "listing",
+  "title": "Playwright - Magelight Edition",
+  "tagline": "Unofficial Magelight UI port of levchimik's Playwright, the scene-director panel for SkyrimNet: make NPCs say or think exactly what you write, run scenes, and get group reactions.",
+  "description": "**All credit goes to levchimik, the original author of Playwright.**\n\n> **Unofficial port.** This is not a release by levchimik. He was asked for permission on 12 December 2026 (issue #1 on levchimik/sn-playwright on GitHub). If he objects or asks for changes, this edition will be changed or taken down.\n\nPlaywright, the scene-control and NPC-puppeteering toolkit for SkyrimNet, moved from Prisma UI to **Magelight UI**, with fixes and the Group Director add-on. Download **Playwright-Magelight-Edition-0.14.1-FOMOD.zip** from the GitHub release and install it with MO2 or Vortex like any FOMOD.\n\n## Requirements\n- SKSE64, Address Library for SKSE Plugins, SkyUI\n- **Magelight UI 1.11.0 or newer** (Prisma UI is no longer needed)\n- **SkyrimNet 1.4 or newer** (tested with 1.4.2)\n- PapyrusUtil SE, powerofthree's Papyrus Extender\n\nRemove the original Prisma UI version of Playwright first. Existing saves carry on (same plugin and script names). The panel key is in the MCM (Playwright > Controls); the default is Shift + F11.\n\n## What's new in 0.14.1\nCompared with levchimik's Playwright 0.14.0, the last original release.\n\n**Magelight UI**\n- The panel is a Magelight page. It pauses the game through Magelight's UI mode and never blocks other Magelight pages (SkyrimNet's own menu, SeverActions and so on).\n- The open/close key you set in the MCM also closes the panel: any key, any modifier key, or a mouse button. **Esc** leaves the text box first, then closes an open menu, then the panel.\n\n**Look and help**\n- A new \"Nordic gold\" look with bigger text and icons on the action buttons (the original look is under Settings > Look > Classic). Rows and buttons wrap instead of clipping, at any text size.\n- A first-run tutorial walks you through the panel. Replay it any time: Settings > Help > Tutorial.\n\n**Say and scripted lines**\n- A plain Say line is the speaker's own line: said exactly as written, never answered as if someone else had said it to them.\n- Text in **[square brackets]** is a stage direction: acted out, never read aloud. `[whispering, leaning in] Not here.` makes them whisper \"Not here.\"\n- A small SkyrimNet prompt add-on makes only the named character deliver a director's line, word for word and only once, while everyone else reacts to it.\n\n**Scenes (Scenarios)**\n- Each beat waits until the line before it has actually been spoken.\n- **↻ Reload** picks up scenario files you add or change while the game is running: save a scene into `Data/SKSE/Plugins/SNPlaywright/scenarios/`, press Reload and play it, with no restart. **Paste JSON** and **Copy builder prompt** (have an AI write a scene) are there too.\n- A scene pauses SkyrimNet's GameMaster agent instead of its master switch, and whatever a scene or Director Mode switched off comes back on at the next load.\n\n**Group Director**\n- The **Group** pill cycles **off > followers > nearby**. **Say** with Group on: your line is spoken, then each follower (or everyone nearby) answers it in turn, in their own words. **Narrate** with Group on: describe a moment, such as `[a wolf howls close by]`, and each of them reacts in their own way.\n- Your own row's **⋯** menu: **Prompt all followers**, **Prompt everyone nearby**, and the same in a mood (angry, happy, sad, flirty, playful, scared) with matching gestures.\n- Every character's **⋯** menu: **Emote...** with 70 vanilla gestures (wave, bow, toast, kneel, play the lute and more) that the people around notice and react to, plus **Stop emote** and quick **Mood** buttons.\n\n**Optional buttons** (the installer ticks the ones whose mod is active)\n- **SeverActions**: Give gold, Give item, Take item, Pay Debt, Tie up, Stop fighting, Wait here, Follow me, Frisk body, Loot body.\n- **iActions**: Have a drink, Have a meal, Stumble & fall.\n- **SkyrimNet Paired Animations**: Hug me, and Feed on them (as a vampire).\n- **Bathing in Skyrim - Renewed** + its SkyrimNet plugins: **Followers: bathe** sends every follower in reach off to wash, walking to the nearest water first.\n- **Hours Well Spent**: **Spend time**. Type what you do and for how long (up to 8 hours); the game skips ahead, everyone there remembers it, and you practise a fitting skill.\n- **Wintersun** + Wintersun SkyrimNet Integration: **Summon** brings a god into the scene as a voice, no prayer needed. **God says** makes the god speak exactly what you wrote, out loud in their own voice, to whoever is in To.\n\n**Fixes:** the Sleep and Sleep-talk action descriptions no longer show garbled characters, and the MCM's Require modifier option takes effect straight away.\n\n**Not included:** the original installer's optional SkyrimNet prompt overrides for the sleep extras. They were copies of an older SkyrimNet's prompts and would roll back SkyrimNet 1.4's own. Sleep, Sleep-talk and Wake still work.\n\nThe zip includes the C++ source of the DLL (GPL-3.0). Problems or questions? Open an issue on the GitHub page.",
+  "author": "jayd",
+  "tags": [
+    "director",
+    "scenes",
+    "scenarios",
+    "roleplay",
+    "group",
+    "followers",
+    "narration",
+    "magelight",
+    "ui"
+  ],
+  "nsfw": false,
+  "icon": "mask",
+  "mods": [
+    {
+      "name": "SeverActions.esp",
+      "file": "severactions.esp",
+      "required": false
+    },
+    {
+      "name": "SeverActions - Dirtiness.esp",
+      "file": "severactions - dirtiness.esp",
+      "required": false
+    },
+    {
+      "name": "iActions.esp",
+      "file": "iactions.esp",
+      "required": false
+    },
+    {
+      "name": "SkyrimNet_PairedAnimations.esp",
+      "file": "skyrimnet_pairedanimations.esp",
+      "required": false
+    },
+    {
+      "name": "Bathing in Skyrim.esp",
+      "file": "bathing in skyrim.esp",
+      "required": false
+    },
+    {
+      "name": "HoursWellSpent.esp",
+      "file": "hourswellspent.esp",
+      "required": false
+    },
+    {
+      "name": "WSN_SkyrimNet_Integration.esp",
+      "file": "wsn_skyrimnet_integration.esp",
+      "required": false
+    }
+  ],
+  "languages": [
+    "en"
+  ],
+  "external_url": "https://github.com/JayD-4/playwright-magelight-edition/releases/latest",
+  "version": "0.14.1",
+  "changelog": "First hub listing of the Magelight Edition. Compared with levchimik's Playwright 0.14.0:\n- The panel moved from Prisma UI to Magelight UI (1.11.0 or newer). Your MCM key and Esc close it, and it never blocks other Magelight pages.\n- A \"Nordic gold\" look with bigger text, and a first-run tutorial.\n- Say lines are delivered word for word; text in [square brackets] is acted out, never read aloud.\n- Scenarios: each beat waits for the line before it, and Reload picks up new or changed scene files in game.\n- Group Director: the Group pill (followers / nearby) for Say and Narrate, group prompts and moods, and 70 emotes.\n- Optional buttons for SeverActions, iActions, SkyrimNet Paired Animations, Bathing in Skyrim, Hours Well Spent and Wintersun (Summon, God says).\n- A scene still running at quit no longer leaves NPCs silent after the next launch, and the garbled Sleep action descriptions are fixed."
+}
