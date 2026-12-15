@@ -1,0 +1,28 @@
+{
+  "id": "grimnir.inconsequential-npcs-bio-prompts",
+  "type": "bundle",
+  "title": "Inconsequential NPCs Bio Prompts",
+  "tagline": "NPCsBios for all 94 NPCs from Inconsequential NPCs",
+  "description": "Bios for all 94 NPCs from Inconsequential NPCs with correct RefIDs in file names and bios that reflect the dialogue, family relationships, etc.\n\n(NSFW since original Inconsequential NPCs mod contains addicts and prostitutes).",
+  "author": "grimnir",
+  "tags": [
+    "Inconsequential NPCs",
+    "Bio",
+    "profiles"
+  ],
+  "nsfw": true,
+  "icon": "package",
+  "mods": [
+    {
+      "name": "Inconsequential NPCs.esp",
+      "file": "inconsequential npcs.esp",
+      "required": true
+    }
+  ],
+  "languages": [
+    "en"
+  ],
+  "version": "1.0.0",
+  "changelog": "Initial release",
+  "min_skyrimnet_version": "1.4.2"
+}
