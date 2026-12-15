@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T12:53:15.740Z",
-  "stats_as_of": "2026-12-15T12:53:15.630Z",
+  "generated_at": "2026-12-15T13:18:39.078Z",
+  "stats_as_of": "2026-12-15T13:15:11.112Z",
   "plugins": [
     {
       "id": "plugins/grimnir/inconsequential-npcs-bio-prompts",
@@ -7372,7 +7372,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3884,
+        "downloads": 3885,
         "endorsements": 0
       }
     },
