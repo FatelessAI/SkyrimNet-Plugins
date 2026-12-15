@@ -1,8 +1,59 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T12:18:52.118Z",
-  "stats_as_of": "2026-12-15T12:18:52.064Z",
+  "generated_at": "2026-12-15T12:53:15.740Z",
+  "stats_as_of": "2026-12-15T12:53:15.630Z",
   "plugins": [
+    {
+      "id": "plugins/grimnir/inconsequential-npcs-bio-prompts",
+      "plugin_id": "grimnir.inconsequential-npcs-bio-prompts",
+      "type": "bundle",
+      "title": "Inconsequential NPCs Bio Prompts",
+      "tagline": "NPCsBios for all 94 NPCs from Inconsequential NPCs",
+      "author": "grimnir",
+      "tags": [
+        "Inconsequential NPCs",
+        "Bio",
+        "profiles"
+      ],
+      "nsfw": true,
+      "icon": "package",
+      "mods": [
+        {
+          "name": "Inconsequential NPCs.esp",
+          "file": "inconsequential npcs.esp",
+          "required": true
+        }
+      ],
+      "first_published": "2026-12-15T12:52:41Z",
+      "last_updated": "2026-12-15T12:52:41Z",
+      "version": "1.0.0",
+      "min_skyrimnet_version": "1.4.2",
+      "history": [
+        {
+          "version": "1.0.0",
+          "commit": "d1ceda71db842459de136567336fc5b385f99e5b",
+          "date": "2026-12-15T12:52:41Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "contents": {
+        "triggers": 0,
+        "actions": 0,
+        "prompts": 0,
+        "bios": 94,
+        "knowledge": 0,
+        "entities": 0,
+        "config": 0
+      },
+      "stats": {
+        "downloads": 0,
+        "endorsements": 0
+      }
+    },
     {
       "id": "plugins/tetherball88/m-a-r-a-s-marry-anyone-rule-all-skyrim",
       "plugin_id": "tetherball88.m-a-r-a-s-marry-anyone-rule-all-skyrim",
@@ -5147,7 +5198,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 170,
+        "downloads": 171,
         "endorsements": 3
       }
     },
@@ -5309,7 +5360,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1776,
+        "downloads": 1777,
         "endorsements": 2
       }
     },
@@ -7321,7 +7372,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3883,
+        "downloads": 3884,
         "endorsements": 0
       }
     },
@@ -8446,7 +8497,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2307,
+        "downloads": 2308,
         "endorsements": 1
       }
     },
@@ -8806,7 +8857,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3710,
+        "downloads": 3711,
         "endorsements": 4
       }
     },
@@ -8851,7 +8902,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 737,
+        "downloads": 738,
         "endorsements": 0
       }
     },
@@ -11296,7 +11347,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1308,
+        "downloads": 1309,
         "endorsements": 0
       }
     },
@@ -11386,7 +11437,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3431,
+        "downloads": 3433,
         "endorsements": 6
       }
     },
@@ -11476,7 +11527,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4283,
+        "downloads": 4284,
         "endorsements": 2
       }
     },
