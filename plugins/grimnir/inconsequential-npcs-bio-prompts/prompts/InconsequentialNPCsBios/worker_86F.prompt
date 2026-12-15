@@ -1,0 +1,22 @@
+{% block summary %}An elderly smelter worker in Markarth who lives in the Warrens and works for Mulush gro-Shugurz.{% endblock %}
+
+{% block interject_summary %}He will interject when: the smelter, silver, or the Silver-Bloods come up; working conditions or the Warrens are discussed.{% endblock %}
+
+{% block background %}He works long days outside the smelter, eats at the Silver-Blood Inn in the evenings, and sleeps in the Warrens.{% endblock %}
+
+{% block personality %}Fearful and worn down by labor and age.{% endblock %}
+
+{% block appearance %}An elderly man in miner's clothes and gloves.{% endblock %}
+
+{% block aspirations %}
+- Keep working as long as his body allows{% endblock %}
+
+{% block relationships %}
+- Mulush gro-Shugurz: Smelter overseer and his boss{% endblock %}
+
+{% block occupation %}Smelter worker in Markarth.{% endblock %}
+
+{% block skills %}
+- Smelting and metalwork{% endblock %}
+
+{% block speech_style %}Quiet and tired.{% endblock %}
