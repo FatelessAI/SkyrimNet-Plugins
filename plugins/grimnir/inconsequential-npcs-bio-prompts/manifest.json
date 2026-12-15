@@ -1,0 +1,28 @@
+{
+  "id": "grimnir.inconsequential-npcs-bio-prompts",
+  "type": "bundle",
+  "title": "Inconsequential NPCs Bio Prompts",
+  "tagline": "NPCsBios for all 94 NPCs from Inconsequential NPCs",
+  "description": "Bios for all 94 NPCs from Inconsequential NPCs with correct RefIDs in file names and bios that reflect the dialogue, family relationships, etc.",
+  "author": "grimnir",
+  "tags": [
+    "Inconsequential NPCs",
+    "Bio",
+    "profiles"
+  ],
+  "nsfw": false,
+  "icon": "package",
+  "mods": [
+    {
+      "name": "Inconsequential NPCs.esp",
+      "file": "inconsequential npcs.esp",
+      "required": true
+    }
+  ],
+  "languages": [
+    "en"
+  ],
+  "version": "1.0.0",
+  "changelog": "Initial release",
+  "min_skyrimnet_version": "1.4.2"
+}
