@@ -1,8 +1,234 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T15:18:59.344Z",
-  "stats_as_of": "2026-12-15T15:18:59.264Z",
+  "generated_at": "2026-12-15T16:02:52.769Z",
+  "stats_as_of": "2026-12-15T16:02:52.494Z",
   "plugins": [
+    {
+      "id": "plugins/jayd/playwright-magelight-edition",
+      "plugin_id": "jayd.playwright-magelight-edition",
+      "type": "listing",
+      "title": "Playwright - Magelight Edition",
+      "tagline": "Unofficial Magelight UI port of levchimik's Playwright, the scene-director panel for SkyrimNet: make NPCs say or think exactly what you write, run scenes, and get group reactions.",
+      "author": "jayd",
+      "tags": [
+        "director",
+        "scenes",
+        "scenarios",
+        "roleplay",
+        "group",
+        "followers",
+        "narration",
+        "magelight",
+        "ui"
+      ],
+      "nsfw": false,
+      "icon": "mask",
+      "mods": [
+        {
+          "name": "SeverActions.esp",
+          "file": "severactions.esp",
+          "required": false
+        },
+        {
+          "name": "SeverActions - Dirtiness.esp",
+          "file": "severactions - dirtiness.esp",
+          "required": false
+        },
+        {
+          "name": "iActions.esp",
+          "file": "iactions.esp",
+          "required": false
+        },
+        {
+          "name": "SkyrimNet_PairedAnimations.esp",
+          "file": "skyrimnet_pairedanimations.esp",
+          "required": false
+        },
+        {
+          "name": "Bathing in Skyrim.esp",
+          "file": "bathing in skyrim.esp",
+          "required": false
+        },
+        {
+          "name": "HoursWellSpent.esp",
+          "file": "hourswellspent.esp",
+          "required": false
+        },
+        {
+          "name": "WSN_SkyrimNet_Integration.esp",
+          "file": "wsn_skyrimnet_integration.esp",
+          "required": false
+        }
+      ],
+      "first_published": "2026-12-15T16:01:59Z",
+      "last_updated": "2026-12-15T16:01:59Z",
+      "version": "0.14.1",
+      "history": [
+        {
+          "version": "0.14.1",
+          "commit": "5366799e250908389e577b46113bf62547f77c26",
+          "date": "2026-12-15T16:01:59Z",
+          "changelog": "First hub listing of the Magelight Edition. Compared with levchimik's Playwright 0.14.0:\n- The panel moved from Prisma UI to Magelight UI (1.11.0 or newer). Your MCM key and Esc close it, and it never blocks other Magelight pages.\n- A \"Nordic gold\" look with bigger text, and a first-run tutorial.\n- Say lines are delivered word for word; text in [square brackets] is acted out, never read aloud.\n- Scenarios: each beat waits for the line before it, and Reload picks up new or changed scene files in game.\n- Group Director: the Group pill (followers / nearby) for Say and Narrate, group prompts and moods, and 70 emotes.\n- Optional buttons for SeverActions, iActions, SkyrimNet Paired Animations, Bathing in Skyrim, Hours Well Spent and Wintersun (Summon, God says).\n- A scene still running at quit no longer leaves NPCs silent after the next launch, and the garbled Sleep action descriptions are fixed."
+        }
+      ],
+      "external_url": "https://github.com/JayD-4/playwright-magelight-edition/releases/latest",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "stats": {
+        "downloads": 0,
+        "endorsements": 0
+      }
+    },
+    {
+      "id": "plugins/jykej/familiarity",
+      "plugin_id": "jykej.familiarity",
+      "type": "listing",
+      "title": "Familiarity",
+      "tagline": "NPCs remember when they met you, when they last spoke, and whether they know your name.",
+      "author": "jykej",
+      "tags": [
+        "familiarity"
+      ],
+      "nsfw": false,
+      "icon": "brain",
+      "mods": [],
+      "first_published": "2026-12-15T16:01:39Z",
+      "last_updated": "2026-12-15T16:01:39Z",
+      "version": "0.1.0",
+      "history": [
+        {
+          "version": "0.1.0",
+          "commit": "1793a58203912f8cbf9f2abd32d752ad5c80ad5f",
+          "date": "2026-12-15T16:01:39Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://github.com/JykeJ/Familiarity/releases",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "a3c816f069aa77b67e4e4ab3ff584f6e7f3edf99",
+        "commit": "1793a58203912f8cbf9f2abd32d752ad5c80ad5f",
+        "width": 1376,
+        "height": 768
+      },
+      "stats": {
+        "downloads": 0,
+        "endorsements": 0
+      }
+    },
+    {
+      "id": "plugins/nosimo/skyrimnet-casual-sex",
+      "plugin_id": "nosimo.skyrimnet-casual-sex",
+      "type": "listing",
+      "title": "Skyrimnet Casual Sex",
+      "tagline": "SkyrimNet aware matchmaking",
+      "author": "nosimo",
+      "tags": [
+        "NSFW",
+        "sexlab",
+        "ostim",
+        "sex",
+        "match"
+      ],
+      "nsfw": true,
+      "icon": "heart",
+      "mods": [
+        {
+          "name": "SkyrimNet.esp",
+          "file": "skyrimnet.esp",
+          "required": true
+        },
+        {
+          "name": "SkyrimNet_SexLab.esp",
+          "file": "skyrimnet_sexlab.esp",
+          "required": false
+        },
+        {
+          "name": "OAroused.esp",
+          "file": "oaroused.esp",
+          "required": false
+        },
+        {
+          "name": "OSLAroused.esp",
+          "file": "oslaroused.esp",
+          "required": false
+        },
+        {
+          "name": "SexLabAroused.esm",
+          "file": "sexlabaroused.esm",
+          "required": false
+        },
+        {
+          "name": "SexLab.esm",
+          "file": "sexlab.esm",
+          "required": false
+        }
+      ],
+      "first_published": "2026-12-15T16:01:11Z",
+      "last_updated": "2026-12-15T16:01:11Z",
+      "version": "0.9.0",
+      "history": [
+        {
+          "version": "0.9.0",
+          "commit": "af412ec49af2487f14731a9eb8834d1144c23de9",
+          "date": "2026-12-15T16:01:11Z",
+          "changelog": "Tested and developed with OSL arousal, Sexlab, SkyrimNet Sexlab.  Ostim, SLP+, and other arousal mods functionality requires testing.  Compiled with -VR but untested."
+        }
+      ],
+      "external_url": "https://github.com/Nosimo-SN/SkyrimNet-Casual-Encounters/releases/latest",
+      "image": {
+        "file": "cover.png",
+        "sha": "515431d71ca9d526d0c3aa89297595d6777db724",
+        "commit": "af412ec49af2487f14731a9eb8834d1144c23de9",
+        "width": 1280,
+        "height": 720
+      },
+      "stats": {
+        "downloads": 0,
+        "endorsements": 0
+      }
+    },
+    {
+      "id": "plugins/everythin97/ppa-voices-skyrimnet-compatibility-patch",
+      "plugin_id": "everythin97.ppa-voices-skyrimnet-compatibility-patch",
+      "type": "listing",
+      "title": "PPA Voices - SkyrimNet Compatibility Patch.",
+      "tagline": "PPA, Sexlab, Ostim.",
+      "author": "everythin97",
+      "tags": [],
+      "nsfw": true,
+      "icon": "wrench",
+      "mods": [],
+      "first_published": "2026-12-15T16:01:05Z",
+      "last_updated": "2026-12-15T16:01:05Z",
+      "version": "1.0.0",
+      "history": [
+        {
+          "version": "1.0.0",
+          "commit": "90d9bdc7f965c3bddbad3117992677b145390347",
+          "date": "2026-12-15T16:01:05Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/201669?tab=description",
+      "image": {
+        "file": "cover.png",
+        "sha": "eb5e62a4594b7df27d139fadc5df0ef4958c34f0",
+        "commit": "90d9bdc7f965c3bddbad3117992677b145390347",
+        "width": 1920,
+        "height": 1080
+      },
+      "stats": {
+        "downloads": 0,
+        "endorsements": 0
+      }
+    },
     {
       "id": "plugins/grimnir/inconsequential-npcs-bio-prompts",
       "plugin_id": "grimnir.inconsequential-npcs-bio-prompts",
@@ -698,7 +924,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 288,
+        "downloads": 289,
         "endorsements": 2
       }
     },
@@ -883,7 +1109,7 @@
         "height": 432
       },
       "stats": {
-        "downloads": 557,
+        "downloads": 558,
         "endorsements": 6
       }
     },
@@ -1769,7 +1995,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 287,
+        "downloads": 288,
         "endorsements": 5
       }
     },
@@ -2375,7 +2601,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 305,
+        "downloads": 306,
         "endorsements": 2
       }
     },
@@ -2483,7 +2709,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1936,
+        "downloads": 1938,
         "endorsements": 57
       }
     },
@@ -2572,7 +2798,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 328,
+        "downloads": 329,
         "endorsements": 7
       }
     },
@@ -2648,7 +2874,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 273,
+        "downloads": 274,
         "endorsements": 2
       }
     },
@@ -2882,7 +3108,7 @@
         "height": 928
       },
       "stats": {
-        "downloads": 253,
+        "downloads": 254,
         "endorsements": 3
       }
     },
@@ -2970,7 +3196,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 486,
+        "downloads": 487,
         "endorsements": 1
       }
     },
@@ -3157,7 +3383,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 862,
+        "downloads": 863,
         "endorsements": 12
       }
     },
@@ -3275,7 +3501,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 485,
+        "downloads": 487,
         "endorsements": 7
       }
     },
@@ -3541,7 +3767,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 404,
+        "downloads": 407,
         "endorsements": 2
       }
     },
@@ -3724,7 +3950,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 166,
+        "downloads": 167,
         "endorsements": 0
       }
     },
@@ -5098,7 +5324,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 164,
+        "downloads": 165,
         "endorsements": 1
       }
     },
@@ -5634,7 +5860,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 292,
+        "downloads": 293,
         "endorsements": 3
       }
     },
@@ -5854,7 +6080,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 282,
+        "downloads": 283,
         "endorsements": 5
       }
     },
@@ -6132,7 +6358,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 77,
+        "downloads": 78,
         "endorsements": 0
       }
     },
@@ -6249,7 +6475,7 @@
       ],
       "language": "en",
       "stats": {
-        "downloads": 56,
+        "downloads": 57,
         "endorsements": 0
       }
     },
@@ -6313,7 +6539,7 @@
       ],
       "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/192616",
       "stats": {
-        "downloads": 45,
+        "downloads": 46,
         "endorsements": 0
       }
     },
@@ -6705,7 +6931,7 @@
         "height": 900
       },
       "stats": {
-        "downloads": 404,
+        "downloads": 406,
         "endorsements": 5
       }
     },
@@ -8137,7 +8363,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3169,
+        "downloads": 3170,
         "endorsements": 2
       }
     },
@@ -10897,7 +11123,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1146,
+        "downloads": 1147,
         "endorsements": 0
       }
     },
