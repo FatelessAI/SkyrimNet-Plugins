@@ -18,7 +18,7 @@
     "matchmaking",
     "skyrimnet"
   ],
-  "nsfw": true,
+  "nsfw": false,
   "icon": "characters",
   "mods": [],
   "languages": [
@@ -34,6 +34,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/159033",
-  "version": "2.11.0",
-  "changelog": "## M.A.R.A.S v2.11.0\n\n**Added**\n- **Settings Presets**: Save, export/import, share via clipboard, set a New-Game Default, + 6 built-in presets.\n- **Autonomous NPC-NPC Families & Training**: NPC couples can now have kids and send grown children to guild/college/temple/werewolf academies (SkyrimNet or Classic dice-rolls), + **Scan World Families** & single untracked NPC adoption.\n- **Behind-the-Curtain Child Creation**: Dashboard **Make a Child** + `Expecting -> Infant -> Child` day-timer auto-aging without a fertility mod *(lineage/timer logic only, no belly morphs/animations; requires M.O.R.W.H.A to spawn physical kids)*.\n- **Quest Child Protection**: Blocks adoption, relocation, and training for quest-active kids (+ Fjotra unlock toggle).\n- **SkyrimNet**: Separate `matchmaking` & `evaluations` LLM model slots in `MARAS.yaml`.\n\n**Fixed**\n- Stricter **FMR** detection + UI warning for unsupported legacy *Fertility Mode v3*.\n- Baby animals, creatures, custom races & petite followers are no longer misclassified as children.\n- Safe placed-child despawn for training, *\"Partner Away\"* stuck-quest fix, and SkyrimNet prompt fix."
+  "version": "2.11.1",
+  "changelog": "M.A.R.A.S v2.11.1\n\nFixed Startup Freeze: Fixed an infinite freeze before the main menu on load orders with malformed third-party race plugins (circular race armor inheritance, e.g. broken summon race tweaks).\nSimplified Child Detection: Replaced v2.11.0's complex heuristics with straightforward Skyrim record checks (Child race flag, vanilla child races, child-sized races with child voices/chargen presets such as RS Elven and Beast Children, Hearthfire adoption faction, and child class/voice on non-vanilla-adult races). M.A.R.A.S will no longer try to guess around misconfigured third-party mods that author children to look like adults across their flags and properties.\nFixed Hroki: Vanilla adult Hroki in Markarth is no longer misclassified as a child when a mod restores her vanilla Child class record.\nAdded FDE Aela Patch: Added FDE Aela.esp proposal gating to FollowerDialogueExpansionTypesOverride.json."
 }
