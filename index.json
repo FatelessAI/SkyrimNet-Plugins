@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T03:12:35.854Z",
-  "stats_as_of": "2026-12-16T03:11:51.175Z",
+  "generated_at": "2026-12-16T03:18:47.370Z",
+  "stats_as_of": "2026-12-16T03:17:52.131Z",
   "plugins": [
     {
       "id": "plugins/nosimo/partyframes-light",
@@ -316,7 +316,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 11,
+        "downloads": 12,
         "endorsements": 0
       }
     },
@@ -764,7 +764,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 312,
+        "downloads": 313,
         "endorsements": 0
       }
     },
@@ -1447,7 +1447,7 @@
         "height": 688
       },
       "stats": {
-        "downloads": 228,
+        "downloads": 229,
         "endorsements": 0
       }
     },
@@ -1948,7 +1948,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1080,
+        "downloads": 1081,
         "endorsements": 18
       }
     },
@@ -2007,7 +2007,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 289,
+        "downloads": 290,
         "endorsements": 5
       }
     },
@@ -3256,7 +3256,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 326,
+        "downloads": 327,
         "endorsements": 1
       }
     },
