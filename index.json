@@ -1,8 +1,99 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T05:18:43.112Z",
-  "stats_as_of": "2026-12-16T05:18:43.021Z",
+  "generated_at": "2026-12-16T06:11:31.328Z",
+  "stats_as_of": "2026-12-16T06:09:43.507Z",
   "plugins": [
+    {
+      "id": "plugins/jayd/playwright-magelight-edition",
+      "plugin_id": "jayd.playwright-magelight-edition",
+      "type": "listing",
+      "title": "Playwright - Magelight Edition",
+      "tagline": "Magelight UI port of levchimik's Playwright, the scene-director panel for SkyrimNet: make NPCs say or think exactly what you write, run scenes, and get group reactions.",
+      "author": "jayd",
+      "tags": [
+        "director",
+        "scenes",
+        "scenarios",
+        "roleplay",
+        "group",
+        "followers",
+        "narration",
+        "magelight",
+        "ui"
+      ],
+      "nsfw": false,
+      "icon": "mask",
+      "mods": [
+        {
+          "name": "SeverActions.esp",
+          "file": "severactions.esp",
+          "required": false
+        },
+        {
+          "name": "SeverActions - Dirtiness.esp",
+          "file": "severactions - dirtiness.esp",
+          "required": false
+        },
+        {
+          "name": "iActions.esp",
+          "file": "iactions.esp",
+          "required": false
+        },
+        {
+          "name": "SkyrimNet_PairedAnimations.esp",
+          "file": "skyrimnet_pairedanimations.esp",
+          "required": false
+        },
+        {
+          "name": "Bathing in Skyrim.esp",
+          "file": "bathing in skyrim.esp",
+          "required": false
+        },
+        {
+          "name": "HoursWellSpent.esp",
+          "file": "hourswellspent.esp",
+          "required": false
+        },
+        {
+          "name": "WSN_SkyrimNet_Integration.esp",
+          "file": "wsn_skyrimnet_integration.esp",
+          "required": false
+        }
+      ],
+      "first_published": "2026-12-15T16:01:59Z",
+      "last_updated": "2026-12-16T06:10:46Z",
+      "version": "0.14.4",
+      "history": [
+        {
+          "version": "0.14.4",
+          "commit": "fb2094a62a9e21211b5d882cd5dc60afd7fadc54",
+          "date": "2026-12-16T06:10:46Z",
+          "changelog": "Changes since 0.14.1:\n\n0.14.4\n- New \"Ad-lib\" pill next to Transform on the panel. Off (the default): a character says your Say line exactly as written and nothing more, so a character you voice yourself no longer adds sentences of their own. On: they say your line first, then may add a sentence or two, as before.\n- The tutorial now covers Ad-lib and Write with AI. If you took the tour in an earlier version, a one-time \"What's new\" card shows you just the new parts.\n\n0.14.3\n- Write with AI in Scenarios: describe a scene in a sentence or two and SkyrimNet's AI writes the whole scene in game, using the people nearby, their bios and what has happened lately. The finished scene is saved and ready to play.\n- Pick the length: Short (about 6 beats), Normal (10 to 14), Long (about 25) or Very long (about 40). Long scenes are written in parts, so they work even with models that keep their replies short.\n- Choose the AI that writes scenes on SkyrimNet's AI > LLMs page (row playwright_scene_writer).\n- Copy builder prompt is far smaller on big load orders (about 60 KB instead of 460 KB).\n- A red banner on the panel warns you if prompt copies from the original Playwright's \"Full\" install are still active in your SkyrimNet (they can break memories and dialogue) and names them, so you can delete them.\n- The GPL licence text is now included in the download.\n\n0.14.2\n- QuickLoot IE works again while the panel is closed. The panel's page now hides when the panel is closed, so it no longer blocks mods that pause while a menu is open. While Director Mode's red light or a log you keep open is on screen, those mods stay paused."
+        },
+        {
+          "version": "0.14.1",
+          "commit": "5366799e250908389e577b46113bf62547f77c26",
+          "date": "2026-12-15T16:01:59Z",
+          "changelog": "First hub listing of the Magelight Edition. Compared with levchimik's Playwright 0.14.0:\n- The panel moved from Prisma UI to Magelight UI (1.11.0 or newer). Your MCM key and Esc close it, and it never blocks other Magelight pages.\n- A \"Nordic gold\" look with bigger text, and a first-run tutorial.\n- Say lines are delivered word for word; text in [square brackets] is acted out, never read aloud.\n- Scenarios: each beat waits for the line before it, and Reload picks up new or changed scene files in game.\n- Group Director: the Group pill (followers / nearby) for Say and Narrate, group prompts and moods, and 70 emotes.\n- Optional buttons for SeverActions, iActions, SkyrimNet Paired Animations, Bathing in Skyrim, Hours Well Spent and Wintersun (Summon, God says).\n- A scene still running at quit no longer leaves NPCs silent after the next launch, and the garbled Sleep action descriptions are fixed."
+        }
+      ],
+      "external_url": "https://github.com/JayD-4/playwright-magelight-edition/releases/latest",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "d99221dfc84d129fba7b1fa3659bbc1478ddbd35",
+        "commit": "fb2094a62a9e21211b5d882cd5dc60afd7fadc54",
+        "width": 1920,
+        "height": 1080
+      },
+      "stats": {
+        "downloads": 22,
+        "endorsements": 0
+      }
+    },
     {
       "id": "plugins/nosimo/partyframes-light",
       "plugin_id": "nosimo.partyframes-light",
@@ -91,84 +182,6 @@
       },
       "stats": {
         "downloads": 107,
-        "endorsements": 0
-      }
-    },
-    {
-      "id": "plugins/jayd/playwright-magelight-edition",
-      "plugin_id": "jayd.playwright-magelight-edition",
-      "type": "listing",
-      "title": "Playwright - Magelight Edition",
-      "tagline": "Unofficial Magelight UI port of levchimik's Playwright, the scene-director panel for SkyrimNet: make NPCs say or think exactly what you write, run scenes, and get group reactions.",
-      "author": "jayd",
-      "tags": [
-        "director",
-        "scenes",
-        "scenarios",
-        "roleplay",
-        "group",
-        "followers",
-        "narration",
-        "magelight",
-        "ui"
-      ],
-      "nsfw": false,
-      "icon": "mask",
-      "mods": [
-        {
-          "name": "SeverActions.esp",
-          "file": "severactions.esp",
-          "required": false
-        },
-        {
-          "name": "SeverActions - Dirtiness.esp",
-          "file": "severactions - dirtiness.esp",
-          "required": false
-        },
-        {
-          "name": "iActions.esp",
-          "file": "iactions.esp",
-          "required": false
-        },
-        {
-          "name": "SkyrimNet_PairedAnimations.esp",
-          "file": "skyrimnet_pairedanimations.esp",
-          "required": false
-        },
-        {
-          "name": "Bathing in Skyrim.esp",
-          "file": "bathing in skyrim.esp",
-          "required": false
-        },
-        {
-          "name": "HoursWellSpent.esp",
-          "file": "hourswellspent.esp",
-          "required": false
-        },
-        {
-          "name": "WSN_SkyrimNet_Integration.esp",
-          "file": "wsn_skyrimnet_integration.esp",
-          "required": false
-        }
-      ],
-      "first_published": "2026-12-15T16:01:59Z",
-      "last_updated": "2026-12-15T16:01:59Z",
-      "version": "0.14.1",
-      "history": [
-        {
-          "version": "0.14.1",
-          "commit": "5366799e250908389e577b46113bf62547f77c26",
-          "date": "2026-12-15T16:01:59Z",
-          "changelog": "First hub listing of the Magelight Edition. Compared with levchimik's Playwright 0.14.0:\n- The panel moved from Prisma UI to Magelight UI (1.11.0 or newer). Your MCM key and Esc close it, and it never blocks other Magelight pages.\n- A \"Nordic gold\" look with bigger text, and a first-run tutorial.\n- Say lines are delivered word for word; text in [square brackets] is acted out, never read aloud.\n- Scenarios: each beat waits for the line before it, and Reload picks up new or changed scene files in game.\n- Group Director: the Group pill (followers / nearby) for Say and Narrate, group prompts and moods, and 70 emotes.\n- Optional buttons for SeverActions, iActions, SkyrimNet Paired Animations, Bathing in Skyrim, Hours Well Spent and Wintersun (Summon, God says).\n- A scene still running at quit no longer leaves NPCs silent after the next launch, and the garbled Sleep action descriptions are fixed."
-        }
-      ],
-      "external_url": "https://github.com/JayD-4/playwright-magelight-edition/releases/latest",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "stats": {
-        "downloads": 22,
         "endorsements": 0
       }
     },
@@ -3395,7 +3408,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 865,
+        "downloads": 866,
         "endorsements": 12
       }
     },
@@ -4744,7 +4757,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 73,
+        "downloads": 74,
         "endorsements": 0
       }
     },
@@ -5392,7 +5405,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 601,
+        "downloads": 602,
         "endorsements": 6
       }
     },
@@ -5517,7 +5530,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1284,
+        "downloads": 1285,
         "endorsements": 0
       }
     },
@@ -7250,7 +7263,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3584,
+        "downloads": 3586,
         "endorsements": 2
       }
     },
@@ -7295,7 +7308,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1798,
+        "downloads": 1799,
         "endorsements": 0
       }
     },
@@ -7385,7 +7398,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 6279,
+        "downloads": 6280,
         "endorsements": 6
       }
     },
@@ -7610,7 +7623,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3913,
+        "downloads": 3915,
         "endorsements": 0
       }
     },
@@ -7880,7 +7893,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1498,
+        "downloads": 1499,
         "endorsements": 1
       }
     },
@@ -8060,7 +8073,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 199,
+        "downloads": 200,
         "endorsements": 0
       }
     },
@@ -8735,7 +8748,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2321,
+        "downloads": 2322,
         "endorsements": 1
       }
     },
@@ -9095,7 +9108,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3749,
+        "downloads": 3750,
         "endorsements": 4
       }
     },
@@ -9320,7 +9333,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2476,
+        "downloads": 2477,
         "endorsements": 2
       }
     },
@@ -11630,7 +11643,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 78,
+        "downloads": 79,
         "endorsements": 0
       }
     },
@@ -11675,7 +11688,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3459,
+        "downloads": 3460,
         "endorsements": 6
       }
     },
@@ -11765,7 +11778,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4324,
+        "downloads": 4326,
         "endorsements": 2
       }
     },
@@ -12620,7 +12633,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 687,
+        "downloads": 688,
         "endorsements": 1
       }
     },
@@ -12800,7 +12813,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4401,
+        "downloads": 4402,
         "endorsements": 2
       }
     },
@@ -13070,7 +13083,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3665,
+        "downloads": 3667,
         "endorsements": 2
       }
     },
@@ -14375,7 +14388,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 900,
+        "downloads": 901,
         "endorsements": 0
       }
     },
@@ -14420,7 +14433,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2236,
+        "downloads": 2237,
         "endorsements": 0
       }
     },
@@ -15680,7 +15693,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2053,
+        "downloads": 2054,
         "endorsements": 2
       }
     },
@@ -16220,7 +16233,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5244,
+        "downloads": 5245,
         "endorsements": 2
       }
     },
