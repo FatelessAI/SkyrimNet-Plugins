@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T10:18:44.541Z",
-  "stats_as_of": "2026-12-16T10:14:11.443Z",
+  "generated_at": "2026-12-16T11:18:51.971Z",
+  "stats_as_of": "2026-12-16T11:18:51.910Z",
   "plugins": [
     {
       "id": "plugins/jayd/playwright-magelight-edition",
@@ -181,7 +181,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 108,
+        "downloads": 109,
         "endorsements": 0
       }
     },
@@ -5530,7 +5530,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1285,
+        "downloads": 1286,
         "endorsements": 0
       }
     },
@@ -5611,7 +5611,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1801,
+        "downloads": 1803,
         "endorsements": 2
       }
     },
@@ -6618,7 +6618,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1474,
+        "downloads": 1476,
         "endorsements": 6
       }
     },
@@ -7032,7 +7032,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 881,
+        "downloads": 882,
         "endorsements": 1
       }
     },
@@ -7263,7 +7263,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3593,
+        "downloads": 3594,
         "endorsements": 3
       }
     },
@@ -8748,7 +8748,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2325,
+        "downloads": 2326,
         "endorsements": 1
       }
     },
@@ -16233,7 +16233,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5251,
+        "downloads": 5252,
         "endorsements": 2
       }
     },
