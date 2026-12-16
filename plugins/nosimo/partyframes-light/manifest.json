@@ -25,6 +25,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://github.com/Nosimo-SN/PartyFrames-Light/releases/latest",
-  "version": "0.4.8",
-  "changelog": "__Magelight main menu card added, requires Magelight UI 1.11+__\n* Settings keybind is unset on fresh install, existing keybinds remain, clear keybind buttons added\n* SKSE menu framework for setting keybind remains (soft dependancy, optional)"
+  "version": "0.4.9",
+  "changelog": "-Recruited companions now stay in the frames when combat, waiting or sandboxing interrupts their current follow package. \n-Follow membership is checked independently of the running package. \n-Dismissed companions disappear when their membership clears; roster or teammate status alone still does not qualify an actor.\n-Uses SeverActions' player follow link and standard current-follower recruitment state.\n-Preserves casual follower settings, companions-only mode, horse and surveillance exclusions, and optional summons.\n-Adds severFollowLink and currentFollower diagnostics to PartyLight.log."
 }
