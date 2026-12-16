@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T13:19:02.504Z",
-  "stats_as_of": "2026-12-16T13:19:02.455Z",
+  "generated_at": "2026-12-16T14:18:56.034Z",
+  "stats_as_of": "2026-12-16T14:18:55.925Z",
   "plugins": [
     {
       "id": "plugins/severause/severactions",
@@ -113,7 +113,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1947,
+        "downloads": 1949,
         "endorsements": 57
       }
     },
@@ -348,7 +348,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 109,
+        "downloads": 110,
         "endorsements": 0
       }
     },
@@ -389,7 +389,7 @@
         "height": 768
       },
       "stats": {
-        "downloads": 25,
+        "downloads": 26,
         "endorsements": 0
       }
     },
@@ -461,7 +461,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 14,
+        "downloads": 18,
         "endorsements": 0
       }
     },
@@ -2128,7 +2128,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1082,
+        "downloads": 1083,
         "endorsements": 18
       }
     },
@@ -2437,7 +2437,7 @@
         "height": 1008
       },
       "stats": {
-        "downloads": 342,
+        "downloads": 343,
         "endorsements": 3
       }
     },
@@ -2718,7 +2718,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 811,
+        "downloads": 813,
         "endorsements": 14
       }
     },
@@ -2882,7 +2882,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 332,
+        "downloads": 333,
         "endorsements": 7
       }
     },
@@ -3091,7 +3091,7 @@
         "height": 864
       },
       "stats": {
-        "downloads": 740,
+        "downloads": 741,
         "endorsements": 11
       }
     },
@@ -3467,7 +3467,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 866,
+        "downloads": 867,
         "endorsements": 12
       }
     },
@@ -3754,7 +3754,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 147,
+        "downloads": 148,
         "endorsements": 3
       }
     },
@@ -4249,7 +4249,7 @@
         "height": 1008
       },
       "stats": {
-        "downloads": 178,
+        "downloads": 179,
         "endorsements": 1
       }
     },
@@ -4719,7 +4719,7 @@
         "height": 1008
       },
       "stats": {
-        "downloads": 281,
+        "downloads": 282,
         "endorsements": 3
       }
     },
@@ -5623,7 +5623,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1803,
+        "downloads": 1804,
         "endorsements": 2
       }
     },
@@ -6478,7 +6478,7 @@
         "height": 911
       },
       "stats": {
-        "downloads": 89,
+        "downloads": 90,
         "endorsements": 0
       }
     },
@@ -6546,7 +6546,7 @@
       ],
       "language": "en",
       "stats": {
-        "downloads": 44,
+        "downloads": 45,
         "endorsements": 0
       }
     },
@@ -6576,7 +6576,7 @@
       ],
       "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/192616",
       "stats": {
-        "downloads": 47,
+        "downloads": 48,
         "endorsements": 0
       }
     },
@@ -7410,7 +7410,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 6285,
+        "downloads": 6287,
         "endorsements": 6
       }
     },
@@ -8085,7 +8085,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 200,
+        "downloads": 201,
         "endorsements": 0
       }
     },
@@ -11700,7 +11700,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3463,
+        "downloads": 3465,
         "endorsements": 6
       }
     },
@@ -12825,7 +12825,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4406,
+        "downloads": 4407,
         "endorsements": 2
       }
     },
@@ -14355,7 +14355,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 73,
+        "downloads": 74,
         "endorsements": 0
       }
     },
