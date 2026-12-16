@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T09:18:48.295Z",
-  "stats_as_of": "2026-12-16T09:18:48.243Z",
+  "generated_at": "2026-12-16T09:53:21.546Z",
+  "stats_as_of": "2026-12-16T09:53:21.459Z",
   "plugins": [
     {
       "id": "plugins/jayd/playwright-magelight-edition",
@@ -2734,7 +2734,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1943,
+        "downloads": 1944,
         "endorsements": 57
       }
     },
@@ -3032,7 +3032,7 @@
         "height": 864
       },
       "stats": {
-        "downloads": 739,
+        "downloads": 740,
         "endorsements": 11
       }
     },
@@ -5405,7 +5405,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 603,
+        "downloads": 604,
         "endorsements": 6
       }
     },
@@ -7263,7 +7263,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3592,
+        "downloads": 3593,
         "endorsements": 3
       }
     },
@@ -8748,7 +8748,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2324,
+        "downloads": 2325,
         "endorsements": 1
       }
     },
@@ -9108,7 +9108,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3754,
+        "downloads": 3755,
         "endorsements": 4
       }
     },
@@ -11778,7 +11778,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4330,
+        "downloads": 4331,
         "endorsements": 2
       }
     },
@@ -12633,7 +12633,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 690,
+        "downloads": 691,
         "endorsements": 1
       }
     },
@@ -13083,7 +13083,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3672,
+        "downloads": 3673,
         "endorsements": 2
       }
     },
@@ -15693,7 +15693,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2056,
+        "downloads": 2057,
         "endorsements": 2
       }
     },
@@ -15738,7 +15738,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 468,
+        "downloads": 469,
         "endorsements": 0
       }
     },
@@ -16233,7 +16233,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5250,
+        "downloads": 5251,
         "endorsements": 2
       }
     },
