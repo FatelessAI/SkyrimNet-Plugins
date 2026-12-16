@@ -1,8 +1,105 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T18:18:50.849Z",
-  "stats_as_of": "2026-12-16T18:18:50.791Z",
+  "generated_at": "2026-12-16T18:39:32.020Z",
+  "stats_as_of": "2026-12-16T18:39:22.060Z",
   "plugins": [
+    {
+      "id": "plugins/jayd/playwright-magelight-edition",
+      "plugin_id": "jayd.playwright-magelight-edition",
+      "type": "listing",
+      "title": "Playwright - Magelight Edition",
+      "tagline": "Magelight UI port of levchimik's Playwright, the scene-director panel for SkyrimNet: make NPCs say or think exactly what you write, run scenes, and get group reactions.",
+      "author": "jayd",
+      "tags": [
+        "director",
+        "scenes",
+        "scenarios",
+        "roleplay",
+        "group",
+        "followers",
+        "narration",
+        "magelight",
+        "ui"
+      ],
+      "nsfw": false,
+      "icon": "mask",
+      "mods": [
+        {
+          "name": "SeverActions.esp",
+          "file": "severactions.esp",
+          "required": false
+        },
+        {
+          "name": "SeverActions - Dirtiness.esp",
+          "file": "severactions - dirtiness.esp",
+          "required": false
+        },
+        {
+          "name": "iActions.esp",
+          "file": "iactions.esp",
+          "required": false
+        },
+        {
+          "name": "SkyrimNet_PairedAnimations.esp",
+          "file": "skyrimnet_pairedanimations.esp",
+          "required": false
+        },
+        {
+          "name": "Bathing in Skyrim.esp",
+          "file": "bathing in skyrim.esp",
+          "required": false
+        },
+        {
+          "name": "HoursWellSpent.esp",
+          "file": "hourswellspent.esp",
+          "required": false
+        },
+        {
+          "name": "WSN_SkyrimNet_Integration.esp",
+          "file": "wsn_skyrimnet_integration.esp",
+          "required": false
+        }
+      ],
+      "first_published": "2026-12-15T16:01:59Z",
+      "last_updated": "2026-12-16T18:38:49Z",
+      "version": "0.14.5",
+      "history": [
+        {
+          "version": "0.14.5",
+          "commit": "0dd508a692fbf7e9d6606e0dfeb29a2a1951ba61",
+          "date": "2026-12-16T18:38:49Z",
+          "changelog": "Playwright - Magelight Edition 0.14.5\n\nStage directions now reach the voice\n- Text in [square brackets] in a Say line is a stage direction, and its tone now carries into the voice. With a voice that takes tone tags (Inworld or ElevenLabs voices using audio tags), \"[shouts angrily] Get out!\" is spoken angrily.\n- Before, the character dropped the direction entirely, voice tag included, so bracketed lines came out flat while plain lines kept their tone.\n- Words outside the brackets are still said exactly as written, and with Ad-lib off nothing is added.\n- Only the controller script changes. The DLL, the panel and the SkyrimNet prompts are the same as in 0.14.4. Update over 0.14.4; existing saves carry on."
+        },
+        {
+          "version": "0.14.4",
+          "commit": "fb2094a62a9e21211b5d882cd5dc60afd7fadc54",
+          "date": "2026-12-16T06:10:46Z",
+          "changelog": "Changes since 0.14.1:\n\n0.14.4\n- New \"Ad-lib\" pill next to Transform on the panel. Off (the default): a character says your Say line exactly as written and nothing more, so a character you voice yourself no longer adds sentences of their own. On: they say your line first, then may add a sentence or two, as before.\n- The tutorial now covers Ad-lib and Write with AI. If you took the tour in an earlier version, a one-time \"What's new\" card shows you just the new parts.\n\n0.14.3\n- Write with AI in Scenarios: describe a scene in a sentence or two and SkyrimNet's AI writes the whole scene in game, using the people nearby, their bios and what has happened lately. The finished scene is saved and ready to play.\n- Pick the length: Short (about 6 beats), Normal (10 to 14), Long (about 25) or Very long (about 40). Long scenes are written in parts, so they work even with models that keep their replies short.\n- Choose the AI that writes scenes on SkyrimNet's AI > LLMs page (row playwright_scene_writer).\n- Copy builder prompt is far smaller on big load orders (about 60 KB instead of 460 KB).\n- A red banner on the panel warns you if prompt copies from the original Playwright's \"Full\" install are still active in your SkyrimNet (they can break memories and dialogue) and names them, so you can delete them.\n- The GPL licence text is now included in the download.\n\n0.14.2\n- QuickLoot IE works again while the panel is closed. The panel's page now hides when the panel is closed, so it no longer blocks mods that pause while a menu is open. While Director Mode's red light or a log you keep open is on screen, those mods stay paused."
+        },
+        {
+          "version": "0.14.1",
+          "commit": "5366799e250908389e577b46113bf62547f77c26",
+          "date": "2026-12-15T16:01:59Z",
+          "changelog": "First hub listing of the Magelight Edition. Compared with levchimik's Playwright 0.14.0:\n- The panel moved from Prisma UI to Magelight UI (1.11.0 or newer). Your MCM key and Esc close it, and it never blocks other Magelight pages.\n- A \"Nordic gold\" look with bigger text, and a first-run tutorial.\n- Say lines are delivered word for word; text in [square brackets] is acted out, never read aloud.\n- Scenarios: each beat waits for the line before it, and Reload picks up new or changed scene files in game.\n- Group Director: the Group pill (followers / nearby) for Say and Narrate, group prompts and moods, and 70 emotes.\n- Optional buttons for SeverActions, iActions, SkyrimNet Paired Animations, Bathing in Skyrim, Hours Well Spent and Wintersun (Summon, God says).\n- A scene still running at quit no longer leaves NPCs silent after the next launch, and the garbled Sleep action descriptions are fixed."
+        }
+      ],
+      "external_url": "https://github.com/JayD-4/playwright-magelight-edition/releases/latest",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "d99221dfc84d129fba7b1fa3659bbc1478ddbd35",
+        "commit": "fb2094a62a9e21211b5d882cd5dc60afd7fadc54",
+        "width": 1920,
+        "height": 1080
+      },
+      "stats": {
+        "downloads": 30,
+        "endorsements": 0
+      }
+    },
     {
       "id": "plugins/severause/severactions",
       "plugin_id": "severause.severactions",
@@ -113,7 +210,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1959,
+        "downloads": 1961,
         "endorsements": 57
       }
     },
@@ -166,98 +263,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 188,
-        "endorsements": 0
-      }
-    },
-    {
-      "id": "plugins/jayd/playwright-magelight-edition",
-      "plugin_id": "jayd.playwright-magelight-edition",
-      "type": "listing",
-      "title": "Playwright - Magelight Edition",
-      "tagline": "Magelight UI port of levchimik's Playwright, the scene-director panel for SkyrimNet: make NPCs say or think exactly what you write, run scenes, and get group reactions.",
-      "author": "jayd",
-      "tags": [
-        "director",
-        "scenes",
-        "scenarios",
-        "roleplay",
-        "group",
-        "followers",
-        "narration",
-        "magelight",
-        "ui"
-      ],
-      "nsfw": false,
-      "icon": "mask",
-      "mods": [
-        {
-          "name": "SeverActions.esp",
-          "file": "severactions.esp",
-          "required": false
-        },
-        {
-          "name": "SeverActions - Dirtiness.esp",
-          "file": "severactions - dirtiness.esp",
-          "required": false
-        },
-        {
-          "name": "iActions.esp",
-          "file": "iactions.esp",
-          "required": false
-        },
-        {
-          "name": "SkyrimNet_PairedAnimations.esp",
-          "file": "skyrimnet_pairedanimations.esp",
-          "required": false
-        },
-        {
-          "name": "Bathing in Skyrim.esp",
-          "file": "bathing in skyrim.esp",
-          "required": false
-        },
-        {
-          "name": "HoursWellSpent.esp",
-          "file": "hourswellspent.esp",
-          "required": false
-        },
-        {
-          "name": "WSN_SkyrimNet_Integration.esp",
-          "file": "wsn_skyrimnet_integration.esp",
-          "required": false
-        }
-      ],
-      "first_published": "2026-12-15T16:01:59Z",
-      "last_updated": "2026-12-16T06:10:46Z",
-      "version": "0.14.4",
-      "history": [
-        {
-          "version": "0.14.4",
-          "commit": "fb2094a62a9e21211b5d882cd5dc60afd7fadc54",
-          "date": "2026-12-16T06:10:46Z",
-          "changelog": "Changes since 0.14.1:\n\n0.14.4\n- New \"Ad-lib\" pill next to Transform on the panel. Off (the default): a character says your Say line exactly as written and nothing more, so a character you voice yourself no longer adds sentences of their own. On: they say your line first, then may add a sentence or two, as before.\n- The tutorial now covers Ad-lib and Write with AI. If you took the tour in an earlier version, a one-time \"What's new\" card shows you just the new parts.\n\n0.14.3\n- Write with AI in Scenarios: describe a scene in a sentence or two and SkyrimNet's AI writes the whole scene in game, using the people nearby, their bios and what has happened lately. The finished scene is saved and ready to play.\n- Pick the length: Short (about 6 beats), Normal (10 to 14), Long (about 25) or Very long (about 40). Long scenes are written in parts, so they work even with models that keep their replies short.\n- Choose the AI that writes scenes on SkyrimNet's AI > LLMs page (row playwright_scene_writer).\n- Copy builder prompt is far smaller on big load orders (about 60 KB instead of 460 KB).\n- A red banner on the panel warns you if prompt copies from the original Playwright's \"Full\" install are still active in your SkyrimNet (they can break memories and dialogue) and names them, so you can delete them.\n- The GPL licence text is now included in the download.\n\n0.14.2\n- QuickLoot IE works again while the panel is closed. The panel's page now hides when the panel is closed, so it no longer blocks mods that pause while a menu is open. While Director Mode's red light or a log you keep open is on screen, those mods stay paused."
-        },
-        {
-          "version": "0.14.1",
-          "commit": "5366799e250908389e577b46113bf62547f77c26",
-          "date": "2026-12-15T16:01:59Z",
-          "changelog": "First hub listing of the Magelight Edition. Compared with levchimik's Playwright 0.14.0:\n- The panel moved from Prisma UI to Magelight UI (1.11.0 or newer). Your MCM key and Esc close it, and it never blocks other Magelight pages.\n- A \"Nordic gold\" look with bigger text, and a first-run tutorial.\n- Say lines are delivered word for word; text in [square brackets] is acted out, never read aloud.\n- Scenarios: each beat waits for the line before it, and Reload picks up new or changed scene files in game.\n- Group Director: the Group pill (followers / nearby) for Say and Narrate, group prompts and moods, and 70 emotes.\n- Optional buttons for SeverActions, iActions, SkyrimNet Paired Animations, Bathing in Skyrim, Hours Well Spent and Wintersun (Summon, God says).\n- A scene still running at quit no longer leaves NPCs silent after the next launch, and the garbled Sleep action descriptions are fixed."
-        }
-      ],
-      "external_url": "https://github.com/JayD-4/playwright-magelight-edition/releases/latest",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.png",
-        "sha": "d99221dfc84d129fba7b1fa3659bbc1478ddbd35",
-        "commit": "fb2094a62a9e21211b5d882cd5dc60afd7fadc54",
-        "width": 1920,
-        "height": 1080
-      },
-      "stats": {
-        "downloads": 30,
+        "downloads": 189,
         "endorsements": 0
       }
     },
@@ -1512,7 +1518,7 @@
         "height": 768
       },
       "stats": {
-        "downloads": 352,
+        "downloads": 353,
         "endorsements": 2
       }
     },
@@ -2609,7 +2615,7 @@
         "height": 760
       },
       "stats": {
-        "downloads": 557,
+        "downloads": 558,
         "endorsements": 2
       }
     },
@@ -7566,7 +7572,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3930,
+        "downloads": 3931,
         "endorsements": 0
       }
     },
@@ -8691,7 +8697,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2332,
+        "downloads": 2333,
         "endorsements": 1
       }
     },
