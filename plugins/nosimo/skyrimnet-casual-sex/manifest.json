@@ -48,6 +48,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://github.com/Nosimo-SN/SkyrimNet-Casual-Encounters/releases/latest",
-  "version": "0.9.0",
-  "changelog": "Tested and developed with OSL arousal, Sexlab, SkyrimNet Sexlab.  Ostim, SLP+, and other arousal mods functionality requires testing.  Compiled with -VR but untested."
+  "version": "0.9.1",
+  "changelog": "Changed\n\nBuilt on CommonLibSSE-NG 20.1.0 (was 3.7.0). SE, AE 1.6.x and VR still use the same DLL."
 }
