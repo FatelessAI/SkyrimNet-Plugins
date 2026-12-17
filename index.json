@@ -1,8 +1,86 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T00:18:46.819Z",
-  "stats_as_of": "2026-12-17T00:14:22.921Z",
+  "generated_at": "2026-12-17T00:21:08.833Z",
+  "stats_as_of": "2026-12-17T00:20:54.686Z",
   "plugins": [
+    {
+      "id": "plugins/nosimo/skyrimnet-casual-sex",
+      "plugin_id": "nosimo.skyrimnet-casual-sex",
+      "type": "listing",
+      "title": "Skyrimnet Casual Sex",
+      "tagline": "SkyrimNet aware matchmaking",
+      "author": "nosimo",
+      "tags": [
+        "NSFW",
+        "sexlab",
+        "ostim",
+        "sex",
+        "match"
+      ],
+      "nsfw": true,
+      "icon": "heart",
+      "mods": [
+        {
+          "name": "SkyrimNet.esp",
+          "file": "skyrimnet.esp",
+          "required": true
+        },
+        {
+          "name": "SkyrimNet_SexLab.esp",
+          "file": "skyrimnet_sexlab.esp",
+          "required": false
+        },
+        {
+          "name": "OAroused.esp",
+          "file": "oaroused.esp",
+          "required": false
+        },
+        {
+          "name": "OSLAroused.esp",
+          "file": "oslaroused.esp",
+          "required": false
+        },
+        {
+          "name": "SexLabAroused.esm",
+          "file": "sexlabaroused.esm",
+          "required": false
+        },
+        {
+          "name": "SexLab.esm",
+          "file": "sexlab.esm",
+          "required": false
+        }
+      ],
+      "first_published": "2026-12-15T16:01:11Z",
+      "last_updated": "2026-12-17T00:20:20Z",
+      "version": "0.9.1",
+      "history": [
+        {
+          "version": "0.9.1",
+          "commit": "c4a3463dfc643a9c8a2653b710f62756fcbb3ef1",
+          "date": "2026-12-17T00:20:20Z",
+          "changelog": "Changed\n\nBuilt on CommonLibSSE-NG 20.1.0 (was 3.7.0). SE, AE 1.6.x and VR still use the same DLL."
+        },
+        {
+          "version": "0.9.0",
+          "commit": "af412ec49af2487f14731a9eb8834d1144c23de9",
+          "date": "2026-12-15T16:01:11Z",
+          "changelog": "Tested and developed with OSL arousal, Sexlab, SkyrimNet Sexlab.  Ostim, SLP+, and other arousal mods functionality requires testing.  Compiled with -VR but untested."
+        }
+      ],
+      "external_url": "https://github.com/Nosimo-SN/SkyrimNet-Casual-Encounters/releases/latest",
+      "image": {
+        "file": "cover.png",
+        "sha": "515431d71ca9d526d0c3aa89297595d6777db724",
+        "commit": "af412ec49af2487f14731a9eb8834d1144c23de9",
+        "width": 1280,
+        "height": 720
+      },
+      "stats": {
+        "downloads": 26,
+        "endorsements": 0
+      }
+    },
     {
       "id": "plugins/jayd/playwright-magelight-edition",
       "plugin_id": "jayd.playwright-magelight-edition",
@@ -210,7 +288,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1973,
+        "downloads": 1974,
         "endorsements": 57
       }
     },
@@ -395,79 +473,7 @@
         "height": 768
       },
       "stats": {
-        "downloads": 37,
-        "endorsements": 0
-      }
-    },
-    {
-      "id": "plugins/nosimo/skyrimnet-casual-sex",
-      "plugin_id": "nosimo.skyrimnet-casual-sex",
-      "type": "listing",
-      "title": "Skyrimnet Casual Sex",
-      "tagline": "SkyrimNet aware matchmaking",
-      "author": "nosimo",
-      "tags": [
-        "NSFW",
-        "sexlab",
-        "ostim",
-        "sex",
-        "match"
-      ],
-      "nsfw": true,
-      "icon": "heart",
-      "mods": [
-        {
-          "name": "SkyrimNet.esp",
-          "file": "skyrimnet.esp",
-          "required": true
-        },
-        {
-          "name": "SkyrimNet_SexLab.esp",
-          "file": "skyrimnet_sexlab.esp",
-          "required": false
-        },
-        {
-          "name": "OAroused.esp",
-          "file": "oaroused.esp",
-          "required": false
-        },
-        {
-          "name": "OSLAroused.esp",
-          "file": "oslaroused.esp",
-          "required": false
-        },
-        {
-          "name": "SexLabAroused.esm",
-          "file": "sexlabaroused.esm",
-          "required": false
-        },
-        {
-          "name": "SexLab.esm",
-          "file": "sexlab.esm",
-          "required": false
-        }
-      ],
-      "first_published": "2026-12-15T16:01:11Z",
-      "last_updated": "2026-12-15T16:01:11Z",
-      "version": "0.9.0",
-      "history": [
-        {
-          "version": "0.9.0",
-          "commit": "af412ec49af2487f14731a9eb8834d1144c23de9",
-          "date": "2026-12-15T16:01:11Z",
-          "changelog": "Tested and developed with OSL arousal, Sexlab, SkyrimNet Sexlab.  Ostim, SLP+, and other arousal mods functionality requires testing.  Compiled with -VR but untested."
-        }
-      ],
-      "external_url": "https://github.com/Nosimo-SN/SkyrimNet-Casual-Encounters/releases/latest",
-      "image": {
-        "file": "cover.png",
-        "sha": "515431d71ca9d526d0c3aa89297595d6777db724",
-        "commit": "af412ec49af2487f14731a9eb8834d1144c23de9",
-        "width": 1280,
-        "height": 720
-      },
-      "stats": {
-        "downloads": 24,
+        "downloads": 38,
         "endorsements": 0
       }
     },
@@ -502,7 +508,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 19,
+        "downloads": 20,
         "endorsements": 0
       }
     },
