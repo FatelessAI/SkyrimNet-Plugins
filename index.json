@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T11:18:52.998Z",
-  "stats_as_of": "2026-12-17T11:18:52.862Z",
+  "generated_at": "2026-12-17T12:18:44.732Z",
+  "stats_as_of": "2026-12-17T12:18:44.628Z",
   "plugins": [
     {
       "id": "plugins/tetherball88/m-a-r-a-s-marry-anyone-rule-all-skyrim",
@@ -245,7 +245,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 880,
+        "downloads": 881,
         "endorsements": 12
       }
     },
@@ -317,7 +317,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 842,
+        "downloads": 846,
         "endorsements": 14
       }
     },
@@ -395,7 +395,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 32,
+        "downloads": 33,
         "endorsements": 0
       }
     },
@@ -492,7 +492,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 42,
+        "downloads": 43,
         "endorsements": 0
       }
     },
@@ -606,7 +606,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1993,
+        "downloads": 1994,
         "endorsements": 57
       }
     },
@@ -791,7 +791,7 @@
         "height": 768
       },
       "stats": {
-        "downloads": 48,
+        "downloads": 49,
         "endorsements": 0
       }
     },
@@ -2363,7 +2363,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1092,
+        "downloads": 1094,
         "endorsements": 18
       }
     },
@@ -2482,7 +2482,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 232,
+        "downloads": 233,
         "endorsements": 1
       }
     },
@@ -3260,7 +3260,7 @@
         "height": 864
       },
       "stats": {
-        "downloads": 746,
+        "downloads": 747,
         "endorsements": 11
       }
     },
@@ -4173,7 +4173,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 142,
+        "downloads": 143,
         "endorsements": 1
       }
     },
@@ -5322,7 +5322,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 168,
+        "downloads": 169,
         "endorsements": 1
       }
     },
@@ -5503,7 +5503,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1295,
+        "downloads": 1296,
         "endorsements": 0
       }
     },
@@ -6929,7 +6929,7 @@
         "height": 900
       },
       "stats": {
-        "downloads": 414,
+        "downloads": 415,
         "endorsements": 5
       }
     },
@@ -7596,7 +7596,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3960,
+        "downloads": 3961,
         "endorsements": 0
       }
     },
@@ -8091,7 +8091,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1172,
+        "downloads": 1173,
         "endorsements": 1
       }
     },
@@ -8136,7 +8136,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 523,
+        "downloads": 524,
         "endorsements": 0
       }
     },
@@ -8361,7 +8361,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3220,
+        "downloads": 3221,
         "endorsements": 2
       }
     },
@@ -11571,7 +11571,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1338,
+        "downloads": 1339,
         "endorsements": 0
       }
     },
@@ -11661,7 +11661,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3505,
+        "downloads": 3506,
         "endorsements": 6
       }
     },
