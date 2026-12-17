@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T00:53:35.559Z",
-  "stats_as_of": "2026-12-17T00:53:35.510Z",
+  "generated_at": "2026-12-17T01:18:43.771Z",
+  "stats_as_of": "2026-12-17T01:18:43.635Z",
   "plugins": [
     {
       "id": "plugins/galanx/intelengine-npc-autonomy-faction-politics",
@@ -71,7 +71,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 818,
+        "downloads": 821,
         "endorsements": 14
       }
     },
@@ -360,7 +360,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1977,
+        "downloads": 1980,
         "endorsements": 57
       }
     },
@@ -545,7 +545,7 @@
         "height": 768
       },
       "stats": {
-        "downloads": 39,
+        "downloads": 40,
         "endorsements": 0
       }
     },
@@ -2212,7 +2212,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1090,
+        "downloads": 1091,
         "endorsements": 18
       }
     },
@@ -2331,7 +2331,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 228,
+        "downloads": 229,
         "endorsements": 1
       }
     },
@@ -3772,7 +3772,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 152,
+        "downloads": 153,
         "endorsements": 3
       }
     },
@@ -16464,7 +16464,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1315,
+        "downloads": 1316,
         "endorsements": 0
       }
     },
