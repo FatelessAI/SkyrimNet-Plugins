@@ -1,0 +1,28 @@
+{
+  "id": "loyt.servitudenet",
+  "type": "listing",
+  "title": "ServitudeNet",
+  "tagline": "The owner NPC of Mothra's Petplay, decided by the LLM.",
+  "description": "What this mod is\nServitudeNet is an aggregator, or a bridge: it takes the events and mechanics of submissive-roleplay mods (for now just Mothra's Petplay; Submissive Lola is planned for later) and hands them to one owner NPC, played by SkyrimNet. It does not contain content from other mods (but may patch them). It just points SkyrimNet at the necessary events.\n\nThe events are sorted into groups the owner thinks in: Rules, Scenes, Errands and Tricks. In game the owner chooses from them, and you get flexible control over which events exist for the owner at all. Also there's a small script that creates quiet events for SkyrimNet when a character is locked into a bondage contraption.\n\nIn short: your chosen owner now decides what happens and when — not on random triggers, but according to the roleplay.\n\nPurposes of this mod\nIntegrate submissive mods with SkyrimNet. If the owner is bored, you may expect an event; angered — a punishment; and so on. The events are now triggered when the owner wants them.\nMake submissive mods work together, instead of headbutting each other.\nProvide a single interface for the settings of those mods.\nGive you, the player, agency over how big or small you want the prompts to be.\n\n\nHow it works\nShort version. The owner is told what is going on — a rule is broken, an errand is done, the pet asks for attention — and from time to time the owner gets a nudge (an \"urge\") to do something new. Everything the owner decides happens through the owner's actions. The owner can also pick an event with no nudge at all.\nAlso tells SkyrimNet, as a quiet event, when a character is locked into a Devious Devices NG contraption or ZaZ bondage furniture, and when they get out.\n\nThe lists in the owner's prompt are a sample. Usually more events are available to the owner than are written there, but most likely the owner will reach for exactly what is written.\n\nThe prompts (by the number their files start with): 345 and 350 — the owner's roleplay prompts (how the owner keeps the pet, and the live picture: bond, rules on the pet, a pending offense, the lists); 355 — the prompt for guards; 665 — the technical one (what the actions are for).\n\nGetting started\nInstall. Install the archive with a mod manager, as any other mod. It must win the conflict with Mothra's Petplay.\nChoose your owner through Mothra's Petplay's own dialogue. (Later there will be a way without this step.)\nCheck ServitudeNet MCM and choose a hotkey for the Magelight UI.\nPress the hotkey — or open Magelight UI's mod list and pick ServitudeNet — and switch Owner decided by AI on. The same switch is in the MCM.\nLook through Events and switch off the events that are not to your taste. Also configure other settings.\nPlay.\n\nRequirements\nSKSE · powerofthree's Papyrus Extender · SkyrimNet 0.25.0 or newer · Mothra's Petplay 5.16.2 — the only version this works with so far (download from loverslab)\n\nServitudeNet patches some Montra's petplay scripts. I asked mothra_ig for permission, they approved.\n\nFull info on settings in github readme",
+  "author": "loyt",
+  "tags": [
+    "NSFW",
+    "follower"
+  ],
+  "nsfw": true,
+  "icon": "mask",
+  "mods": [
+    {
+      "name": "MothrasPetplay.esp",
+      "file": "mothraspetplay.esp",
+      "required": true
+    }
+  ],
+  "languages": [
+    "en"
+  ],
+  "image": "cover.png",
+  "external_url": "https://github.com/LoytSer/ServitudeNet/releases/tag/ServitudeNet",
+  "version": "0.24.4",
+  "changelog": "Initial beta1 release"
+}
