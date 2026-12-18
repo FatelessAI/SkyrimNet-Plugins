@@ -1,0 +1,297 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Nordic ruins, bandit forts, mines, dragon lairs, and caves across Whiterun Hold.",
+    "entry_count": 15,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Dungeons of Whiterun Hold",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "Halted Stream Camp is a bandit camp a short way north of Whiterun. A bandit chief holds it, and the bandits work an iron mine inside.",
+        "display_name": "Halted Stream Camp",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "dungeon.whiterun.halted_stream_camp",
+        "location": "",
+        "tags": [
+          "Halted Stream Camp",
+          "bandit camp",
+          "Whiterun Hold",
+          "iron mine",
+          "bandit chief"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "halted-stream-camp"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "Silent Moons Camp is a bandit camp a short way northwest of Whiterun.",
+        "display_name": "Silent Moons Camp",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "dungeon.whiterun.silent_moons_camp",
+        "location": "",
+        "tags": [
+          "Silent Moons Camp",
+          "bandit camp",
+          "Whiterun Hold",
+          "bandits"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "silent-moons-camp"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "Shimmermist Cave is a cave a short way northeast of Whiterun. Falmer are said to nest in it.",
+        "display_name": "Shimmermist Cave",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "dungeon.whiterun.shimmermist_cave",
+        "location": "",
+        "tags": [
+          "Shimmermist Cave",
+          "Falmer",
+          "Whiterun Hold",
+          "Shimmermist Grotto",
+          "hive"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "shimmermist-cave"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "Redoran's Retreat is a bandit camp northwest of Whiterun. A bandit chief and his dog stay there.",
+        "display_name": "Redoran's Retreat",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "dungeon.whiterun.redorans_retreat",
+        "location": "",
+        "tags": [
+          "Redoran's Retreat",
+          "bandit camp",
+          "Whiterun Hold",
+          "bandit chief",
+          "cave"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "redoran-s-retreat"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "Valtheim Towers is a landmark of towers well east of Whiterun.",
+        "display_name": "Valtheim Towers",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "dungeon.whiterun.valtheim_towers",
+        "location": "",
+        "tags": [
+          "Valtheim Towers",
+          "towers",
+          "Whiterun Hold",
+          "Ivarstead",
+          "Riverwood"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "valtheim-towers"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "The Western Watchtower is a watchtower on the plains just west of Whiterun.{% if get_quest_stage(\"MQ104\", false) >= 50 %} A dragon attacked it, and Irileth hurried out from Whiterun to meet the threat.{% endif %}",
+        "display_name": "Western Watchtower",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "dungeon.whiterun.western_watchtower",
+        "location": "",
+        "tags": [
+          "Western Watchtower",
+          "watchtower",
+          "Whiterun Hold",
+          "dragon attack",
+          "Irileth"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "western-watchtower"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "Whitewatch Tower stands a short way northeast of Whiterun.",
+        "display_name": "Whitewatch Tower",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "dungeon.whiterun.whitewatch_tower",
+        "location": "",
+        "tags": [
+          "Whitewatch Tower",
+          "tower",
+          "Whiterun Hold",
+          "Stonehills"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "whitewatch-tower"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "Sleeping Tree Camp is a giant camp well west of Whiterun and southeast of Rorikstead, beside a huge tree called the Sleeping Tree. Ysolda, the Whiterun merchant, buys Sleeping Tree Sap, and no one is sure how the tree came to grow there.",
+        "display_name": "Sleeping Tree Camp",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "dungeon.whiterun.sleeping_tree_camp",
+        "location": "",
+        "tags": [
+          "Sleeping Tree Camp",
+          "giant camp",
+          "Whiterun Hold",
+          "Sleeping Tree Sap",
+          "Ysolda"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "sleeping-tree-camp"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "The Throat of the World is the great mountain east of Riverwood and northwest of Ivarstead. The Greybeards' monastery, High Hrothgar, stands on it.",
+        "display_name": "Throat of the World",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "dungeon.whiterun.throat_of_world",
+        "location": "",
+        "tags": [
+          "Throat of the World",
+          "mountain",
+          "Whiterun Hold",
+          "High Hrothgar",
+          "Greybeards"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "throat-of-the-world"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "High Hrothgar is the monastery of the Greybeards on the Throat of the World, east of Riverwood. Four masters live there: Arngeir, Borri, Einarth and Wulfgar. Arngeir, an old man, speaks for them, and they follow the Way of the Voice.",
+        "display_name": "High Hrothgar",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "dungeon.whiterun.high_hrothgar",
+        "location": "",
+        "tags": [
+          "High Hrothgar",
+          "Throat of the World",
+          "Greybeards",
+          "Arngeir",
+          "Way of the Voice"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "high-hrothgar"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "{% if get_quest_stage(\"TG03\", false) < 80 %}Honningbrew Meadery is the mead works of Sabjorn, a Nord man, just southeast of Whiterun. Eimar and Mallus Maccius work for him. Sabjorn says he outsells Black-Briar Meadery and that Maven Black-Briar has tried to have him shut down.{% else %}Honningbrew Meadery is a mead works just southeast of Whiterun. Its owner Sabjorn was carted off to jail after his Honningbrew Reserve sickened Whiterun's Captain of the Guard at a tasting, and Mallus Maccius, who worked for him, has taken the place over.{% endif %}",
+        "display_name": "Honningbrew Meadery",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "dungeon.whiterun.honningbrew_meadery",
+        "location": "",
+        "tags": [
+          "Honningbrew Meadery",
+          "Sabjorn",
+          "mead",
+          "Black-Briar Meadery",
+          "Maven Black-Briar"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "honningbrew-meadery"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "Bleak Falls Barrow is an ancient Nordic tomb on the mountain west of Riverwood. Bandits have been seen about its upper chambers, and the old dead are said to walk below.",
+        "display_name": "Bleak Falls Barrow",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "dungeon.whiterun.bleak_falls_barrow",
+        "location": "",
+        "tags": [
+          "Bleak Falls Barrow",
+          "Nordic tomb",
+          "Riverwood",
+          "Whiterun Hold",
+          "draugr",
+          "bandits"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "bleak-falls-barrow"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "Dustman's Cairn is an old Nordic crypt on the plains northwest of Whiterun. The dead in it are said not to rest.",
+        "display_name": "Dustman's Cairn",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "dungeon.whiterun.dustmans_cairn",
+        "location": "",
+        "tags": [
+          "Dustman's Cairn",
+          "Nordic crypt",
+          "Whiterun Hold",
+          "draugr",
+          "Rorikstead"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "dustman-s-cairn"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "Hillgrund's Tomb is an old Nordic burial cave in the hills well east of Whiterun, north of Ivarstead. The dead in it are said not to rest.",
+        "display_name": "Hillgrund's Tomb",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "dungeon.whiterun.hillgrunds_tomb",
+        "location": "",
+        "tags": [
+          "Hillgrund's Tomb",
+          "Nordic tomb",
+          "Whiterun Hold",
+          "draugr"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "hillgrund-s-tomb"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "Embershard Mine is an old iron mine in the hills a short way southwest of Riverwood. Bandits have made a camp of it.",
+        "display_name": "Embershard Mine",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "dungeon.whiterun.embershard_mine",
+        "location": "",
+        "tags": [
+          "Embershard Mine",
+          "bandits",
+          "Riverwood",
+          "Whiterun Hold",
+          "iron"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "embershard-mine"
+      }
+    ]
+  }
+}

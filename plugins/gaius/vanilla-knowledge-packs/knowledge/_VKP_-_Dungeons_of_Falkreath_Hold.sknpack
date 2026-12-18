@@ -1,0 +1,239 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Caves, Nordic ruins, Orc strongholds, and dragon lairs of Falkreath Hold - including the ruin of Helgen.",
+    "entry_count": 12,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Dungeons of Falkreath Hold",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "{% if get_quest_stage(\"MQ101\", false) < 900 %}Helgen is a walled town with a keep on the road east of Falkreath and south of Riverwood.{% else %}Helgen was a walled town on the road east of Falkreath and south of Riverwood. A dragon attacked it and left it a burned ruin, the first dragon anyone living has seen.{% endif %}",
+        "display_name": "Helgen",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "dungeon.falkreath.helgen",
+        "location": "",
+        "tags": [
+          "Helgen",
+          "dragon attack",
+          "Falkreath Hold",
+          "Riverwood",
+          "east"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "helgen"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "Bilegulch Mine is a bandit camp built around a mine in the mountains northwest of Falkreath, south of Rorikstead. A bandit chief holds it and unannounced visitors are not welcome.",
+        "display_name": "Bilegulch Mine",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "dungeon.falkreath.bilegulch_mine",
+        "location": "",
+        "tags": [
+          "Bilegulch Mine",
+          "bandits",
+          "Falkreath Hold",
+          "mine",
+          "Rorikstead"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "bilegulch-mine"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "Cracked Tusk Keep is an old fort west of Falkreath that bandits have made their stronghold. Travelers keep well away from it.",
+        "display_name": "Cracked Tusk Keep",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "dungeon.falkreath.cracked_tusk_keep",
+        "location": "",
+        "tags": [
+          "Cracked Tusk Keep",
+          "bandits",
+          "Falkreath Hold",
+          "fortress",
+          "west"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "cracked-tusk-keep"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "Halldir's Cairn is an old Nordic tomb a short way southwest of Falkreath. The dead in it are said not to rest.",
+        "display_name": "Halldir's Cairn",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "dungeon.falkreath.halldirs_cairn",
+        "location": "",
+        "tags": [
+          "Halldir's Cairn",
+          "Nordic tomb",
+          "Falkreath Hold",
+          "draugr",
+          "southwest"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "halldir-s-cairn"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "Sunderstone Gorge is a ruin northwest of Falkreath, southeast of Rorikstead, where mages or necromancers have made a lair.",
+        "display_name": "Sunderstone Gorge",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "dungeon.falkreath.sunderstone_gorge",
+        "location": "",
+        "tags": [
+          "Sunderstone Gorge",
+          "necromancers",
+          "mages",
+          "Falkreath Hold",
+          "Rorikstead"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "sunderstone-gorge"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "Pinewatch is a lone house in the woods northeast of Falkreath, west of Helgen. Bandits are said to work out of it.",
+        "display_name": "Pinewatch",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "dungeon.falkreath.pinewatch",
+        "location": "",
+        "tags": [
+          "Pinewatch",
+          "Falkreath Hold",
+          "northeast",
+          "Helgen"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "pinewatch"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "Knifepoint Ridge is a bandit camp in the mountains northwest of Falkreath, south of Rorikstead.",
+        "display_name": "Knifepoint Ridge",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "dungeon.falkreath.knifepoint_ridge",
+        "location": "",
+        "tags": [
+          "Knifepoint Ridge",
+          "bandits",
+          "Falkreath Hold",
+          "northwest",
+          "Rorikstead"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "knifepoint-ridge"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "Ancient's Ascent is a high place in the mountains southeast of Falkreath and southwest of Helgen, known as a dragon's lair.",
+        "display_name": "Ancient's Ascent - Dragon Lair",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "dungeon.falkreath.ancients_ascent",
+        "location": "",
+        "tags": [
+          "Ancient's Ascent",
+          "dragon lair",
+          "Falkreath Hold",
+          "mountain",
+          "Helgen"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "ancient-s-ascent-dragon-lair"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "Brittleshin Pass is a passage through the mountains north of Falkreath. One mouth opens on the Falkreath side and the other farther north, toward Riverwood and Rorikstead.",
+        "display_name": "Brittleshin Pass",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "dungeon.falkreath.brittleshin_pass",
+        "location": "",
+        "tags": [
+          "Brittleshin Pass",
+          "Falkreath Hold",
+          "north",
+          "mountain pass"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "brittleshin-pass"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "Bloodlet Throne is a fortress southeast of Falkreath, southwest of Helgen, known as a vampire lair.",
+        "display_name": "Bloodlet Throne",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "dungeon.falkreath.bloodlet_throne",
+        "location": "",
+        "tags": [
+          "Bloodlet Throne",
+          "vampires",
+          "Falkreath Hold",
+          "fortress",
+          "Helgen"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "bloodlet-throne"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "Evergreen Grove is a woodland grove northwest of Falkreath where spriggans dwell.",
+        "display_name": "Evergreen Grove",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "dungeon.falkreath.evergreen_grove",
+        "location": "",
+        "tags": [
+          "Evergreen Grove",
+          "spriggans",
+          "Falkreath Hold",
+          "northwest"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "evergreen-grove"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionFalkreath\")",
+        "content": "Bonechill Passage is a cave east of Falkreath, southwest of Helgen, where wild beasts den.",
+        "display_name": "Bonechill Passage",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "dungeon.falkreath.bonechill_passage",
+        "location": "",
+        "tags": [
+          "Bonechill Passage",
+          "cave",
+          "wild beasts",
+          "Falkreath Hold",
+          "Helgen"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "bonechill-passage"
+      }
+    ]
+  }
+}

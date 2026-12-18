@@ -1,0 +1,517 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Layouts of Riften's major buildings - Mistveil Keep, the Black-Briar holdings, the Thieves Guild's home beneath the city, and the canal-side shops and homes of the Rift's capital.",
+    "entry_count": 25,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Buildings In Riften",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"RiftenMistveilKeepFaction\")",
+        "content": "Mistveil Keep is the seat of the Rift, in Riften. Its great hall has a throne, benches, an alchemy lab and an arcane enchanter, and doors lead off to the barracks and to the Jarl's chambers. Laila Law-Giver, a Nord woman, has long ruled the Rift from here, with the Wood Elf Anuriel as steward and the Nord Unmid Snow-Shod beside her. Wylandriah, a Wood Elf mage, sells spells here and serves as court wizard. Harrald and Saerlund are also found in the hall.",
+        "display_name": "Mistveil Keep - Layout",
+        "emotion": "",
+        "importance": 0.57,
+        "knowledge_key": "riften.building.mistveil_keep",
+        "location": "",
+        "tags": [
+          "Mistveil Keep",
+          "Riften",
+          "Laila Law-Giver",
+          "Anuriel",
+          "Wylandriah",
+          "Unmid Snow-Shod",
+          "Jarl",
+          "throne"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "mistveil-keep-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"RiftenBeeandBarbFaction\")",
+        "content": "The Bee and Barb is the inn of Riften, a large room of tables, benches and bar stools around a bar counter, with four beds for rent. Keerava, an Argonian woman, and Talen-Jei, an Argonian man, keep the inn and rent rooms. Louis Letrush and Marcurio are often found inside.",
+        "display_name": "Bee and Barb - Layout",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "riften.building.bee_and_barb",
+        "location": "",
+        "tags": [
+          "Bee and Barb",
+          "Riften",
+          "Keerava",
+          "Talen-Jei",
+          "tavern",
+          "inn",
+          "rent a room"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "bee-and-barb-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"RiftenTempleofMaraFaction\")",
+        "content": "The Temple of Mara in Riften has rows of benches, three shrines to Mara and four beds. Maramal, a Redguard man, and Dinya Balu, a Dunmer woman, are its priests, and Briehl serves Dinya as her acolyte. A door at the back leads to the Hall of the Dead.",
+        "display_name": "Temple of Mara - Layout",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "riften.building.temple_of_mara",
+        "location": "",
+        "tags": [
+          "Temple of Mara",
+          "Riften",
+          "Maramal",
+          "Dinya Balu",
+          "Briehl",
+          "Mara",
+          "priest",
+          "shrine"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "temple-of-mara-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"RiftenTempleofMaraFaction\")",
+        "content": "The Hall of the Dead is the burial hall of Riften, entered through the Temple of Mara or from the street. It holds a shrine of Arkay and a bench, and Alessandra tends it.",
+        "display_name": "Hall of the Dead - Layout",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "riften.building.hall_of_the_dead",
+        "location": "",
+        "tags": [
+          "Hall of the Dead",
+          "Riften",
+          "Alessandra",
+          "Arkay",
+          "burial",
+          "mausoleum"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "hall-of-the-dead-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"RiftenBlackBriarHouseFaction\")",
+        "content": "Black-Briar Manor is the home of the Black-Briar family in Riften. It has five beds, many chairs and benches, and an alchemy lab. Maven Black-Briar, Hemming Black-Briar and Ingun Black-Briar are found here.",
+        "display_name": "Black-Briar Manor - Layout",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "riften.building.black_briar_manor",
+        "location": "",
+        "tags": [
+          "Black-Briar Manor",
+          "Riften",
+          "Maven Black-Briar",
+          "Hemming Black-Briar",
+          "Ingun Black-Briar",
+          "alchemy lab"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "black-briar-manor-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"RiftenBlackBriarMeaderyFaction\")",
+        "content": "The Black-Briar Meadery is the mead works of Riften, a large room with many chairs, bar stools and woodpiles, a counter, one bed, and a back door to the outdoors. Indaryn works the counter, and Romlyn Dreth, Asgeir Snow-Shod, Niluva Hlaalu, Ungrien and Valindor are tied to the place.",
+        "display_name": "Black-Briar Meadery - Layout",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "riften.building.black_briar_meadery",
+        "location": "",
+        "tags": [
+          "Black-Briar Meadery",
+          "Riften",
+          "Indaryn",
+          "Romlyn Dreth",
+          "mead",
+          "Maven Black-Briar"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "black-briar-meadery-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"RiftenHonorhallOrphanageFaction\")",
+        "content": "Honorhall Orphanage in Riften has fourteen beds, a table and a hearth pot. Grelod the Kind, an old woman, and Constance Michel, an Imperial woman, live and work there with the children Francois Beaufort, Hroar, Runa Fair-Shield and Samuel.",
+        "display_name": "Honorhall Orphanage - Layout",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "riften.building.honorhall_orphanage",
+        "location": "",
+        "tags": [
+          "Honorhall Orphanage",
+          "Riften",
+          "Grelod the Kind",
+          "Constance Michel",
+          "orphans",
+          "children"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "honorhall-orphanage-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"RiftenPawnedPrawnFaction\")",
+        "content": "The Pawned Prawn is a pawnshop in Riften with a sales counter, a few chairs and a ledger. Bersi Honey-Hand and Drifa, both Nords, run it and live in the single bed and cooking pot room behind the counter.",
+        "display_name": "Pawned Prawn - Layout",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "riften.building.pawned_prawn",
+        "location": "",
+        "tags": [
+          "Pawned Prawn",
+          "Riften",
+          "Bersi Honey-Hand",
+          "Drifa",
+          "pawnshop",
+          "general store"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "pawned-prawn-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"RiftenTheScorchedHammerFaction\")",
+        "content": "The Scorched Hammer is the smithy of Riften. Inside are a counter, a grindstone, a tanning rack, a cooking pot and two beds. Balimund, a Nord man who teaches Smithing, and Asbjorn Fire-Tamer, a Nord man, work here and sell weapons and armor.",
+        "display_name": "The Scorched Hammer - Layout",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "riften.building.scorched_hammer",
+        "location": "",
+        "tags": [
+          "The Scorched Hammer",
+          "Riften",
+          "Balimund",
+          "Asbjorn Fire-Tamer",
+          "blacksmith",
+          "smithing"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "the-scorched-hammer-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"RiftenHaelgasBunkhouseFaction\")",
+        "content": "Haelga's Bunkhouse in Riften is a lodging house with twelve beds, tables, a cooking pot and a shrine of Dibella. Haelga, a Nord woman, rents the rooms, and Svana Far-Shield, a young Nord woman, also works there. Brand-Shei, Grelka, Niluva Hlaalu, Tythis Ulen, Ungrien and Wujeeta also lodge or work here.",
+        "display_name": "Haelga's Bunkhouse - Layout",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "riften.building.haelgas_bunkhouse",
+        "location": "",
+        "tags": [
+          "Haelga's Bunkhouse",
+          "Riften",
+          "Haelga",
+          "Svana Far-Shield",
+          "Dibella",
+          "bunkhouse",
+          "rent a room"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "haelga-s-bunkhouse-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"RiftenElgrimsElixirsFaction\")",
+        "content": "Elgrim's Elixirs is the alchemy shop of Riften, with a counter, an alchemy lab, a bed and a cooking pot. Elgrim, an old man, and Hafjorg, an old woman, run it and sell potions and ingredients.",
+        "display_name": "Elgrim's Elixirs - Layout",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "riften.building.elgrims_elixirs",
+        "location": "",
+        "tags": [
+          "Elgrim's Elixirs",
+          "Riften",
+          "Elgrim",
+          "Hafjorg",
+          "alchemy",
+          "apothecary"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "elgrim-s-elixirs-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"RiftenFisheryFaction\")",
+        "content": "Riften Fishery is a fishing works on a pond of slaughterfish, with a trough, buckets, a ledger and a door to the outdoors. Bolli runs it, and Nivenor, Tythis Ulen, Valindor and Wujeeta work for it.",
+        "display_name": "Riften Fishery - Layout",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "riften.building.fishery",
+        "location": "",
+        "tags": [
+          "Riften Fishery",
+          "Riften",
+          "Bolli",
+          "Wujeeta",
+          "Nivenor",
+          "slaughterfish",
+          "fishery"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "riften-fishery-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"RiftenBolliHouseFaction\")",
+        "content": "Bolli's house in Riften is a home with five chairs, a cooking pot and one bed. Bolli, a Nord man who runs the fishery, and Nivenor, a Wood Elf woman, live here.",
+        "display_name": "Bolli's House - Layout",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "riften.building.bolli_house",
+        "location": "",
+        "tags": [
+          "Bolli's House",
+          "Riften",
+          "Bolli",
+          "Nivenor",
+          "fishery owner"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "bolli-s-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"RiftenMjollHouseFaction\")",
+        "content": "Aerin's house in Riften is a small home with two beds, five chairs, two benches and a cooking pot. Aerin, an Imperial man, lives here with Mjoll the Lioness.",
+        "display_name": "Mjoll and Aerin's House - Layout",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "riften.building.mjoll_house",
+        "location": "",
+        "tags": [
+          "Mjoll the Lioness",
+          "Aerin",
+          "Riften",
+          "Aerin's House"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "mjoll-and-aerin-s-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"RiftenRomlynFaction\")",
+        "content": "Romlyn Dreth's house in Riften is a small home with one bed, four chairs and a cooking pot. Romlyn, a Dunmer man who works at the Black-Briar Meadery, lives here alone.",
+        "display_name": "Romlyn Dreth's House - Layout",
+        "emotion": "",
+        "importance": 0.58,
+        "knowledge_key": "riften.building.romlyn_dreth_house",
+        "location": "",
+        "tags": [
+          "Romlyn Dreth",
+          "Riften",
+          "Dunmer",
+          "Black-Briar Meadery"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "romlyn-dreth-s-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"RiftenSnowShodHouseFaction\")",
+        "content": "Snow-Shod Manor is the house of Clan Snow-Shod in Riften, with three beds, seven chairs and a cooking pot. Asgeir Snow-Shod, Nura Snow-Shod and Vulwulf Snow-Shod live here.",
+        "display_name": "Snow-Shod Manor - Layout",
+        "emotion": "",
+        "importance": 0.64,
+        "knowledge_key": "riften.building.snow_shod_house",
+        "location": "",
+        "tags": [
+          "Snow-Shod Manor",
+          "Riften",
+          "Asgeir Snow-Shod",
+          "Nura Snow-Shod",
+          "Vulwulf Snow-Shod"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "snow-shod-manor-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Marise Aravel\"",
+        "content": "Marise Aravel's house in Riften is a one-room home with a bed, a table and a cooking pot. Marise lives here alone and sells wares at a stall in the plaza.",
+        "display_name": "Marise Aravel's House - Layout",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "riften.building.marise_aravel_house",
+        "location": "",
+        "tags": [
+          "Marise Aravel",
+          "Riften",
+          "house",
+          "plaza"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "marise-aravel-s-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Valindor\"",
+        "content": "Valindor's house in Riften is a one-room home with a bed, a table, two chairs and a cooking pot. Valindor lives here alone and works at the fishery and the Black-Briar Meadery.",
+        "display_name": "Valindor's House - Layout",
+        "emotion": "",
+        "importance": 0.53,
+        "knowledge_key": "riften.building.valindor_house",
+        "location": "",
+        "tags": [
+          "Valindor",
+          "Riften",
+          "house",
+          "fishery",
+          "meadery"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "valindor-s-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\") or is_in_faction(actorUUID, \"RiftenStablesFaction\")",
+        "content": "The Riften Stables stand outside the city and have a small house with two beds, two chairs and a cooking pot. Hofgrir Horse-Crusher, a Nord man, keeps the stables and Shadr works with him.",
+        "display_name": "Riften Stables - Layout",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "riften.building.riften_stables",
+        "location": "",
+        "tags": [
+          "Riften Stables",
+          "Riften",
+          "Hofgrir Horse-Crusher",
+          "Shadr",
+          "horse",
+          "stable"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "riften-stables-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "Riften Jail holds the city's prisoners, with many beds, benches and weapon racks, and a door down to the sewer that leads outside. Molgrom Twice-Killed, Sibbi Black-Briar and Threki the Innocent are held there.",
+        "display_name": "Riften Jail - Layout",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "riften.building.riften_jail",
+        "location": "",
+        "tags": [
+          "Riften Jail",
+          "Riften",
+          "prison",
+          "Molgrom Twice-Killed",
+          "Sibbi Black-Briar",
+          "Threki the Innocent",
+          "sewer"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "riften-jail-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownRiftenFaction\") or is_in_faction(actorUUID, \"GuardFactionRiften\") or is_in_faction(actorUUID, \"ThievesGuildFaction\") or actorName == \"Sigaar\"",
+        "content": "Beggar's Row is a poor cellar in Riften with hay piles, a bed roll, a couple of chairs and a puddle on the floor. Poor and homeless folk sleep there, and Edda is one of the city's beggars.",
+        "display_name": "Beggar's Row - Layout",
+        "emotion": "",
+        "importance": 0.48,
+        "knowledge_key": "riften.building.beggars_row",
+        "location": "",
+        "tags": [
+          "Beggar's Row",
+          "Riften",
+          "Edda",
+          "beggars",
+          "homeless"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "beggar-s-row-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"RiftenRaggedFlagonFaction\") or is_in_faction(actorUUID, \"ThievesGuildFaction\")",
+        "content": "The Ragged Flagon is the Thieves Guild's tavern, a large room with a bar, many chairs and two beds, and doors to the Ratway, the Cistern and the Ratway Vaults. Vekel the Man and Dirge serve there, Tonilia fences stolen goods, and Delvin Mallory, Galathil and Vex are found inside.",
+        "display_name": "Ragged Flagon - Layout",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "riften.building.ragged_flagon",
+        "location": "",
+        "tags": [
+          "Ragged Flagon",
+          "Riften",
+          "Thieves Guild",
+          "Vekel the Man",
+          "Tonilia",
+          "Delvin Mallory",
+          "Vex",
+          "Ratway"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "ragged-flagon-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"ThievesGuildFaction\")",
+        "content": "The Cistern is the Thieves Guild's headquarters, with twenty beds, combat dummies and weapon racks. It joins the Ragged Flagon and has a door out to Riften. Mercer Frey, Cynric Endell, Niruin, Rune, Thrynn and Vipir the Fleet are usually here.",
+        "display_name": "Thieves Guild Cistern - Layout",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "riften.building.cistern",
+        "location": "",
+        "tags": [
+          "Thieves Guild Cistern",
+          "Riften",
+          "Mercer Frey",
+          "Cynric Endell",
+          "Niruin",
+          "Vipir the Fleet",
+          "headquarters"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "thieves-guild-cistern-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionRift\")",
+        "content": "The Ratway is a rough sewer warren under Riften, with oil traps, bear traps, spear traps, bed rolls and an alchemy lab. Drahff, Gian the Fist, Hewnon Black-Skeever and other lowlifes lurk there, along with skeevers. One passage leads to the Ragged Flagon.",
+        "display_name": "The Ratway Tunnels - Layout",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "riften.building.ratway_tunnels",
+        "location": "",
+        "tags": [
+          "Ratway",
+          "Riften",
+          "Gian the Fist",
+          "Drahff",
+          "Hewnon Black-Skeever",
+          "sewers",
+          "traps"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "the-ratway-tunnels-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"RiftenEsbernVaultFaction\")",
+        "content": "Beyond the Ratway Vaults lie the Ratway Warrens, a vault with two beds, two bed rolls, a grindstone and a cooking pot. Esbern, Hefid the Deaf, Knjakr and Salvianus are in there together.",
+        "display_name": "The Ratway Warrens - Hidden Vault",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "riften.building.ratway_tunnels",
+        "location": "",
+        "tags": [
+          "Ratway Warrens",
+          "Esbern",
+          "Hefid the Deaf",
+          "Knjakr",
+          "Salvianus",
+          "vault",
+          "Ratway Vaults"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "the-ratway-warrens-hidden-vault"
+      }
+    ]
+  }
+}

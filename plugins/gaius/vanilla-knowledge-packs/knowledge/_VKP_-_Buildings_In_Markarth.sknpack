@@ -1,0 +1,385 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Layouts of Markarth's stone halls - Understone Keep, the Treasury House, Cidhna Mine, and the Dwemer-built shops and temples of the city of stone.",
+    "entry_count": 18,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Buildings In Markarth",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "Understone Keep is the stone palace in Markarth where the Jarl holds court. Igmund has long ruled the Reach from here for the Empire, with Raerek as steward and Faleen as housecarl; Ondolemar, the Thalmor justiciar, also lives there. Calcelmo the court wizard keeps to the Dwemer Museum, and Ghorza gra-Bagol, Moth gro-Bagol and Tacitus Sallustius work the smithing, with Anton Virane as cook. Doors lead to the Dwemer Museum, the Hall of the Dead and the Nchuand-Zel Excavation Site.",
+        "display_name": "Understone Keep - Layout",
+        "emotion": "",
+        "importance": 0.66,
+        "knowledge_key": "reach.building.understone_keep",
+        "location": "",
+        "tags": [
+          "Understone Keep",
+          "Markarth",
+          "Igmund",
+          "Raerek",
+          "Faleen",
+          "Ondolemar",
+          "Calcelmo",
+          "Jarl"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "understone-keep-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "The Silver-Blood Inn is the inn of Markarth, kept by Kleppr and Frabbi, who rent out rooms; Frabbi also serves drinks. The common room has a bar with stools and seven stone beds. Hogni Red-Arm, Margret, Hreinn, Hroki and the sellsword Vorstag, who hires out for coin, are found there.",
+        "display_name": "Silver-Blood Inn - Layout",
+        "emotion": "",
+        "importance": 0.59,
+        "knowledge_key": "reach.building.silver_blood_inn",
+        "location": "",
+        "tags": [
+          "Silver-Blood Inn",
+          "Markarth",
+          "Kleppr",
+          "Frabbi",
+          "Vorstag",
+          "inn",
+          "rooms",
+          "Hogni Red-Arm"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "silver-blood-inn-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "The Treasury House is the Silver-Blood family seat in Markarth. Thonar Silver-Blood runs the family's silver business from it with his wife Betrid, and his brother Thongvor Silver-Blood is the one the Stormcloaks would seat as Jarl of the Reach. Rhiada, Donnel and Nana Ildene also work there. It has six beds and a counter.",
+        "display_name": "Treasury House - Layout",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "reach.building.treasury_house",
+        "location": "",
+        "tags": [
+          "Treasury House",
+          "Markarth",
+          "Thonar Silver-Blood",
+          "Betrid",
+          "Thongvor",
+          "Silver-Blood",
+          "silver"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "treasury-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"MS01TreasuryHouseForsworn\")",
+        "content": "Donnel and Nana Ildene work as servants in the Silver-Blood Treasury House, but they are Forsworn placed inside the household to watch the family.",
+        "display_name": "Treasury House - Forsworn Servants",
+        "emotion": "",
+        "importance": 0.77,
+        "knowledge_key": "reach.building.treasury_house",
+        "location": "",
+        "tags": [
+          "Donnel",
+          "Nana Ildene",
+          "Treasury House",
+          "Forsworn",
+          "secret",
+          "Silver-Blood"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "treasury-house-forsworn-servants"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\") or is_in_faction(actorUUID, \"CrimeFactionCidhnaMine\")",
+        "content": "Cidhna Mine is the Silver-Blood family's prison beneath Markarth, a working silver mine with silver veins in its tunnels. Prisoners sleep on three beds and bedrolls, watched by Silver-Blood guards and by Urzoga gra-Shugurz. Madanach, the Breton called the King in Rags, who ruled the Reach before Ulfric's men crushed the Forsworn uprising, is held there, along with Braig, Duach, Grisvar the Unlucky, Odvan, Uraccen and Borkul the Beast. A passage leads out to the Markarth Ruins.",
+        "display_name": "Cidhna Mine - Layout",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "reach.building.cidhna_mine",
+        "location": "",
+        "tags": [
+          "Cidhna Mine",
+          "Markarth",
+          "Madanach",
+          "King in Rags",
+          "Borkul the Beast",
+          "Urzoga",
+          "prison",
+          "silver"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "cidhna-mine-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"DruadachRedoubtFaction\") or actorName == \"Nepos the Nose\" or actorName == \"Thonar Silver-Blood\"",
+        "content": "Madanach still leads the Forsworn from his cell in Cidhna Mine, sending his orders out through Nepos the Nose. Thonar Silver-Blood spared him from execution after the uprising so that he would use his influence against Silver-Blood's rivals.",
+        "display_name": "Cidhna Mine - Madanach's Deal",
+        "emotion": "",
+        "importance": 0.72,
+        "knowledge_key": "reach.building.cidhna_mine",
+        "location": "",
+        "tags": [
+          "Madanach",
+          "Cidhna Mine",
+          "Forsworn",
+          "Nepos the Nose",
+          "Thonar",
+          "secret"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "cidhna-mine-madanach-s-deal"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "The Markarth Stables stand outside the city. Banning, a Breton, raises and sells war dogs, and Cedran handles the horses. The stable house has two beds, a cooking pot and a ledger.",
+        "display_name": "Markarth Stables - Layout",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "reach.building.markarth_stables",
+        "location": "",
+        "tags": [
+          "Markarth Stables",
+          "Markarth",
+          "Banning",
+          "Cedran",
+          "horses",
+          "war dogs"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "markarth-stables-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "The smelter in Markarth turns Silver-Blood ore into bars. Mulush gro-Shugurz is the overseer and lives in a small house of his own with an anvil, and Hathrasil and Omluag work the smelter. Mulush blames Nepos for late silver shipments, saying he can only smelt what Nepos and his miners dig up. Ghorza gra-Bagol, who teaches Smithing, works the forge inside Understone Keep.",
+        "display_name": "Markarth Smelter - Layout",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "reach.building.markarth_smelter",
+        "location": "",
+        "tags": [
+          "Markarth Smelter",
+          "Markarth",
+          "Mulush gro-Shugurz",
+          "Hathrasil",
+          "Omluag",
+          "silver",
+          "Ghorza gra-Bagol"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "markarth-smelter-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "Arnleif and Sons Trading Company is a shop in Markarth where Lisbet and Imedhnain sell goods. The shop has a counter, a business ledger, a cooking pot and three beds.",
+        "display_name": "Arnleif and Sons Trading Company - Layout",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "reach.building.arnleif_and_sons",
+        "location": "",
+        "tags": [
+          "Arnleif and Sons",
+          "Markarth",
+          "Lisbet",
+          "Imedhnain",
+          "trading company",
+          "shop"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "arnleif-and-sons-trading-company-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "The Hag's Cure is the alchemy shop in Markarth, where Bothela and Muiri sell potions and ingredients. It has a counter, an alchemy lab, two beds and a cooking pot.",
+        "display_name": "The Hag's Cure - Layout",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "reach.building.hags_cure",
+        "location": "",
+        "tags": [
+          "Hag's Cure",
+          "Markarth",
+          "Bothela",
+          "Muiri",
+          "alchemy",
+          "potions"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "the-hag-s-cure-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\") or is_in_faction(actorUUID, \"MarkarthTempleofDibellaFaction\")",
+        "content": "The Temple of Dibella in Markarth has altars and a shrine to Dibella in its main hall. Hamal, who teaches Enchanting, tends it with Senna, Orla and Anwen. A door leads to the Inner Sanctum, a separate chamber of stone benches and chairs.",
+        "display_name": "Temple of Dibella - Layout",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "reach.building.temple_of_dibella",
+        "location": "",
+        "tags": [
+          "Temple of Dibella",
+          "Markarth",
+          "Hamal",
+          "Senna",
+          "Orla",
+          "Anwen",
+          "Dibella",
+          "Inner Sanctum"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "temple-of-dibella-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "Vlindrel Hall is a large house in Markarth with six beds, many bookshelves, weapon racks and a mannequin. Nobody lives there at present.",
+        "display_name": "Vlindrel Hall - Layout",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "reach.building.vlindrel_hall",
+        "location": "",
+        "tags": [
+          "Vlindrel Hall",
+          "Markarth",
+          "house",
+          "bookshelves",
+          "beds"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "vlindrel-hall-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "The Abandoned House in Markarth stands empty. Nobody lives there, and townsfolk can say little about who comes or goes.",
+        "display_name": "Abandoned House (Markarth) - Layout",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "reach.building.abandoned_house",
+        "location": "",
+        "tags": [
+          "Abandoned House",
+          "Markarth",
+          "empty house",
+          "Vigil of Stendarr"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "abandoned-house-markarth-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Logrolf the Willful\" or actorName == \"Vigilant Tyranus\"",
+        "content": "The Abandoned House in Markarth holds an altar of the Daedric Prince Molag Bal. Tyranus, an Imperial Vigilant of Stendarr, suspects it was used for Daedra worship. Logrolf the Willful, an old man who serves Boethiah, was drawn there into a contest with Molag Bal.",
+        "display_name": "Abandoned House - Molag Bal's Altar",
+        "emotion": "",
+        "importance": 0.69,
+        "knowledge_key": "reach.building.abandoned_house",
+        "location": "",
+        "tags": [
+          "Abandoned House",
+          "Molag Bal",
+          "Logrolf",
+          "Tyranus",
+          "Vigilant of Stendarr",
+          "altar",
+          "secret"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "abandoned-house-molag-bal-s-altar"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\") or is_in_faction(actorUUID, \"MarkarthWarrensTenantsFaction\")",
+        "content": "The Warrens is a crowded shared dwelling in Markarth with no proper beds, only piles of hay to sleep on. Cairine, Cosnach, Degaine, Eltrys, Garvey, Hathrasil, Omluag and Weylin are found there.",
+        "display_name": "The Warrens - Layout",
+        "emotion": "",
+        "importance": 0.47,
+        "knowledge_key": "reach.building.the_warrens",
+        "location": "",
+        "tags": [
+          "Warrens",
+          "Markarth",
+          "Cairine",
+          "Cosnach",
+          "Garvey",
+          "Eltrys",
+          "tenants",
+          "hay"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "the-warrens-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "The Hall of the Dead in Markarth holds a shrine of Arkay and is tended by Brother Verulus. It has a door to the street and another into Understone Keep.",
+        "display_name": "Hall of the Dead - Layout",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "reach.building.hall_of_the_dead",
+        "location": "",
+        "tags": [
+          "Hall of the Dead",
+          "Markarth",
+          "Brother Verulus",
+          "Arkay",
+          "shrine",
+          "Understone Keep"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "hall-of-the-dead-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\"",
+        "content": "Endon's House in Markarth is home to the jewelers Adara, Endon and Kerah, who sell jewelry. It has two beds, a workbench, an anvil and a cooking pot.",
+        "display_name": "Endon's House - Layout",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "reach.building.endons_house",
+        "location": "",
+        "tags": [
+          "Endon",
+          "Adara",
+          "Kerah",
+          "Markarth",
+          "jewelry",
+          "jeweler"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "endon-s-house-layout"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "(is_in_faction(actorUUID, \"TownMarkarthFaction\") or is_in_faction(actorUUID, \"GuardFactionMarkarth\") or actorName == \"Urzoga gra-Shugurz\" or actorName == \"Kibell\") or is_in_faction(actorUUID, \"MarkarthWizardFaction\")",
+        "content": "Calcelmo's Tower in Markarth holds an alchemy lab and an arcane enchanter, and is guarded by wizards' guards under Captain Aquilius. Calcelmo's Laboratory beside it is where Aicantar works, and it connects through the Dwemer Museum to Understone Keep.",
+        "display_name": "Calcelmo's Tower - Layout",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "reach.building.calcelmos_tower",
+        "location": "",
+        "tags": [
+          "Calcelmo's Tower",
+          "Calcelmo",
+          "Aicantar",
+          "Captain Aquilius",
+          "Dwemer Museum",
+          "wizards",
+          "Markarth"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "calcelmo-s-tower-layout"
+      }
+    ]
+  }
+}

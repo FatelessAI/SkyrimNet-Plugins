@@ -1,0 +1,222 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Nordic tombs, Thalmor strongholds, sea caves, and bandit forts of Haafingar - including Volskygge, Northwatch Keep, and the Statue of Meridia at Kilkreath.",
+    "entry_count": 11,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Dungeons of Haafingar",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHaafingar\")",
+        "content": "Volskygge is an ancient Nordic ruin in the mountains west of Dragon Bridge, said to be the lair of a dragon priest.",
+        "display_name": "Volskygge",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "dungeon.haafingar.volskygge",
+        "location": "",
+        "tags": [
+          "Volskygge",
+          "dragon priest",
+          "Dragon Bridge",
+          "Haafingar",
+          "ruin"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "volskygge"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHaafingar\")",
+        "content": "A great statue of Meridia stands on the mountain northeast of Dragon Bridge, above the old Nordic ruins of Kilkreath.",
+        "display_name": "Statue to Meridia and Kilkreath Ruins",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "dungeon.haafingar.kilkreath_ruins",
+        "location": "",
+        "tags": [
+          "Meridia",
+          "statue",
+          "Dragon Bridge",
+          "Haafingar",
+          "shrine"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "statue-to-meridia-and-kilkreath-ruins"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHaafingar\")",
+        "content": "Wolfskull Cave is a cave in the hills north of Dragon Bridge that has become a lair of mages or necromancers. Locals avoid it.",
+        "display_name": "Wolfskull Cave",
+        "emotion": "",
+        "importance": 0.61,
+        "knowledge_key": "dungeon.haafingar.wolfskull_cave",
+        "location": "",
+        "tags": [
+          "Wolfskull Cave",
+          "necromancers",
+          "Dragon Bridge",
+          "Haafingar",
+          "cave"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "wolfskull-cave"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHaafingar\")",
+        "content": "Northwatch Keep is a fort on the northern coast of Haafingar, northwest of Dragon Bridge. Its garrison keeps prisoners there and does not welcome visitors.",
+        "display_name": "Northwatch Keep",
+        "emotion": "",
+        "importance": 0.63,
+        "knowledge_key": "dungeon.haafingar.northwatch_keep",
+        "location": "",
+        "tags": [
+          "Northwatch Keep",
+          "fortress",
+          "prisoners",
+          "interrogator",
+          "Haafingar"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "northwatch-keep"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHaafingar\")",
+        "content": "Brinewater Grotto is a sea cave on the coast north of Solitude. Bandits have been seen about its docks and the shore.",
+        "display_name": "Brinewater Grotto",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "dungeon.haafingar.brinewater_grotto",
+        "location": "",
+        "tags": [
+          "Brinewater Grotto",
+          "sea cave",
+          "bandits",
+          "docks",
+          "Haafingar"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "brinewater-grotto"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHaafingar\")",
+        "content": "The Solitude Lighthouse stands on the coast of Haafingar. Ma'zaka lives there and tends the light for passing ships.",
+        "display_name": "Solitude Lighthouse",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "dungeon.haafingar.solitude_lighthouse",
+        "location": "",
+        "tags": [
+          "Solitude Lighthouse",
+          "Ma'zaka",
+          "lighthouse",
+          "ships",
+          "Haafingar"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "solitude-lighthouse"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHaafingar\")",
+        "content": "Broken Oar Grotto is a sea cave on the coast north of Solitude, used as a bandit camp. Travelers keep clear of it.",
+        "display_name": "Broken Oar Grotto",
+        "emotion": "",
+        "importance": 0.56,
+        "knowledge_key": "dungeon.haafingar.broken_oar_grotto",
+        "location": "",
+        "tags": [
+          "Broken Oar Grotto",
+          "bandits",
+          "sea cave",
+          "Haafingar",
+          "camp"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "broken-oar-grotto"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHaafingar\")",
+        "content": "Shadowgreen Cavern is a cave a short way northwest of Solitude, near the coast, where spriggans have made a grove.",
+        "display_name": "Shadowgreen Cavern",
+        "emotion": "",
+        "importance": 0.54,
+        "knowledge_key": "dungeon.haafingar.shadowgreen_cavern",
+        "location": "",
+        "tags": [
+          "Shadowgreen Cavern",
+          "spriggans",
+          "grove",
+          "Dragon Bridge",
+          "Haafingar"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "shadowgreen-cavern"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHaafingar\")",
+        "content": "Pinemoon Cave is a small cave a short way northwest of Dragon Bridge. It is said to have become a lair of vampires.",
+        "display_name": "Pinemoon Cave",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "dungeon.haafingar.pinemoon_cave",
+        "location": "",
+        "tags": [
+          "Pinemoon Cave",
+          "vampires",
+          "Dragon Bridge",
+          "Haafingar",
+          "lair"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "pinemoon-cave"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHaafingar\")",
+        "content": "Dragon Bridge is a town in the west of Haafingar, with an inn for travelers.",
+        "display_name": "Dragon Bridge",
+        "emotion": "",
+        "importance": 0.49,
+        "knowledge_key": "dungeon.haafingar.dragon_bridge",
+        "location": "",
+        "tags": [
+          "Dragon Bridge",
+          "town",
+          "inn",
+          "Haafingar"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "dragon-bridge"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHaafingar\")",
+        "content": "Lost Echo Cave is a deep cave in the mountains northwest of Dragon Bridge, near the western edge of Haafingar. Falmer are said to nest in it.",
+        "display_name": "Lost Echo Cave",
+        "emotion": "",
+        "importance": 0.52,
+        "knowledge_key": "dungeon.haafingar.lost_echo_cave",
+        "location": "",
+        "tags": [
+          "Lost Echo Cave",
+          "cave",
+          "Falmer",
+          "Haafingar",
+          "Dragon Bridge"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "lost-echo-cave"
+      }
+    ]
+  }
+}

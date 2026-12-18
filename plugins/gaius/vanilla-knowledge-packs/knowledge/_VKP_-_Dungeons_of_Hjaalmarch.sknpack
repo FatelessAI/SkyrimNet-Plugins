@@ -1,0 +1,212 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Marshland tombs, ruins and outlaw dens that lie inside Hjaalmarch - Ustengrav, Folgunthur, Movarth's Lair, Labyrinthian and the rest - as the hold's own people know them.",
+    "entry_count": 10,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Dungeons of Hjaalmarch",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\")",
+        "content": "Ustengrav is an ancient Nordic tomb sunk into the marsh northeast of Morthal. It is the resting place of Jurgen Windcaller, founder of the Greybeards. Outlaws have been known to camp at its mouth.",
+        "display_name": "Ustengrav",
+        "emotion": "",
+        "importance": 0.68,
+        "knowledge_key": "dungeon.hjaalmarch.ustengrav",
+        "location": "",
+        "tags": [
+          "Ustengrav",
+          "Nordic tomb",
+          "Hjaalmarch",
+          "Jurgen Windcaller",
+          "Greybeards",
+          "marsh"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "ustengrav"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\")",
+        "content": "Folgunthur is an old Nordic barrow across the marsh north of Morthal. Old tales say that one of the three murderous sons of the archmage Gauldur was hunted down and entombed there in the days of King Harald.",
+        "display_name": "Folgunthur",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "dungeon.hjaalmarch.folgunthur",
+        "location": "",
+        "tags": [
+          "Folgunthur",
+          "Nordic barrow",
+          "Hjaalmarch",
+          "Gauldur",
+          "draugr",
+          "marsh"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "folgunthur"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\")",
+        "content": "{% if get_quest_stage(\"MS14\", false) < 200 %}Movarth's Lair is a cave in the marsh a short walk northeast of Morthal. It is named for Movarth, a master vampire believed to have been destroyed long ago, and sensible folk keep well away from it.{% else %}Movarth's Lair is a cave in the marsh a short walk northeast of Morthal. The master vampire Movarth hid there with his coven and plotted to enslave the town, until {{ playerName }} went in and destroyed him.{% endif %}",
+        "display_name": "Movarth's Lair",
+        "emotion": "",
+        "importance": 0.65,
+        "knowledge_key": "dungeon.hjaalmarch.movarths_lair",
+        "location": "",
+        "tags": [
+          "Movarth's Lair",
+          "cave",
+          "Hjaalmarch",
+          "Morthal",
+          "Movarth",
+          "vampires"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "movarth-s-lair"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "actorName == \"Alva\"",
+        "content": "Movarth's Lair is the cave in the marsh northeast of Morthal where the master vampire Movarth dwells with his coven. From there he directs Alva's work in the town.",
+        "display_name": "Movarth's Lair - The Coven",
+        "emotion": "",
+        "importance": 0.74,
+        "knowledge_key": "dungeon.hjaalmarch.movarths_lair",
+        "location": "",
+        "tags": [
+          "Movarth's Lair",
+          "Movarth",
+          "coven",
+          "vampires",
+          "Morthal",
+          "Alva"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "movarth-s-lair-the-coven"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\")",
+        "content": "Labyrinthian is a vast ruin high in the mountains south of Stonehills and southeast of Morthal, on the pass toward Whiterun Hold. Scholars say it began as a temple to the dragons and grew into Bromjunaar, a great city of the Dragon Cult, and that the archmage Shalidor later raised his famous maze there. It has been a ruin for ages.",
+        "display_name": "Labyrinthian",
+        "emotion": "",
+        "importance": 0.7,
+        "knowledge_key": "dungeon.hjaalmarch.labyrinthian",
+        "location": "",
+        "tags": [
+          "Labyrinthian",
+          "Bromjunaar",
+          "ruin",
+          "Hjaalmarch",
+          "Dragon Cult",
+          "Shalidor",
+          "maze"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "labyrinthian"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\")",
+        "content": "Robber's Gorge is a bandit stronghold in the far southwest of Hjaalmarch, north of Rorikstead on the way toward Dragon Bridge. The gang that holds it preys on whoever travels that road.",
+        "display_name": "Robber's Gorge",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "dungeon.hjaalmarch.robbers_gorge",
+        "location": "",
+        "tags": [
+          "Robber's Gorge",
+          "bandits",
+          "Hjaalmarch",
+          "road",
+          "Rorikstead",
+          "Dragon Bridge"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "robber-s-gorge"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\")",
+        "content": "Stonehills is a small mining settlement in the hills east of Morthal, built around the iron diggings of Rockwallow Mine. The mine belongs to Bryling of Solitude. Sorli the Builder and her husband Pactur run it for her and send the ore to Solitude.",
+        "display_name": "Stonehills",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "dungeon.hjaalmarch.stonehills",
+        "location": "",
+        "tags": [
+          "Stonehills",
+          "Rockwallow Mine",
+          "iron",
+          "Hjaalmarch",
+          "Sorli the Builder",
+          "Bryling"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "stonehills"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\")",
+        "content": "Kjenstag Ruins are a scatter of ancient Nordic stonework between Morthal and Stonehills. Nobody lives there.",
+        "display_name": "Kjenstag Ruins",
+        "emotion": "",
+        "importance": 0.51,
+        "knowledge_key": "dungeon.hjaalmarch.kjenstag_ruins",
+        "location": "",
+        "tags": [
+          "Kjenstag Ruins",
+          "Nordic ruin",
+          "Hjaalmarch",
+          "Stonehills",
+          "Morthal"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "kjenstag-ruins"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\")",
+        "content": "The Apprentice Stone is one of Skyrim's standing stones, set out in the marsh northwest of Morthal. Those who take its sign are said to recover their magicka far faster, at the price of being much easier to hurt with spells.",
+        "display_name": "Apprentice Stone",
+        "emotion": "",
+        "importance": 0.55,
+        "knowledge_key": "dungeon.hjaalmarch.apprentice_stone",
+        "location": "",
+        "tags": [
+          "Apprentice Stone",
+          "standing stone",
+          "Hjaalmarch",
+          "marsh",
+          "magicka"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "apprentice-stone"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionHjaalmarch\")",
+        "content": "Dead Men's Respite is an ancient Nordic crypt in the hills southwest of Morthal, toward Dragon Bridge. It is a place of the restless dead.",
+        "display_name": "Dead Men's Respite",
+        "emotion": "",
+        "importance": 0.6,
+        "knowledge_key": "dungeon.hjaalmarch.dead_mens_respite",
+        "location": "",
+        "tags": [
+          "Dead Men's Respite",
+          "Nordic crypt",
+          "Hjaalmarch",
+          "draugr",
+          "Morthal"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "dead-men-s-respite"
+      }
+    ]
+  }
+}

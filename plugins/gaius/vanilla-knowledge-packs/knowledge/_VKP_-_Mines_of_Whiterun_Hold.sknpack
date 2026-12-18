@@ -1,0 +1,53 @@
+{
+  "skyrimnet_knowledge_pack": {
+    "author": "_gaius",
+    "description": "Iron mines of Whiterun Hold - what they pull from the ground and who controls the veins.",
+    "entry_count": 2,
+    "exported_at": "2026-12-10T01:25:07Z",
+    "format_version": 3,
+    "name": "_VKP - Mines of Whiterun Hold",
+    "npc_groups": [],
+    "version": "1.1.0",
+    "entries": [
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "Halted Stream Camp is a bandit camp a short way north of Whiterun with a mine inside. It is rich in iron, with a little corundum, and the bandits keep a forge there.",
+        "display_name": "Halted Stream Camp - Iron",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "mine.whiterun.halted_stream",
+        "location": "",
+        "tags": [
+          "Halted Stream Camp",
+          "iron",
+          "corundum",
+          "Whiterun Hold",
+          "bandit camp",
+          "mine"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "halted-stream-camp-iron"
+      },
+      {
+        "always_inject": false,
+        "condition_expr": "is_in_faction(actorUUID, \"CrimeFactionWhiterun\")",
+        "content": "Embershard Mine lies in the hills a short way southwest of Riverwood. Its tunnels hold several veins of iron, but no honest miners work it now - bandits have made a camp of it.",
+        "display_name": "Embershard Mine - Iron",
+        "emotion": "",
+        "importance": 0.5,
+        "knowledge_key": "mine.whiterun.embershard",
+        "location": "",
+        "tags": [
+          "Embershard Mine",
+          "iron",
+          "ore",
+          "Riverwood",
+          "bandits"
+        ],
+        "type": "KNOWLEDGE",
+        "key": "embershard-mine-iron"
+      }
+    ]
+  }
+}
