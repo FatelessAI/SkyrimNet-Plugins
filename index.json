@@ -1,8 +1,78 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T09:18:54.870Z",
-  "stats_as_of": "2026-12-18T09:18:54.736Z",
+  "generated_at": "2026-12-18T09:30:17.600Z",
+  "stats_as_of": "2026-12-18T09:25:21.747Z",
   "plugins": [
+    {
+      "id": "plugins/zevick/physical-diaries",
+      "plugin_id": "zevick.physical-diaries",
+      "type": "listing",
+      "title": "Physical Diaries",
+      "tagline": "Adds diary books to NPC's inventories to read SkyrimNet diaries in game",
+      "author": "zevick",
+      "tags": [
+        "physical",
+        "diaries",
+        "writing",
+        "journal"
+      ],
+      "nsfw": false,
+      "icon": "diary",
+      "mods": [],
+      "first_published": "2026-10-10T02:04:26Z",
+      "last_updated": "2026-12-18T09:29:26Z",
+      "version": "2.0.3",
+      "history": [
+        {
+          "version": "2.0.3",
+          "commit": "b8c59e329877d515a3c13c11c26e8a84ac08d0e2",
+          "date": "2026-12-18T09:29:26Z",
+          "changelog": "- Potential bug fix for \"NPCs Write Diaries\" not saving in the MCM\n- New MCM page \"Never Write\"\n   - New setting \"Only Unique NPCs Write\" (default on)\n   - Additionally, specific actors or factions can be excluded from writing diaries\n   - These setting only apply to diary generation triggered by Physical Diaries"
+        },
+        {
+          "version": "2.0.2",
+          "commit": "abba1c1347f7f01218ce3dc2b797c793042bf232",
+          "date": "2026-11-03T05:33:48Z",
+          "changelog": "- General goods merchants always sell blank journals. Blank journals no longer appear in houses.\n- Logging improvements\n- Changes to how Cyrillic text is encoded"
+        },
+        {
+          "version": "2.0.1",
+          "commit": "878ce51756f4078e60a90635d38ef90eafc3b5dd",
+          "date": "2026-10-10T22:52:52Z",
+          "changelog": "Fixed a conflict with Dynamic Strings Distributor that caused the game to crash."
+        },
+        {
+          "version": "2.0.0",
+          "commit": "9e72de6d1407fd6261052a280882a256d13389dd",
+          "date": "2026-10-10T02:04:26Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://github.com/zevck/SkyrimNet-Physical-Diaries/blob/main/README.md",
+      "languages": [
+        "en",
+        "zh",
+        "fr",
+        "de",
+        "it",
+        "ja",
+        "pl",
+        "ru",
+        "es"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.jpg",
+        "sha": "fff3bba8682bf7ba2f0525dbb573cd64b984da8e",
+        "commit": "abba1c1347f7f01218ce3dc2b797c793042bf232",
+        "width": 1920,
+        "height": 1080
+      },
+      "stats": {
+        "downloads": 170,
+        "endorsements": 1
+      }
+    },
     {
       "id": "plugins/tetherball88/m-a-r-a-s-marry-anyone-rule-all-skyrim",
       "plugin_id": "tetherball88.m-a-r-a-s-marry-anyone-rule-all-skyrim",
@@ -5266,70 +5336,6 @@
       "stats": {
         "downloads": 182,
         "endorsements": 3
-      }
-    },
-    {
-      "id": "plugins/zevick/physical-diaries",
-      "plugin_id": "zevick.physical-diaries",
-      "type": "listing",
-      "title": "Physical Diaries",
-      "tagline": "Adds diary books to NPC's inventories to read SkyrimNet diaries in game",
-      "author": "zevick",
-      "tags": [
-        "physical",
-        "diaries",
-        "writing",
-        "journal"
-      ],
-      "nsfw": false,
-      "icon": "diary",
-      "mods": [],
-      "first_published": "2026-10-10T02:04:26Z",
-      "last_updated": "2026-11-03T05:33:48Z",
-      "version": "2.0.2",
-      "history": [
-        {
-          "version": "2.0.2",
-          "commit": "abba1c1347f7f01218ce3dc2b797c793042bf232",
-          "date": "2026-11-03T05:33:48Z",
-          "changelog": "- General goods merchants always sell blank journals. Blank journals no longer appear in houses.\n- Logging improvements\n- Changes to how Cyrillic text is encoded"
-        },
-        {
-          "version": "2.0.1",
-          "commit": "878ce51756f4078e60a90635d38ef90eafc3b5dd",
-          "date": "2026-10-10T22:52:52Z",
-          "changelog": "Fixed a conflict with Dynamic Strings Distributor that caused the game to crash."
-        },
-        {
-          "version": "2.0.0",
-          "commit": "9e72de6d1407fd6261052a280882a256d13389dd",
-          "date": "2026-10-10T02:04:26Z",
-          "changelog": "Initial release"
-        }
-      ],
-      "external_url": "https://github.com/zevck/SkyrimNet-Physical-Diaries/blob/main/README.md",
-      "languages": [
-        "en",
-        "zh",
-        "fr",
-        "de",
-        "it",
-        "ja",
-        "pl",
-        "ru",
-        "es"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.jpg",
-        "sha": "fff3bba8682bf7ba2f0525dbb573cd64b984da8e",
-        "commit": "abba1c1347f7f01218ce3dc2b797c793042bf232",
-        "width": 1920,
-        "height": 1080
-      },
-      "stats": {
-        "downloads": 170,
-        "endorsements": 1
       }
     },
     {
