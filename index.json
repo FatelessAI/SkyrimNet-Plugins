@@ -1,8 +1,185 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T15:18:54.962Z",
-  "stats_as_of": "2026-12-18T15:18:54.917Z",
+  "generated_at": "2026-12-18T15:26:43.423Z",
+  "stats_as_of": "2026-12-18T15:26:43.300Z",
   "plugins": [
+    {
+      "id": "plugins/loyt/servitudenet",
+      "plugin_id": "loyt.servitudenet",
+      "type": "listing",
+      "title": "ServitudeNet",
+      "tagline": "The owner NPC of Mothra's Petplay, decided by the LLM.",
+      "author": "loyt",
+      "tags": [
+        "NSFW",
+        "follower"
+      ],
+      "nsfw": true,
+      "icon": "mask",
+      "mods": [
+        {
+          "name": "MothrasPetplay.esp",
+          "file": "mothraspetplay.esp",
+          "required": true
+        }
+      ],
+      "first_published": "2026-12-18T15:25:56Z",
+      "last_updated": "2026-12-18T15:25:56Z",
+      "version": "0.24.4",
+      "history": [
+        {
+          "version": "0.24.4",
+          "commit": "2c56c497f8ad48f388059451b449ecc778f2a4be",
+          "date": "2026-12-18T15:25:56Z",
+          "changelog": "Initial beta1 release"
+        }
+      ],
+      "external_url": "https://github.com/LoytSer/ServitudeNet/releases/tag/ServitudeNet",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "32fcfce88622b384fe07ab8e4f75fd9a9172230c",
+        "commit": "2c56c497f8ad48f388059451b449ecc778f2a4be",
+        "width": 1312,
+        "height": 736
+      },
+      "stats": {
+        "downloads": 0,
+        "endorsements": 0
+      }
+    },
+    {
+      "id": "plugins/7regalrascal7/delectatio-et-dominium",
+      "plugin_id": "7regalrascal7.delectatio-et-dominium",
+      "type": "listing",
+      "title": "Delectatio et Dominium",
+      "tagline": "Bedroom drama for SkyrimNet: NPCs who flirt, grab, fight, pose, mark, rob and spare you, because the AI decided they would. Modular, for SexLab and OStim.",
+      "author": "7regalrascal7",
+      "tags": [
+        "SexLab",
+        "OStim",
+        "Fill Her Up",
+        "GS Pose",
+        "Baka",
+        "SlaveTats",
+        "Defeat",
+        "Interactions"
+      ],
+      "nsfw": true,
+      "icon": "heart",
+      "mods": [
+        {
+          "name": "SexLab.esm",
+          "file": "sexlab.esm",
+          "required": false
+        },
+        {
+          "name": "OStim.esp",
+          "file": "ostim.esp",
+          "required": false
+        },
+        {
+          "name": "sr_FillHerUp.esp",
+          "file": "sr_fillherup.esp",
+          "required": false
+        },
+        {
+          "name": "SlaveTats.esp",
+          "file": "slavetats.esp",
+          "required": false
+        },
+        {
+          "name": "_GSPoses.esp",
+          "file": "_gsposes.esp",
+          "required": false
+        },
+        {
+          "name": "OCum.esp",
+          "file": "ocum.esp",
+          "required": false
+        },
+        {
+          "name": "SkyrimNet_SexLab.esp",
+          "file": "skyrimnet_sexlab.esp",
+          "required": false
+        },
+        {
+          "name": "TT_OStimNet.esp",
+          "file": "tt_ostimnet.esp",
+          "required": false
+        },
+        {
+          "name": "EmoTears4NPCs.esp",
+          "file": "emotears4npcs.esp",
+          "required": false
+        },
+        {
+          "name": "EmoTearsSpells.esp",
+          "file": "emotearsspells.esp",
+          "required": false
+        }
+      ],
+      "first_published": "2026-10-27T00:49:15Z",
+      "last_updated": "2026-12-18T15:25:50Z",
+      "version": "0.7.1",
+      "history": [
+        {
+          "version": "0.7.1",
+          "commit": "1cea6d108a671c8985fce31c48874df63a6e9064",
+          "date": "2026-12-18T15:25:50Z",
+          "changelog": "**0.7.1.** This replaces the 0.6.7 listing: 0.7.0 and 0.7.1 are both included.\n\n**New in 0.7.1**\n- **My settings:** settings you change in the DeD menu are kept outside your saves and given to every new game.\n- **Paired Align** by Shin (Hedgeborn): paired animations line up better.\n- **Party defeats:** far-off companions are gathered, creature victors take turns, no outside scenes start in the middle.\n- **Women who force men lead the scene:** female-dominant animations come first.\n- **Your say:** executions chosen by the AI ask first; **Companions on Companions** limits what companions do to each other; **Named people only** for DeD Defeat.\n- **AI Action Cooldown** counts real seconds.\n- **MARAS** support in Dirty Talk.\n- **Fixed:** a menu that could freeze the game, NPCs stuck downed, Dirty Talk pages not answering on OStim-only installs, and more.\n\n**New in 0.7.0 - Talk Dirty to Me (beta)**\n- **DeD Dirty Talk**, a new module: cue cards, talk in scenes, kinks, sexual behavior, relationship tags and approaches.\n- **Held clothes:** whoever strips you keeps your clothes until they are given back.\n- A Baka interaction wheel, DeD-styled question cards, and an optional VR camera fix (VRSceneBridge by UniteK).\n\n**Not yet tested in game:** My settings, the new cooldown, Companions on Companions, downed bystanders staying down, and the wider creature scene check. Reports are welcome.\n\nUpgrading from 0.6.x or 0.7.0: run the installer again, choose Replace, and tick DeD Dirty Talk. With bug reports, please send `DeDDowned.log`, `DeDService.log`, `DeDDirtyTalk.log` and `Papyrus.0.log`."
+        },
+        {
+          "version": "0.6.7",
+          "commit": "1aefaa5e44a3c5f7fe2a5bf5c7135fdc0478d97d",
+          "date": "2026-12-08T02:00:31Z",
+          "changelog": "**0.6.7 - Director's Cut.** This replaces the 0.6.3 listing: 0.6.4 to 0.6.7 are all included.\n\n- **Director Mode:** from the DeD menu, pick an action, who does it, to whom and why. The Director overrules settings where it can, names whatever still stops an action, and can knock the target down first.\n- **Ask first:** \"NPCs May Target You\" has a middle level: a box asks you before each action starts (Allow, Refuse, Refuse silently).\n- **Ask to tattoo and Agree to tattoo** are separate actions; tattoos chosen by the AI work again, and a design SlaveTats refuses is replaced by another.\n- **No SexLab requests in the middle of an action** for 15 seconds after it starts (setting Hold SexLab Starts).\n- **DeD Defeat:** who may do what to whom, by sex; Skyrim VR (port by unitek1); a button-mash struggle (StruggleLab); level scaling; sales to SkyrimNet Slave Auction; creature victors; lingering harm never kills after a down.\n- **Cleaner modules:** Cum, FHU Inflation and SlaveTats each run from their own plugin; none requires another.\n- **From 0.6.6 - Consent and Constraint:** ask to tattoo from the menu, tattoo by force on bound arms, covert Drug Food, an override for a defeat mod that is switched off.\n- **From 0.6.5 - Strings Attached:** tie up in DeD Defeat with a way out and consequences, sales tie first, the spank and pose rings, Enslave [DOM], missing optional mods no longer break whole scripts.\n- **From 0.6.4 - Keeping Time:** timers that count play time only, cum decal fixes, spank marks that fade, DeD Defeat fixes.\n\nUpgrading: run the installer again and choose Replace, and enable the new DeD_Cum.esp, DeD_FHU.esp and DeD_SlaveTats.esp. Please send `DeDDowned.log`, `DeDService.log` and `Papyrus.0.log` with any bug report."
+        },
+        {
+          "version": "0.6.3",
+          "commit": "7a0067c2275c459e74c130089ebbfc350e22d612",
+          "date": "2026-12-03T03:28:54Z",
+          "changelog": "**0.6.3 - Back on Your Feet.** DeD Downed is now **DeD Defeat** (names only; saves and settings carry over). This replaces the 0.6.0 listing: 0.6.1, 0.6.2 and 0.6.3 are all included.\n\n- **Persistent pacification fixed:** enemies and companions fight again after a defeat; saves already affected are cleaned up at load.\n- **Free camera while down:** TFC and photo modes work while you lie beaten. DeD's own camera turning is now optional (off by default), so it leaves your camera mods alone.\n- **Hold Jump for 10 seconds to break free;** Panic Reset ends an encounter cleanly.\n- **The winners stay and watch** you and your downed companions; the fade waits for every scene to end; encounter scenes can run quicker; the robbery report is a readable list.\n- **Baka downs** (a lost struggle) keep your health.\n- **One defeat mod at a time:** with SexLab Defeat, ODefeat or Naked Defeat installed, DeD Defeat stands aside and tells you why.\n- **Also since 0.6.0:** crawling and looking around while down, the struggle, spoken lines from the winners, the robbery report and a thief quest, the Defeats history page, a faster DeD menu, and Cum v2 / Fill Her Up / SlaveTats fixes.\n\nUpgrading: install into a fresh mod folder in place of the old one. Please send `DeDDowned.log`, `DeDService.log` and `Papyrus.0.log` with any bug report."
+        },
+        {
+          "version": "0.6.0",
+          "commit": "12933b94ecffe0f7a08d83240eac0704cf0dd688",
+          "date": "2026-11-26T16:17:38Z",
+          "changelog": "**0.6.0 - Beaten, Not Dead.** DeD Downed replaces Acheron: losing a fight downs you instead of killing you, and the winners decide what happens next (robbery, threats, a scene, or worse), weighted by your settings. Companions can heal you, help you up or take advantage; beaten enemies can be talked into standing down; restraints, and a Wounded effect until you sleep.\n\nAlso includes 0.5.0: one combined DeD menu on Magelight UI (PrismaUI is no longer needed), a tattoo and makeup overhaul with live preview and descriptions the AI can read, scene hand-off to SkyrimNet-SexLab Integration and OStimNet, and spanking during scenes.\n\nUpgrading from 0.4.x: install into a new mod folder and untick SkyrimNet_AcheronIntegration.esp; keep Acheron switched off in its MCM, or remove it after Prepare to Remove Acheron in the DeD MCM."
+        },
+        {
+          "version": "0.4.0",
+          "commit": "687d0105f99302460258df9d8336b0d7946395fd",
+          "date": "2026-11-12T02:23:53Z",
+          "changelog": "Delectatio et Dominium 0.4.0\n\nNarrative Selection — the headline. Every ambient mode now casts its own scenes: one LLM call picks who acts, what they do, to whom, and why — from live context (bios, arousal, memories, recent events), not dice. And the \"why\" ships in the cue itself: \"that display of strength is the first thing in this cursed room worth wanting.\" Toggle per module if you prefer plain cues.\n\nReaction lanes everywhere — direct narration / NPC thought / player speech / player thought, unified across GS poses and Baka actions, one lane per event in rotation, with a guaranteed acknowledgment floor so no pose happens unseen.\n\nTriggers that say what happened — rich cue descriptions now flow directly into trigger text (live-proven {{ event_data }} channel). No more \"something happened, react.\"\n\nArousal doctrine completed — the last mechanical banding retired. All reaction registers render as suggestions beside actual arousal facts; the LLM picks what fits the person and the moment.\n\nHonest cadence — clocks arm at dispatch, not fire; missed LLM answers no longer burn cadence slots; fast modes auto-lean their prompts to stay affordable. 60s default.\n\nThe Acheron fix — the follower soft-lock is dead at its roots: Acheron rescues work on NPCs, Prisma HelpUp always releases, and standing over downed companions post-combat extends their wait by one minute, not forever.\n\nSofter feet — EmoTears4NPCs is now a true soft dependency (it was never actually used). One hidden load-order constraint gone.\n\nThe theme: every \"broken system\" this cycle was a too-literal gatekeeper, while the model's answers kept being the healthiest layer. 0.4.0 stops second-guessing the model — complete information, honest timing, gates that check spelling. The mod now speaks in complete sentences."
+        },
+        {
+          "version": "0.3.0",
+          "commit": "5b64db3fe63da5453bbdb5638b302c28011e18e4",
+          "date": "2026-10-27T00:49:15Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://github.com/regalrascal/Delectatio-et-Dominium/releases/tag/v0.7.1",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "aff62b481b43251fbe1d895cf99cbaebeae704ce",
+        "commit": "5b64db3fe63da5453bbdb5638b302c28011e18e4",
+        "width": 1352,
+        "height": 760
+      },
+      "stats": {
+        "downloads": 572,
+        "endorsements": 2
+      }
+    },
     {
       "id": "plugins/zevick/physical-diaries",
       "plugin_id": "zevick.physical-diaries",
@@ -2799,129 +2976,6 @@
       "stats": {
         "downloads": 81,
         "endorsements": 0
-      }
-    },
-    {
-      "id": "plugins/7regalrascal7/delectatio-et-dominium",
-      "plugin_id": "7regalrascal7.delectatio-et-dominium",
-      "type": "listing",
-      "title": "Delectatio et Dominium",
-      "tagline": "Bedroom drama for SkyrimNet: NPCs who flirt, grab, fight, pose, mark, rob and spare you, because the AI decided they would. Modular, for SexLab and OStim.",
-      "author": "7regalrascal7",
-      "tags": [
-        "SexLab",
-        "OStim",
-        "Fill Her Up",
-        "GS Pose",
-        "Baka",
-        "SlaveTats",
-        "Defeat",
-        "Interactions"
-      ],
-      "nsfw": true,
-      "icon": "heart",
-      "mods": [
-        {
-          "name": "SexLab.esm",
-          "file": "sexlab.esm",
-          "required": false
-        },
-        {
-          "name": "OStim.esp",
-          "file": "ostim.esp",
-          "required": false
-        },
-        {
-          "name": "sr_FillHerUp.esp",
-          "file": "sr_fillherup.esp",
-          "required": false
-        },
-        {
-          "name": "SlaveTats.esp",
-          "file": "slavetats.esp",
-          "required": false
-        },
-        {
-          "name": "_GSPoses.esp",
-          "file": "_gsposes.esp",
-          "required": false
-        },
-        {
-          "name": "OCum.esp",
-          "file": "ocum.esp",
-          "required": false
-        },
-        {
-          "name": "SkyrimNet_SexLab.esp",
-          "file": "skyrimnet_sexlab.esp",
-          "required": false
-        },
-        {
-          "name": "TT_OStimNet.esp",
-          "file": "tt_ostimnet.esp",
-          "required": false
-        },
-        {
-          "name": "EmoTears4NPCs.esp",
-          "file": "emotears4npcs.esp",
-          "required": false
-        },
-        {
-          "name": "EmoTearsSpells.esp",
-          "file": "emotearsspells.esp",
-          "required": false
-        }
-      ],
-      "first_published": "2026-10-27T00:49:15Z",
-      "last_updated": "2026-12-08T02:00:31Z",
-      "version": "0.6.7",
-      "history": [
-        {
-          "version": "0.6.7",
-          "commit": "1aefaa5e44a3c5f7fe2a5bf5c7135fdc0478d97d",
-          "date": "2026-12-08T02:00:31Z",
-          "changelog": "**0.6.7 - Director's Cut.** This replaces the 0.6.3 listing: 0.6.4 to 0.6.7 are all included.\n\n- **Director Mode:** from the DeD menu, pick an action, who does it, to whom and why. The Director overrules settings where it can, names whatever still stops an action, and can knock the target down first.\n- **Ask first:** \"NPCs May Target You\" has a middle level: a box asks you before each action starts (Allow, Refuse, Refuse silently).\n- **Ask to tattoo and Agree to tattoo** are separate actions; tattoos chosen by the AI work again, and a design SlaveTats refuses is replaced by another.\n- **No SexLab requests in the middle of an action** for 15 seconds after it starts (setting Hold SexLab Starts).\n- **DeD Defeat:** who may do what to whom, by sex; Skyrim VR (port by unitek1); a button-mash struggle (StruggleLab); level scaling; sales to SkyrimNet Slave Auction; creature victors; lingering harm never kills after a down.\n- **Cleaner modules:** Cum, FHU Inflation and SlaveTats each run from their own plugin; none requires another.\n- **From 0.6.6 - Consent and Constraint:** ask to tattoo from the menu, tattoo by force on bound arms, covert Drug Food, an override for a defeat mod that is switched off.\n- **From 0.6.5 - Strings Attached:** tie up in DeD Defeat with a way out and consequences, sales tie first, the spank and pose rings, Enslave [DOM], missing optional mods no longer break whole scripts.\n- **From 0.6.4 - Keeping Time:** timers that count play time only, cum decal fixes, spank marks that fade, DeD Defeat fixes.\n\nUpgrading: run the installer again and choose Replace, and enable the new DeD_Cum.esp, DeD_FHU.esp and DeD_SlaveTats.esp. Please send `DeDDowned.log`, `DeDService.log` and `Papyrus.0.log` with any bug report."
-        },
-        {
-          "version": "0.6.3",
-          "commit": "7a0067c2275c459e74c130089ebbfc350e22d612",
-          "date": "2026-12-03T03:28:54Z",
-          "changelog": "**0.6.3 - Back on Your Feet.** DeD Downed is now **DeD Defeat** (names only; saves and settings carry over). This replaces the 0.6.0 listing: 0.6.1, 0.6.2 and 0.6.3 are all included.\n\n- **Persistent pacification fixed:** enemies and companions fight again after a defeat; saves already affected are cleaned up at load.\n- **Free camera while down:** TFC and photo modes work while you lie beaten. DeD's own camera turning is now optional (off by default), so it leaves your camera mods alone.\n- **Hold Jump for 10 seconds to break free;** Panic Reset ends an encounter cleanly.\n- **The winners stay and watch** you and your downed companions; the fade waits for every scene to end; encounter scenes can run quicker; the robbery report is a readable list.\n- **Baka downs** (a lost struggle) keep your health.\n- **One defeat mod at a time:** with SexLab Defeat, ODefeat or Naked Defeat installed, DeD Defeat stands aside and tells you why.\n- **Also since 0.6.0:** crawling and looking around while down, the struggle, spoken lines from the winners, the robbery report and a thief quest, the Defeats history page, a faster DeD menu, and Cum v2 / Fill Her Up / SlaveTats fixes.\n\nUpgrading: install into a fresh mod folder in place of the old one. Please send `DeDDowned.log`, `DeDService.log` and `Papyrus.0.log` with any bug report."
-        },
-        {
-          "version": "0.6.0",
-          "commit": "12933b94ecffe0f7a08d83240eac0704cf0dd688",
-          "date": "2026-11-26T16:17:38Z",
-          "changelog": "**0.6.0 - Beaten, Not Dead.** DeD Downed replaces Acheron: losing a fight downs you instead of killing you, and the winners decide what happens next (robbery, threats, a scene, or worse), weighted by your settings. Companions can heal you, help you up or take advantage; beaten enemies can be talked into standing down; restraints, and a Wounded effect until you sleep.\n\nAlso includes 0.5.0: one combined DeD menu on Magelight UI (PrismaUI is no longer needed), a tattoo and makeup overhaul with live preview and descriptions the AI can read, scene hand-off to SkyrimNet-SexLab Integration and OStimNet, and spanking during scenes.\n\nUpgrading from 0.4.x: install into a new mod folder and untick SkyrimNet_AcheronIntegration.esp; keep Acheron switched off in its MCM, or remove it after Prepare to Remove Acheron in the DeD MCM."
-        },
-        {
-          "version": "0.4.0",
-          "commit": "687d0105f99302460258df9d8336b0d7946395fd",
-          "date": "2026-11-12T02:23:53Z",
-          "changelog": "Delectatio et Dominium 0.4.0\n\nNarrative Selection — the headline. Every ambient mode now casts its own scenes: one LLM call picks who acts, what they do, to whom, and why — from live context (bios, arousal, memories, recent events), not dice. And the \"why\" ships in the cue itself: \"that display of strength is the first thing in this cursed room worth wanting.\" Toggle per module if you prefer plain cues.\n\nReaction lanes everywhere — direct narration / NPC thought / player speech / player thought, unified across GS poses and Baka actions, one lane per event in rotation, with a guaranteed acknowledgment floor so no pose happens unseen.\n\nTriggers that say what happened — rich cue descriptions now flow directly into trigger text (live-proven {{ event_data }} channel). No more \"something happened, react.\"\n\nArousal doctrine completed — the last mechanical banding retired. All reaction registers render as suggestions beside actual arousal facts; the LLM picks what fits the person and the moment.\n\nHonest cadence — clocks arm at dispatch, not fire; missed LLM answers no longer burn cadence slots; fast modes auto-lean their prompts to stay affordable. 60s default.\n\nThe Acheron fix — the follower soft-lock is dead at its roots: Acheron rescues work on NPCs, Prisma HelpUp always releases, and standing over downed companions post-combat extends their wait by one minute, not forever.\n\nSofter feet — EmoTears4NPCs is now a true soft dependency (it was never actually used). One hidden load-order constraint gone.\n\nThe theme: every \"broken system\" this cycle was a too-literal gatekeeper, while the model's answers kept being the healthiest layer. 0.4.0 stops second-guessing the model — complete information, honest timing, gates that check spelling. The mod now speaks in complete sentences."
-        },
-        {
-          "version": "0.3.0",
-          "commit": "5b64db3fe63da5453bbdb5638b302c28011e18e4",
-          "date": "2026-10-27T00:49:15Z",
-          "changelog": "Initial release"
-        }
-      ],
-      "external_url": "https://github.com/regalrascal/Delectatio-et-Dominium/releases/tag/v0.6.7",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.png",
-        "sha": "aff62b481b43251fbe1d895cf99cbaebeae704ce",
-        "commit": "5b64db3fe63da5453bbdb5638b302c28011e18e4",
-        "width": 1352,
-        "height": 760
-      },
-      "stats": {
-        "downloads": 572,
-        "endorsements": 2
       }
     },
     {
