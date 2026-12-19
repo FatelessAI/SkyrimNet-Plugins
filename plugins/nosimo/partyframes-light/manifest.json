@@ -25,6 +25,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://github.com/Nosimo-SN/PartyFrames-Light/releases/latest",
-  "version": "0.4.10",
-  "changelog": "Fixes the once-per-second follower scan workload that could cause noticeable hitches, while retaining 0.4.9's combat and sandbox companion handling.\n\n-Spreads actor discovery across game-thread ticks instead of classifying every actor in one task. Existing party members and nearby high-process actors take priority; low/unloaded actors are checked in background passes.\n-Limits each slice to 32 actors and stops between actors after 2 ms. Individual engine/API calls and portrait reads cannot be interrupted by this budget.\n-Avoids recruitment lookups for actors that cannot qualify through those paths. Recruitment, dismissal and visibility settings retain their existing rules.\n-Adds throttled timing diagnostics for scan slices exceeding 8 ms, including the slowest actor and membership/portrait timing."
+  "version": "0.4.11",
+  "changelog": "Serana visibility fixes"
 }
