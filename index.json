@@ -1,8 +1,105 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T14:18:49.524Z",
-  "stats_as_of": "2026-12-19T14:14:29.470Z",
+  "generated_at": "2026-12-19T14:30:07.005Z",
+  "stats_as_of": "2026-12-19T14:30:06.904Z",
   "plugins": [
+    {
+      "id": "plugins/nosimo/partyframes-light",
+      "plugin_id": "nosimo.partyframes-light",
+      "type": "listing",
+      "title": "PartyFrames Light",
+      "tagline": "Magelight UI based Party Frames",
+      "author": "nosimo",
+      "tags": [
+        "party",
+        "frames"
+      ],
+      "nsfw": false,
+      "icon": "package",
+      "mods": [
+        {
+          "name": "SeverActions.esp",
+          "file": "severactions.esp",
+          "required": false
+        },
+        {
+          "name": "SeversHearth.esp",
+          "file": "severshearth.esp",
+          "required": false
+        }
+      ],
+      "first_published": "2026-11-17T08:03:21Z",
+      "last_updated": "2026-12-19T14:29:23Z",
+      "version": "0.4.11",
+      "history": [
+        {
+          "version": "0.4.11",
+          "commit": "87163b63e779cdb8bc340dfe926c891500964c43",
+          "date": "2026-12-19T14:29:23Z",
+          "changelog": "Serana visibility fixes"
+        },
+        {
+          "version": "0.4.10",
+          "commit": "8912e08164cab5c5419ddd1fa743fbc79b528b38",
+          "date": "2026-12-16T03:11:54Z",
+          "changelog": "Fixes the once-per-second follower scan workload that could cause noticeable hitches, while retaining 0.4.9's combat and sandbox companion handling.\n\n-Spreads actor discovery across game-thread ticks instead of classifying every actor in one task. Existing party members and nearby high-process actors take priority; low/unloaded actors are checked in background passes.\n-Limits each slice to 32 actors and stops between actors after 2 ms. Individual engine/API calls and portrait reads cannot be interrupted by this budget.\n-Avoids recruitment lookups for actors that cannot qualify through those paths. Recruitment, dismissal and visibility settings retain their existing rules.\n-Adds throttled timing diagnostics for scan slices exceeding 8 ms, including the slowest actor and membership/portrait timing."
+        },
+        {
+          "version": "0.4.9",
+          "commit": "b23a3cd73ba78ed25ad7c04dc288bbf5fb4dd21f",
+          "date": "2026-12-16T01:19:05Z",
+          "changelog": "-Recruited companions now stay in the frames when combat, waiting or sandboxing interrupts their current follow package. \n-Follow membership is checked independently of the running package. \n-Dismissed companions disappear when their membership clears; roster or teammate status alone still does not qualify an actor.\n-Uses SeverActions' player follow link and standard current-follower recruitment state.\n-Preserves casual follower settings, companions-only mode, horse and surveillance exclusions, and optional summons.\n-Adds severFollowLink and currentFollower diagnostics to PartyLight.log."
+        },
+        {
+          "version": "0.4.8",
+          "commit": "e11191f0b87feb1834ac76418dbf64887aff25f5",
+          "date": "2026-12-09T23:36:31Z",
+          "changelog": "__Magelight main menu card added, requires Magelight UI 1.11+__\n* Settings keybind is unset on fresh install, existing keybinds remain, clear keybind buttons added\n* SKSE menu framework for setting keybind remains (soft dependancy, optional)"
+        },
+        {
+          "version": "0.4.7",
+          "commit": "d2502caab735580eaab6564d8e227ca5e034a091",
+          "date": "2026-12-05T01:41:17Z",
+          "changelog": "# Added SKSE menuframework menu to change keybinding or directly open magelight settings page"
+        },
+        {
+          "version": "0.4.6",
+          "commit": "8502b5bc869547ccaa7dcee6ddefc626a2df471f",
+          "date": "2026-11-22T12:32:58Z",
+          "changelog": "# Adds Exclude horses under Follower selection, enabled by default.\n- Applies before other follower, casual, camp and summon admission checks.\n- Uses Skyrim's built-in horse-keyword classification, covering vanilla horses and modded horses carrying that keyword.\n- Turning it off restores normal follower detection; owning a horse alone still does not qualify it.\n- Existing settings files receive the default automatically.\n- Effective settings include excludeHorses; candidate logs include horse and horse-excluded-by-setting when applicable."
+        },
+        {
+          "version": "0.4.5",
+          "commit": "0228dd711e1d64ead13750baeaf2e5a603484591",
+          "date": "2026-11-21T20:02:28Z",
+          "changelog": "0.4.4\n-SeverActions casual followers and recruited companions share follow-package machinery. PartyFrames now distinguishes them using SeverActions' recruited-roster status, so a casual NPC cannot bypass the filter through an engine link or shared package.\nNew settings:\n-Show SeverActions casual followers, default off. Opt in to frames for casual tag-alongs.\n-Hide casual followers beyond range, default on. Hide casuals farther than the configured range. Starts at 100 metres; adjustable from 10 to 500 m. Unloaded actors and other interiors/worldspaces count as outside range. Turn this off to allow casuals at any distance.\n-Only active SeverActions companions, default off.  Takes priority over casual/summon options. Requires recruited SeverActions roster membership plus active follow evidence or the supported Hearth camp package. Independent vanilla/quest followers and unrostered summons are excluded.\n-Range limiting applies only to casual followers. Recruited companions retain existing camp support. Filter changes apply on the next one-second follower scan. Existing settings files receive the new defaults automatically.\n\n0.4.5 \n-Excludes SCGobservePack (0012CC:suspiciouscityguards.esp) while it is an actor's current package. Suspicious City Guards assigns this player-targeted follow/watch task through its Observer alias; it is surveillance, not party recruitment. The exclusion takes priority over engine links and package-follow signals. It does not blacklist all guards or the NPC permanently.\n-Fixes a broader package classifier bug: package and procedure types are numbered enum values, even though CommonLib stores them in EnumSet. Bitmask comparisons could mistake overlapping values, including dialogue, observation and generic Package types, for following. These checks now use exact equality.\n-Adds package/procedure type numbers to follower diagnostics and logs whether the optional surveillance package was resolved. Excluded observers have a specific log reason."
+        },
+        {
+          "version": "0.4.3",
+          "commit": "ecc3b5aed5fe0496bbdc221f6d38c9c0ca91b67b",
+          "date": "2026-11-18T23:16:29Z",
+          "changelog": "-Teammate status alone no longer qualifies an actor, regardless of SeverActions roster membership.\n-Preserves current SeverActions follow state, engine follower links, live player-targeted follow/escort/accompany packages and the supported Hearth camping-package exception.\n-Adds Follower included / Follower removed log lines with actor IDs, follow signals and package/target IDs to help diagnose remaining reports"
+        },
+        {
+          "version": "0.4.2",
+          "commit": "7a1dfb2cc21631b62e2f84bffe006f47597f2550",
+          "date": "2026-11-17T08:03:21Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://github.com/Nosimo-SN/PartyFrames-Light/releases/latest",
+      "image": {
+        "file": "cover.png",
+        "sha": "4efc73dc819294d56c9be6fb18444f050dffb28d",
+        "commit": "7a1dfb2cc21631b62e2f84bffe006f47597f2550",
+        "width": 1280,
+        "height": 720
+      },
+      "stats": {
+        "downloads": 119,
+        "endorsements": 0
+      }
+    },
     {
       "id": "plugins/loyt/servitudenet",
       "plugin_id": "loyt.servitudenet",
@@ -176,7 +273,7 @@
         "height": 760
       },
       "stats": {
-        "downloads": 587,
+        "downloads": 588,
         "endorsements": 2
       }
     },
@@ -498,7 +595,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 898,
+        "downloads": 899,
         "endorsements": 12
       }
     },
@@ -570,7 +667,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 876,
+        "downloads": 877,
         "endorsements": 14
       }
     },
@@ -1007,99 +1104,8 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 351,
+        "downloads": 352,
         "endorsements": 8
-      }
-    },
-    {
-      "id": "plugins/nosimo/partyframes-light",
-      "plugin_id": "nosimo.partyframes-light",
-      "type": "listing",
-      "title": "PartyFrames Light",
-      "tagline": "Magelight UI based Party Frames",
-      "author": "nosimo",
-      "tags": [
-        "party",
-        "frames"
-      ],
-      "nsfw": false,
-      "icon": "package",
-      "mods": [
-        {
-          "name": "SeverActions.esp",
-          "file": "severactions.esp",
-          "required": false
-        },
-        {
-          "name": "SeversHearth.esp",
-          "file": "severshearth.esp",
-          "required": false
-        }
-      ],
-      "first_published": "2026-11-17T08:03:21Z",
-      "last_updated": "2026-12-16T03:11:54Z",
-      "version": "0.4.10",
-      "history": [
-        {
-          "version": "0.4.10",
-          "commit": "8912e08164cab5c5419ddd1fa743fbc79b528b38",
-          "date": "2026-12-16T03:11:54Z",
-          "changelog": "Fixes the once-per-second follower scan workload that could cause noticeable hitches, while retaining 0.4.9's combat and sandbox companion handling.\n\n-Spreads actor discovery across game-thread ticks instead of classifying every actor in one task. Existing party members and nearby high-process actors take priority; low/unloaded actors are checked in background passes.\n-Limits each slice to 32 actors and stops between actors after 2 ms. Individual engine/API calls and portrait reads cannot be interrupted by this budget.\n-Avoids recruitment lookups for actors that cannot qualify through those paths. Recruitment, dismissal and visibility settings retain their existing rules.\n-Adds throttled timing diagnostics for scan slices exceeding 8 ms, including the slowest actor and membership/portrait timing."
-        },
-        {
-          "version": "0.4.9",
-          "commit": "b23a3cd73ba78ed25ad7c04dc288bbf5fb4dd21f",
-          "date": "2026-12-16T01:19:05Z",
-          "changelog": "-Recruited companions now stay in the frames when combat, waiting or sandboxing interrupts their current follow package. \n-Follow membership is checked independently of the running package. \n-Dismissed companions disappear when their membership clears; roster or teammate status alone still does not qualify an actor.\n-Uses SeverActions' player follow link and standard current-follower recruitment state.\n-Preserves casual follower settings, companions-only mode, horse and surveillance exclusions, and optional summons.\n-Adds severFollowLink and currentFollower diagnostics to PartyLight.log."
-        },
-        {
-          "version": "0.4.8",
-          "commit": "e11191f0b87feb1834ac76418dbf64887aff25f5",
-          "date": "2026-12-09T23:36:31Z",
-          "changelog": "__Magelight main menu card added, requires Magelight UI 1.11+__\n* Settings keybind is unset on fresh install, existing keybinds remain, clear keybind buttons added\n* SKSE menu framework for setting keybind remains (soft dependancy, optional)"
-        },
-        {
-          "version": "0.4.7",
-          "commit": "d2502caab735580eaab6564d8e227ca5e034a091",
-          "date": "2026-12-05T01:41:17Z",
-          "changelog": "# Added SKSE menuframework menu to change keybinding or directly open magelight settings page"
-        },
-        {
-          "version": "0.4.6",
-          "commit": "8502b5bc869547ccaa7dcee6ddefc626a2df471f",
-          "date": "2026-11-22T12:32:58Z",
-          "changelog": "# Adds Exclude horses under Follower selection, enabled by default.\n- Applies before other follower, casual, camp and summon admission checks.\n- Uses Skyrim's built-in horse-keyword classification, covering vanilla horses and modded horses carrying that keyword.\n- Turning it off restores normal follower detection; owning a horse alone still does not qualify it.\n- Existing settings files receive the default automatically.\n- Effective settings include excludeHorses; candidate logs include horse and horse-excluded-by-setting when applicable."
-        },
-        {
-          "version": "0.4.5",
-          "commit": "0228dd711e1d64ead13750baeaf2e5a603484591",
-          "date": "2026-11-21T20:02:28Z",
-          "changelog": "0.4.4\n-SeverActions casual followers and recruited companions share follow-package machinery. PartyFrames now distinguishes them using SeverActions' recruited-roster status, so a casual NPC cannot bypass the filter through an engine link or shared package.\nNew settings:\n-Show SeverActions casual followers, default off. Opt in to frames for casual tag-alongs.\n-Hide casual followers beyond range, default on. Hide casuals farther than the configured range. Starts at 100 metres; adjustable from 10 to 500 m. Unloaded actors and other interiors/worldspaces count as outside range. Turn this off to allow casuals at any distance.\n-Only active SeverActions companions, default off.  Takes priority over casual/summon options. Requires recruited SeverActions roster membership plus active follow evidence or the supported Hearth camp package. Independent vanilla/quest followers and unrostered summons are excluded.\n-Range limiting applies only to casual followers. Recruited companions retain existing camp support. Filter changes apply on the next one-second follower scan. Existing settings files receive the new defaults automatically.\n\n0.4.5 \n-Excludes SCGobservePack (0012CC:suspiciouscityguards.esp) while it is an actor's current package. Suspicious City Guards assigns this player-targeted follow/watch task through its Observer alias; it is surveillance, not party recruitment. The exclusion takes priority over engine links and package-follow signals. It does not blacklist all guards or the NPC permanently.\n-Fixes a broader package classifier bug: package and procedure types are numbered enum values, even though CommonLib stores them in EnumSet. Bitmask comparisons could mistake overlapping values, including dialogue, observation and generic Package types, for following. These checks now use exact equality.\n-Adds package/procedure type numbers to follower diagnostics and logs whether the optional surveillance package was resolved. Excluded observers have a specific log reason."
-        },
-        {
-          "version": "0.4.3",
-          "commit": "ecc3b5aed5fe0496bbdc221f6d38c9c0ca91b67b",
-          "date": "2026-11-18T23:16:29Z",
-          "changelog": "-Teammate status alone no longer qualifies an actor, regardless of SeverActions roster membership.\n-Preserves current SeverActions follow state, engine follower links, live player-targeted follow/escort/accompany packages and the supported Hearth camping-package exception.\n-Adds Follower included / Follower removed log lines with actor IDs, follow signals and package/target IDs to help diagnose remaining reports"
-        },
-        {
-          "version": "0.4.2",
-          "commit": "7a1dfb2cc21631b62e2f84bffe006f47597f2550",
-          "date": "2026-11-17T08:03:21Z",
-          "changelog": "Initial release"
-        }
-      ],
-      "external_url": "https://github.com/Nosimo-SN/PartyFrames-Light/releases/latest",
-      "image": {
-        "file": "cover.png",
-        "sha": "4efc73dc819294d56c9be6fb18444f050dffb28d",
-        "commit": "7a1dfb2cc21631b62e2f84bffe006f47597f2550",
-        "width": 1280,
-        "height": 720
-      },
-      "stats": {
-        "downloads": 119,
-        "endorsements": 0
       }
     },
     {
@@ -1527,7 +1533,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 331,
+        "downloads": 332,
         "endorsements": 0
       }
     },
@@ -2165,7 +2171,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 86,
+        "downloads": 88,
         "endorsements": 0
       }
     },
@@ -2617,7 +2623,7 @@
         "height": 887
       },
       "stats": {
-        "downloads": 84,
+        "downloads": 85,
         "endorsements": 3
       }
     },
@@ -5520,7 +5526,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 620,
+        "downloads": 621,
         "endorsements": 6
       }
     },
@@ -7513,7 +7519,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 6484,
+        "downloads": 6485,
         "endorsements": 6
       }
     },
@@ -7738,7 +7744,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4042,
+        "downloads": 4043,
         "endorsements": 0
       }
     },
@@ -8503,7 +8509,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3299,
+        "downloads": 3300,
         "endorsements": 2
       }
     },
@@ -8863,7 +8869,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2385,
+        "downloads": 2386,
         "endorsements": 1
       }
     },
@@ -9223,7 +9229,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3882,
+        "downloads": 3883,
         "endorsements": 4
       }
     },
@@ -11263,7 +11269,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1188,
+        "downloads": 1189,
         "endorsements": 0
       }
     },
@@ -11713,7 +11719,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1376,
+        "downloads": 1377,
         "endorsements": 0
       }
     },
