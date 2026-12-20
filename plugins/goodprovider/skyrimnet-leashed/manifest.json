@@ -19,6 +19,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://github.com/GoodProvider/SkyrimNet_Leashed/releases/latest",
-  "version": "0.5.2",
-  "changelog": "- Leash panels: **unleash** now always takes the collar off; it no longer sometimes stays dangling.\n- Leash panels: new **let hang** leaves the collar on with nothing holding or tying the other end.\n- SexLab Target Menu leash panel: an NPC wearing a collar from another mod (e.g. Diary of Mine) now shows as dangling and offers **unleash** and **let hang**.\n- **let hang** stops a struggle and no longer repeats a \"leash comes loose\" line a few seconds later."
+  "version": "0.5.3",
+  "changelog": "- Collars from Devious Devices stay on when leashed (needs Leash Framework 1.1.8 or newer).\n- New setting **Keep worn collars (standalone leash)**, on by default.\n- Wrist leash: hands are tied in front (needs Open Animation Replacer).\n- Wrist leash: no weapons, torches or shields until unleashed; held items are then given back.\n- Neck and waist leashes now start at the collar or the front of the waist.\n- Another mod's leash mesh (e.g. Diary of Mine) counts as a leash, and **unleash** removes it.\n- Actors held on a leash by another mod can no longer be re-leashed or taken.\n- SexLab Target Menu leash panel: **unleash** is preselected for a leashed actor.\n- Guards against a crash when unleashing.\n- SeverActions outfits should no longer take the leash off (restart the game after installing)."
 }
