@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T18:18:54.610Z",
-  "stats_as_of": "2026-12-20T18:18:54.496Z",
+  "generated_at": "2026-12-20T18:34:54.329Z",
+  "stats_as_of": "2026-12-20T18:31:20.977Z",
   "plugins": [
     {
       "id": "plugins/goodprovider/skyrimnet-dom",
@@ -1314,7 +1314,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 2074,
+        "downloads": 2075,
         "endorsements": 59
       }
     },
@@ -2344,7 +2344,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 237,
+        "downloads": 238,
         "endorsements": 3
       }
     },
