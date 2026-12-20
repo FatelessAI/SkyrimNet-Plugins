@@ -1,8 +1,92 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T02:18:59.077Z",
-  "stats_as_of": "2026-12-20T02:18:54.455Z",
+  "generated_at": "2026-12-20T02:49:17.736Z",
+  "stats_as_of": "2026-12-20T02:47:16.127Z",
   "plugins": [
+    {
+      "id": "plugins/goodprovider/skyrimnet-leashed",
+      "plugin_id": "goodprovider.skyrimnet-leashed",
+      "type": "listing",
+      "title": "SkyrimNet Leashed",
+      "tagline": "Add the ability to leash, be leashed, lead, and be lead while leashed.",
+      "author": "goodprovider",
+      "tags": [
+        "actions"
+      ],
+      "nsfw": true,
+      "icon": "system",
+      "mods": [
+        {
+          "name": "Leash.esm",
+          "file": "leash.esm",
+          "required": true
+        }
+      ],
+      "first_published": "2026-09-19T14:34:21Z",
+      "last_updated": "2026-12-20T02:48:26Z",
+      "version": "0.5.3",
+      "history": [
+        {
+          "version": "0.5.3",
+          "commit": "28b29497083c06eb71fc799996e1ed832a473b8c",
+          "date": "2026-12-20T02:48:26Z",
+          "changelog": "- Collars from Devious Devices stay on when leashed (needs Leash Framework 1.1.8 or newer).\n- New setting **Keep worn collars (standalone leash)**, on by default.\n- Wrist leash: hands are tied in front (needs Open Animation Replacer).\n- Wrist leash: no weapons, torches or shields until unleashed; held items are then given back.\n- Neck and waist leashes now start at the collar or the front of the waist.\n- Another mod's leash mesh (e.g. Diary of Mine) counts as a leash, and **unleash** removes it.\n- Actors held on a leash by another mod can no longer be re-leashed or taken.\n- SexLab Target Menu leash panel: **unleash** is preselected for a leashed actor.\n- Guards against a crash when unleashing.\n- SeverActions outfits should no longer take the leash off (restart the game after installing)."
+        },
+        {
+          "version": "0.5.2",
+          "commit": "a9f8b95c22c301280c7bd0318baa4b28a7a7a54b",
+          "date": "2026-11-18T16:07:07Z",
+          "changelog": "- Leash panels: **unleash** now always takes the collar off; it no longer sometimes stays dangling.\n- Leash panels: new **let hang** leaves the collar on with nothing holding or tying the other end.\n- SexLab Target Menu leash panel: an NPC wearing a collar from another mod (e.g. Diary of Mine) now shows as dangling and offers **unleash** and **let hang**.\n- **let hang** stops a struggle and no longer repeats a \"leash comes loose\" line a few seconds later."
+        },
+        {
+          "version": "0.5.1",
+          "commit": "e11c4833da632f5b6fb74e241daf51f588f279c6",
+          "date": "2026-11-09T03:31:18Z",
+          "changelog": "- NPCs on a wrist leash now play the Devious Devices cuffs struggle instead of just fidgeting.\n- Wrist struggle needs the classic DD animation files and an FNIS/Nemesis/Pandora rebuild.\n- SexLab Target Menu leash panel: wrists and waist are always pickable; the type switches to match."
+        },
+        {
+          "version": "0.5.0",
+          "commit": "59c9fb10ea67125d2fd65c703f9a7ab93a0a48af",
+          "date": "2026-11-08T01:39:58Z",
+          "changelog": "## Magelight UI \nWe have moved to Magelight UI to bring this inline with SkyrimNet\n- The `\\` leash panel now needs Magelight UI instead of PrismaUI. Without it the panel is off; everything else still works.\n\n## VR support\n- Skyrim VR (untested, please report): Grip + Stick click opens or closes the leash panel.\n- VR: needs the panel hotkey on; change the chord in Controls. Point with the laser; B / Y closes.\n\n\n## Struggling\n- NPCs stop struggling as soon as the leash pulls them, including when they start following you. They only struggle while you stand still.\n- NPCs no longer start struggling while knocked down or being dragged.\n- Should fix a long freeze when tabbing back in and a small stutter every 3/4 second in busy areas.\n\n## Bug Fixes \n- Leashes that no longer exist are cleared when you load a save, so NPCs stop mentioning them.\n- After loading a save from an earlier session, leash pull lines and injuries no longer stop for a while.\n- Changing a neck or waist leash to wrists no longer leaves the old leash on.\n- NPCs far away, including leashed NPCs left in another area, no longer show up as nearby.\n- Loading a save no longer narrates a downed NPC as being dragged.\n- Typing `\\` in the console no longer opens the leash panel."
+        },
+        {
+          "version": "0.4.4",
+          "commit": "48b6ffddc9bd9373c320477c1ace4a8957f5b283",
+          "date": "2026-10-27T00:26:52Z",
+          "changelog": "- Leashing a fresh Diary of Mine captive no longer fights DOM's pose (needs SkyrimNet DOM update).\n- The leash no longer tries to \"unstick\" an NPC that DOM is posing, tying, or holding cowering.\n- NPCs who are already leashed are not leashed again every few lines."
+        },
+        {
+          "version": "0.4.3",
+          "commit": "ee28b13d9087cc90627c8de7db97e560524d4307",
+          "date": "2026-10-17T05:31:55Z",
+          "changelog": "### Injury Engine (optional plugin support) \n\n- Optional Injury Engine: being yanked off your feet scrapes you, dragging adds abrasions. They heal, never kill.\n- With Injury Engine, the yank and its scrapes are narrated as one line (setting \"Falling hurts\").\n- NPCs notice when someone is dragged along by a leash (setting \"Dragging event interval\").\n\n### NPC Struggling \n\n- Struggling against a leash stops on its own after 7 seconds (setting \"Maximum Struggle period\"). It also stops right away when OStim, SexLab, furniture, or a mount takes over the NPC, so their animation is not interrupted."
+        },
+        {
+          "version": "0.4.2",
+          "commit": "68bdc436523e69f637e1f751f0e83b71d4d513f8",
+          "date": "2026-10-09T16:26:46Z",
+          "changelog": "- The leash panel (`\\` hotkey) is now a vertical menu like SexLab's Target Menu.\r\n- SexLab's Target Menu has a leash option: leash, tie, give, or unleash from there.\r\n- If a leash won't fit (Argonian, Khajiit), the mod tries other leashes, closest match first.\r\n- Devious Devices-bound NPCs keep a visible leash; an optional patch shows collars and ropes.\r\n- Optional beast-race plugin shows leash meshes on Argonians and Khajiit.\r\n- Leashed NPCs knocked down no longer stay stuck on the ground; they get up or are reset.\r\n- When a holder-less leash comes undone, the narration matches what you see.\r\n- On VR the mod never forces third person; a leash that needs it fails and is narrated.\r\n- Spoken lines say \"middle length\" and so on, so distances are not read as leash types.\r\n- Built on CommonLibVR 4.39.5, so match your Address Library to your game version. Now MIT licensed."
+        },
+        {
+          "version": "0.4.1",
+          "commit": "c4f5d9a41b3c2eb1ede237b08df6071671cb9be6",
+          "date": "2026-09-19T14:34:21Z"
+        }
+      ],
+      "external_url": "https://github.com/GoodProvider/SkyrimNet_Leashed/releases/latest",
+      "image": {
+        "file": "cover.png",
+        "sha": "f46afe4a4a39036b0f72dea2156678223719ea14",
+        "commit": "68bdc436523e69f637e1f751f0e83b71d4d513f8",
+        "width": 1280,
+        "height": 720
+      },
+      "stats": {
+        "downloads": 246,
+        "endorsements": 1
+      }
+    },
     {
       "id": "plugins/tetherball88/m-a-r-a-s-marry-anyone-rule-all-skyrim",
       "plugin_id": "tetherball88.m-a-r-a-s-marry-anyone-rule-all-skyrim",
@@ -2177,7 +2261,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 171,
+        "downloads": 172,
         "endorsements": 2
       }
     },
@@ -4654,84 +4738,6 @@
       }
     },
     {
-      "id": "plugins/goodprovider/skyrimnet-leashed",
-      "plugin_id": "goodprovider.skyrimnet-leashed",
-      "type": "listing",
-      "title": "SkyrimNet Leashed",
-      "tagline": "Add the ability to leash, be leashed, lead, and be lead while leashed.",
-      "author": "goodprovider",
-      "tags": [
-        "actions"
-      ],
-      "nsfw": true,
-      "icon": "system",
-      "mods": [
-        {
-          "name": "Leash.esm",
-          "file": "leash.esm",
-          "required": true
-        }
-      ],
-      "first_published": "2026-09-19T14:34:21Z",
-      "last_updated": "2026-11-18T16:07:07Z",
-      "version": "0.5.2",
-      "history": [
-        {
-          "version": "0.5.2",
-          "commit": "a9f8b95c22c301280c7bd0318baa4b28a7a7a54b",
-          "date": "2026-11-18T16:07:07Z",
-          "changelog": "- Leash panels: **unleash** now always takes the collar off; it no longer sometimes stays dangling.\n- Leash panels: new **let hang** leaves the collar on with nothing holding or tying the other end.\n- SexLab Target Menu leash panel: an NPC wearing a collar from another mod (e.g. Diary of Mine) now shows as dangling and offers **unleash** and **let hang**.\n- **let hang** stops a struggle and no longer repeats a \"leash comes loose\" line a few seconds later."
-        },
-        {
-          "version": "0.5.1",
-          "commit": "e11c4833da632f5b6fb74e241daf51f588f279c6",
-          "date": "2026-11-09T03:31:18Z",
-          "changelog": "- NPCs on a wrist leash now play the Devious Devices cuffs struggle instead of just fidgeting.\n- Wrist struggle needs the classic DD animation files and an FNIS/Nemesis/Pandora rebuild.\n- SexLab Target Menu leash panel: wrists and waist are always pickable; the type switches to match."
-        },
-        {
-          "version": "0.5.0",
-          "commit": "59c9fb10ea67125d2fd65c703f9a7ab93a0a48af",
-          "date": "2026-11-08T01:39:58Z",
-          "changelog": "## Magelight UI \nWe have moved to Magelight UI to bring this inline with SkyrimNet\n- The `\\` leash panel now needs Magelight UI instead of PrismaUI. Without it the panel is off; everything else still works.\n\n## VR support\n- Skyrim VR (untested, please report): Grip + Stick click opens or closes the leash panel.\n- VR: needs the panel hotkey on; change the chord in Controls. Point with the laser; B / Y closes.\n\n\n## Struggling\n- NPCs stop struggling as soon as the leash pulls them, including when they start following you. They only struggle while you stand still.\n- NPCs no longer start struggling while knocked down or being dragged.\n- Should fix a long freeze when tabbing back in and a small stutter every 3/4 second in busy areas.\n\n## Bug Fixes \n- Leashes that no longer exist are cleared when you load a save, so NPCs stop mentioning them.\n- After loading a save from an earlier session, leash pull lines and injuries no longer stop for a while.\n- Changing a neck or waist leash to wrists no longer leaves the old leash on.\n- NPCs far away, including leashed NPCs left in another area, no longer show up as nearby.\n- Loading a save no longer narrates a downed NPC as being dragged.\n- Typing `\\` in the console no longer opens the leash panel."
-        },
-        {
-          "version": "0.4.4",
-          "commit": "48b6ffddc9bd9373c320477c1ace4a8957f5b283",
-          "date": "2026-10-27T00:26:52Z",
-          "changelog": "- Leashing a fresh Diary of Mine captive no longer fights DOM's pose (needs SkyrimNet DOM update).\n- The leash no longer tries to \"unstick\" an NPC that DOM is posing, tying, or holding cowering.\n- NPCs who are already leashed are not leashed again every few lines."
-        },
-        {
-          "version": "0.4.3",
-          "commit": "ee28b13d9087cc90627c8de7db97e560524d4307",
-          "date": "2026-10-17T05:31:55Z",
-          "changelog": "### Injury Engine (optional plugin support) \n\n- Optional Injury Engine: being yanked off your feet scrapes you, dragging adds abrasions. They heal, never kill.\n- With Injury Engine, the yank and its scrapes are narrated as one line (setting \"Falling hurts\").\n- NPCs notice when someone is dragged along by a leash (setting \"Dragging event interval\").\n\n### NPC Struggling \n\n- Struggling against a leash stops on its own after 7 seconds (setting \"Maximum Struggle period\"). It also stops right away when OStim, SexLab, furniture, or a mount takes over the NPC, so their animation is not interrupted."
-        },
-        {
-          "version": "0.4.2",
-          "commit": "68bdc436523e69f637e1f751f0e83b71d4d513f8",
-          "date": "2026-10-09T16:26:46Z",
-          "changelog": "- The leash panel (`\\` hotkey) is now a vertical menu like SexLab's Target Menu.\r\n- SexLab's Target Menu has a leash option: leash, tie, give, or unleash from there.\r\n- If a leash won't fit (Argonian, Khajiit), the mod tries other leashes, closest match first.\r\n- Devious Devices-bound NPCs keep a visible leash; an optional patch shows collars and ropes.\r\n- Optional beast-race plugin shows leash meshes on Argonians and Khajiit.\r\n- Leashed NPCs knocked down no longer stay stuck on the ground; they get up or are reset.\r\n- When a holder-less leash comes undone, the narration matches what you see.\r\n- On VR the mod never forces third person; a leash that needs it fails and is narrated.\r\n- Spoken lines say \"middle length\" and so on, so distances are not read as leash types.\r\n- Built on CommonLibVR 4.39.5, so match your Address Library to your game version. Now MIT licensed."
-        },
-        {
-          "version": "0.4.1",
-          "commit": "c4f5d9a41b3c2eb1ede237b08df6071671cb9be6",
-          "date": "2026-09-19T14:34:21Z"
-        }
-      ],
-      "external_url": "https://github.com/GoodProvider/SkyrimNet_Leashed/releases/latest",
-      "image": {
-        "file": "cover.png",
-        "sha": "f46afe4a4a39036b0f72dea2156678223719ea14",
-        "commit": "68bdc436523e69f637e1f751f0e83b71d4d513f8",
-        "width": 1280,
-        "height": 720
-      },
-      "stats": {
-        "downloads": 246,
-        "endorsements": 1
-      }
-    },
-    {
       "id": "plugins/taka/skyrimnet-swirling-malice",
       "plugin_id": "taka.skyrimnet-swirling-malice",
       "type": "listing",
@@ -6951,7 +6957,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1741,
+        "downloads": 1742,
         "endorsements": 1
       }
     },
@@ -7750,7 +7756,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4066,
+        "downloads": 4067,
         "endorsements": 0
       }
     },
@@ -9235,7 +9241,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3911,
+        "downloads": 3912,
         "endorsements": 4
       }
     },
