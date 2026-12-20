@@ -1,8 +1,85 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T17:18:54.728Z",
-  "stats_as_of": "2026-12-20T17:18:54.672Z",
+  "generated_at": "2026-12-20T17:43:54.209Z",
+  "stats_as_of": "2026-12-20T17:43:54.086Z",
   "plugins": [
+    {
+      "id": "plugins/goodprovider/skyrimnet-dom",
+      "plugin_id": "goodprovider.skyrimnet-dom",
+      "type": "listing",
+      "title": "SkyrimNet DOM",
+      "tagline": "enslave every actor, complex mental training/punishment",
+      "author": "goodprovider",
+      "tags": [
+        "slave",
+        "slavery",
+        "slaver",
+        "dom"
+      ],
+      "nsfw": true,
+      "icon": "zap",
+      "mods": [
+        {
+          "name": "DiaryOfMine.esm",
+          "file": "diaryofmine.esm",
+          "required": true
+        },
+        {
+          "name": "Injury_Engine.esp",
+          "file": "injury_engine.esp",
+          "required": true
+        },
+        {
+          "name": "SkyrimNet_Leashed.esp",
+          "file": "skyrimnet_leashed.esp",
+          "required": true
+        },
+        {
+          "name": "SkyrimNet_SexLab.esp",
+          "file": "skyrimnet_sexlab.esp",
+          "required": true
+        }
+      ],
+      "first_published": "2026-10-27T00:55:15Z",
+      "last_updated": "2026-12-20T17:43:15Z",
+      "version": "0.4.0",
+      "history": [
+        {
+          "version": "0.4.0",
+          "commit": "defd843fb57167c0ebcd0d2c18d3bc071429b25e",
+          "date": "2026-12-20T17:43:15Z",
+          "changelog": "### DOM wheel\n- **Shift + \\** opens a wheel with every slave option; the game pauses\n- Acts on your crosshair target, all slaves, all trainers or anyone nearby\n- Options show their current state, like \"Respectful: ON\"\n- **Untie** also removes gag, blindfold, cuffs and plugs; you pick which\n- Make a slave a trainer: Slave > Status > **Trainer**\n- Change the key or turn it off in the dashboard, under Wheel\n- Known issue: clothes can come off after you remove restraints\n- Gamepad and VR support built in (untested)\n\n### Reason ring\n- Asks your reason when you scold, punish, praise, torture, rape or heal; the centre button takes your own words\n- Fixed: whipping could make DOM order a slave to masturbate or pose before you chose a reason\n\n### Punishment judge\n- SkyrimNet's decision model reads what slaves say and adds punishment reasons\n- After a punishment it judges the reply: learned earns praise, defiant a new reason (untested)\n- Needs SkyrimNet Beta 26+ with a decisions provider\n\n### Slaves\n- New profiles: Rebel, Cowed, Hollowed, Assented, Professional\n- Fully trained: Consecrated Vessel, Steadfast Sentinel or Adoring Relic\n- Say \"call me Teacher\" and they use that title\n- SexLab cuddle, comfort, affection and hug scenes comfort slaves\n\n### Narration\n- Menu orders are one line with the outcome: \"Bob orders Mary to kneel. Mary obeys.\"\n- The AI no longer has the slave repeat the action, and knows how they are being punished\n\n### WebUI\n- One **DOM options** button replaces the nine overlay menus\n- New **DOMSlaveDebug** view to see and edit every DOM value (needs Debug mode)\n\n### Install\n- Needs SkyrimNet_SexLab 0.37.11 or later\n- Needs Magelight UI 1.6.0 or later for the wheel\n- Torture and heal features need Injury Engine; use 0.3.1 or later\n- Replace the old version, don't merge over it, or the old DOM menus stay in the overlay"
+        },
+        {
+          "version": "0.3.0",
+          "commit": "4c2a93f2e92358a7c445754dfb4b431ebd094c4f",
+          "date": "2026-11-10T15:57:59Z",
+          "changelog": "### Obedience\n\n* AI tracks slave obedience (trained to defiant) and mood effects.\n* Well-trained slaves show as The Devoted, Professional, or Hollowed.\n* AI slave commands execute; menu orders can still be refused.\n* Fleeing slaves continue running even if accepting a sex order.\n\n### Baths\n\n* \"Bath me\" and \"bath you\" feature stage-by-stage descriptions, including finish events.\n* WebUI baths queue next stages after current line completes; self-washing logs start/stop events.\n* DOM menu baths work for slaves; WebUI/DOM shower refusal rates are equalized.\n* Busy animation states block wash commands with a status message.\n* AI can command slaves to wash themselves or their master.\n* **Fixes:** AI orders moving slaves mid-bath, stuck wash animations, and players remaining undressed post-\"bath me\".\n\n### Diary of Mine 8.5.6d\n\n* Requires DOM 8.5.6d+.\n* WebUI shower requires water (dries off if landbound); Pose > Breasts restored.\n* Punishment grounds aligned with DOM (adds kiss/body check refusal, useless trainer).\n* AI tracks bathing, duty restraints, and jail status.\n* **Fixes:** WebUI bath/shower actions and lost wash narration under extended DOM events.\n\n### Skyrim VR (Untested)\n\n* DOM menus map to SexLab VR controls (default: Grip + A; SexLab 0.37.2+).\n\n### Bug Fixes\n\n* Restored AI actions: \"stand here\", \"follow me\", and \"display yourself\".\n* Fixed `SkyrimNet_DOM.dll` load failure (Error 126) on missing Visual C++ runtimes.\n* Healing a slave in shock now triggers comforting dialogue instead of praise.\n\n### Requirements\n\n* SkyrimNet_SexLab 0.37.2+\n* Magelight UI 0.30.1+ (hosts DOM SexLab menus)"
+        },
+        {
+          "version": "0.2.1",
+          "commit": "d5a1fa60e1a20215c9073637a129a1e7858be61b",
+          "date": "2026-10-27T00:55:15Z",
+          "changelog": "## 0.2.1\n\n### Items\n- Diary of Mine item names and descriptions now come with the DOM plugin\n- DOM Training Info no longer shows in what NPCs are carrying, so the AI won't mention it\n\n### Bug Fixes\n- Fixed: a just-captured slave fought a SkyrimNet_Leashed leash and could not be talked to\n\n### Install\n- Needs the matching SkyrimNet_Leashed update for the leash fix\n- Delete old `SkyrimNet/config/items/diaryofmine_*.yaml` if still there\n- Also delete `SkyrimNet/overlay/items/diaryofmine-esm_*.yaml`; old copies override the new ones\n- Smaller download: debug symbols (`.pdb`) are no longer included\n\n## 0.2.0\n\n### Poses and gestures\n- The AI now sees and narrates what slaves are visibly doing: kneeling, bowing, gestures\n- Tune it in the dashboard: `dom.events.poses`, `gestures`, `gesture_cooldown`\n\n### Torture counts as punishment\n- Torturing a slave with Injury Engine (whip, hands, spells, Punish panel) trains them like DOM\n- A list of the slave's open punishment reasons appears; pick one, random, none or your own\n- With \"When player tortures let player choose\" off, a reason is picked at random\n- SkyrimNet hears why: \"Bob is punishing Nina because she refused to comply...\"\n- The SexLab Punish panel lists the slave's DOM reasons\n\n### Healing counts as praise\n- Healing Hands or SexLab Aid on a slave praises them; a slave in shock is comforted instead\n- A list of praise reasons appears when you heal; \"Being a good slave\" is always first\n- Turn it off with \"Ask player praise reason when healing\"\n\n### Bug Fixes\n- Fixed: a slave the AI agreed to have sex (or follow an order) kept refusing\n- Fixed: a whipping that stopped partway left the punishment stuck with no reason list\n- Fixed: Healing Hands no longer triggers comfort narration\n\n### WebUI\n- New DOM entries in the SexLab menus: orders, abuse, training, restraints, clothes, management\n- New **DOM Info** panel with a slave's profile\n- Optional dashboard setting `dom.info.show_enjoyment` shows the slave's enjoyment details"
+        }
+      ],
+      "external_url": "https://github.com/GoodProvider/SkyrimNet_DOM/releases/latest",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "ecaa02c60eb17a8218809887d1659645cc447ba5",
+        "commit": "4c2a93f2e92358a7c445754dfb4b431ebd094c4f",
+        "width": 1376,
+        "height": 769
+      },
+      "stats": {
+        "downloads": 146,
+        "endorsements": 1
+      }
+    },
     {
       "id": "plugins/tetherball88/ostimnet",
       "plugin_id": "tetherball88.ostimnet",
@@ -2267,7 +2344,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 232,
+        "downloads": 233,
         "endorsements": 3
       }
     },
@@ -3435,7 +3512,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 279,
+        "downloads": 280,
         "endorsements": 2
       }
     },
@@ -5121,77 +5198,6 @@
       }
     },
     {
-      "id": "plugins/goodprovider/skyrimnet-dom",
-      "plugin_id": "goodprovider.skyrimnet-dom",
-      "type": "listing",
-      "title": "SkyrimNet DOM",
-      "tagline": "enslave every actor, complex mental training/punishment",
-      "author": "goodprovider",
-      "tags": [
-        "slave",
-        "slavery",
-        "slaver",
-        "dom"
-      ],
-      "nsfw": true,
-      "icon": "zap",
-      "mods": [
-        {
-          "name": "DiaryOfMine.esm",
-          "file": "diaryofmine.esm",
-          "required": true
-        },
-        {
-          "name": "Injury_Engine.esp",
-          "file": "injury_engine.esp",
-          "required": true
-        },
-        {
-          "name": "SkyrimNet_Leashed.esp",
-          "file": "skyrimnet_leashed.esp",
-          "required": true
-        },
-        {
-          "name": "SkyrimNet_SexLab.esp",
-          "file": "skyrimnet_sexlab.esp",
-          "required": true
-        }
-      ],
-      "first_published": "2026-10-27T00:55:15Z",
-      "last_updated": "2026-11-10T15:57:59Z",
-      "version": "0.3.0",
-      "history": [
-        {
-          "version": "0.3.0",
-          "commit": "4c2a93f2e92358a7c445754dfb4b431ebd094c4f",
-          "date": "2026-11-10T15:57:59Z",
-          "changelog": "### Obedience\n\n* AI tracks slave obedience (trained to defiant) and mood effects.\n* Well-trained slaves show as The Devoted, Professional, or Hollowed.\n* AI slave commands execute; menu orders can still be refused.\n* Fleeing slaves continue running even if accepting a sex order.\n\n### Baths\n\n* \"Bath me\" and \"bath you\" feature stage-by-stage descriptions, including finish events.\n* WebUI baths queue next stages after current line completes; self-washing logs start/stop events.\n* DOM menu baths work for slaves; WebUI/DOM shower refusal rates are equalized.\n* Busy animation states block wash commands with a status message.\n* AI can command slaves to wash themselves or their master.\n* **Fixes:** AI orders moving slaves mid-bath, stuck wash animations, and players remaining undressed post-\"bath me\".\n\n### Diary of Mine 8.5.6d\n\n* Requires DOM 8.5.6d+.\n* WebUI shower requires water (dries off if landbound); Pose > Breasts restored.\n* Punishment grounds aligned with DOM (adds kiss/body check refusal, useless trainer).\n* AI tracks bathing, duty restraints, and jail status.\n* **Fixes:** WebUI bath/shower actions and lost wash narration under extended DOM events.\n\n### Skyrim VR (Untested)\n\n* DOM menus map to SexLab VR controls (default: Grip + A; SexLab 0.37.2+).\n\n### Bug Fixes\n\n* Restored AI actions: \"stand here\", \"follow me\", and \"display yourself\".\n* Fixed `SkyrimNet_DOM.dll` load failure (Error 126) on missing Visual C++ runtimes.\n* Healing a slave in shock now triggers comforting dialogue instead of praise.\n\n### Requirements\n\n* SkyrimNet_SexLab 0.37.2+\n* Magelight UI 0.30.1+ (hosts DOM SexLab menus)"
-        },
-        {
-          "version": "0.2.1",
-          "commit": "d5a1fa60e1a20215c9073637a129a1e7858be61b",
-          "date": "2026-10-27T00:55:15Z",
-          "changelog": "## 0.2.1\n\n### Items\n- Diary of Mine item names and descriptions now come with the DOM plugin\n- DOM Training Info no longer shows in what NPCs are carrying, so the AI won't mention it\n\n### Bug Fixes\n- Fixed: a just-captured slave fought a SkyrimNet_Leashed leash and could not be talked to\n\n### Install\n- Needs the matching SkyrimNet_Leashed update for the leash fix\n- Delete old `SkyrimNet/config/items/diaryofmine_*.yaml` if still there\n- Also delete `SkyrimNet/overlay/items/diaryofmine-esm_*.yaml`; old copies override the new ones\n- Smaller download: debug symbols (`.pdb`) are no longer included\n\n## 0.2.0\n\n### Poses and gestures\n- The AI now sees and narrates what slaves are visibly doing: kneeling, bowing, gestures\n- Tune it in the dashboard: `dom.events.poses`, `gestures`, `gesture_cooldown`\n\n### Torture counts as punishment\n- Torturing a slave with Injury Engine (whip, hands, spells, Punish panel) trains them like DOM\n- A list of the slave's open punishment reasons appears; pick one, random, none or your own\n- With \"When player tortures let player choose\" off, a reason is picked at random\n- SkyrimNet hears why: \"Bob is punishing Nina because she refused to comply...\"\n- The SexLab Punish panel lists the slave's DOM reasons\n\n### Healing counts as praise\n- Healing Hands or SexLab Aid on a slave praises them; a slave in shock is comforted instead\n- A list of praise reasons appears when you heal; \"Being a good slave\" is always first\n- Turn it off with \"Ask player praise reason when healing\"\n\n### Bug Fixes\n- Fixed: a slave the AI agreed to have sex (or follow an order) kept refusing\n- Fixed: a whipping that stopped partway left the punishment stuck with no reason list\n- Fixed: Healing Hands no longer triggers comfort narration\n\n### WebUI\n- New DOM entries in the SexLab menus: orders, abuse, training, restraints, clothes, management\n- New **DOM Info** panel with a slave's profile\n- Optional dashboard setting `dom.info.show_enjoyment` shows the slave's enjoyment details"
-        }
-      ],
-      "external_url": "https://github.com/GoodProvider/SkyrimNet_DOM/releases/latest",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.png",
-        "sha": "ecaa02c60eb17a8218809887d1659645cc447ba5",
-        "commit": "4c2a93f2e92358a7c445754dfb4b431ebd094c4f",
-        "width": 1376,
-        "height": 769
-      },
-      "stats": {
-        "downloads": 146,
-        "endorsements": 1
-      }
-    },
-    {
       "id": "plugins/telord72612/gift-by-hand-vr-awareness",
       "plugin_id": "telord72612.gift-by-hand-vr-awareness",
       "type": "listing",
@@ -5669,7 +5675,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1361,
+        "downloads": 1362,
         "endorsements": 0
       }
     },
@@ -5750,7 +5756,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1909,
+        "downloads": 1910,
         "endorsements": 2
       }
     },
@@ -8887,7 +8893,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2409,
+        "downloads": 2410,
         "endorsements": 1
       }
     },
@@ -14527,7 +14533,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 956,
+        "downloads": 957,
         "endorsements": 0
       }
     },
