@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T02:49:17.736Z",
-  "stats_as_of": "2026-12-20T02:47:16.127Z",
+  "generated_at": "2026-12-20T03:18:41.630Z",
+  "stats_as_of": "2026-12-20T03:18:41.519Z",
   "plugins": [
     {
       "id": "plugins/goodprovider/skyrimnet-leashed",
@@ -1284,7 +1284,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 207,
+        "downloads": 208,
         "endorsements": 1
       }
     },
@@ -1455,7 +1455,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 35,
+        "downloads": 36,
         "endorsements": 0
       }
     },
@@ -2261,7 +2261,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 172,
+        "downloads": 176,
         "endorsements": 2
       }
     },
@@ -2877,7 +2877,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1118,
+        "downloads": 1119,
         "endorsements": 18
       }
     },
@@ -4086,7 +4086,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 171,
+        "downloads": 172,
         "endorsements": 3
       }
     },
@@ -6442,7 +6442,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 54,
+        "downloads": 55,
         "endorsements": 0
       }
     },
@@ -7396,7 +7396,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3730,
+        "downloads": 3731,
         "endorsements": 3
       }
     },
@@ -7756,7 +7756,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4067,
+        "downloads": 4069,
         "endorsements": 0
       }
     },
@@ -15556,7 +15556,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1580,
+        "downloads": 1581,
         "endorsements": 0
       }
     },
