@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T22:26:11.742Z",
-  "stats_as_of": "2026-12-20T22:26:11.634Z",
+  "generated_at": "2026-12-20T22:32:33.399Z",
+  "stats_as_of": "2026-12-20T22:32:33.340Z",
   "plugins": [
     {
       "id": "plugins/tetherball88/m-a-r-a-s-marry-anyone-rule-all-skyrim",
@@ -118,7 +118,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 366,
+        "downloads": 367,
         "endorsements": 2
       }
     },
@@ -1326,7 +1326,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 2079,
+        "downloads": 2080,
         "endorsements": 59
       }
     },
@@ -8275,7 +8275,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1217,
+        "downloads": 1219,
         "endorsements": 1
       }
     },
@@ -12340,7 +12340,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 864,
+        "downloads": 865,
         "endorsements": 0
       }
     },
