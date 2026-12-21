@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T04:18:42.905Z",
-  "stats_as_of": "2026-12-21T04:14:46.014Z",
+  "generated_at": "2026-12-21T05:18:40.214Z",
+  "stats_as_of": "2026-12-21T05:18:40.085Z",
   "plugins": [
     {
       "id": "plugins/whyregister/to-the-yield",
@@ -2436,7 +2436,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 294,
+        "downloads": 298,
         "endorsements": 4
       }
     },
@@ -4786,7 +4786,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 805,
+        "downloads": 806,
         "endorsements": 9
       }
     },
@@ -5141,7 +5141,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 353,
+        "downloads": 354,
         "endorsements": 1
       }
     },
@@ -6787,7 +6787,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1564,
+        "downloads": 1565,
         "endorsements": 6
       }
     },
@@ -15592,7 +15592,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1600,
+        "downloads": 1601,
         "endorsements": 0
       }
     },
