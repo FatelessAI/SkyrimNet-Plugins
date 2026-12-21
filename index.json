@@ -1,8 +1,75 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T20:18:56.305Z",
-  "stats_as_of": "2026-12-21T20:18:56.231Z",
+  "generated_at": "2026-12-21T20:33:21.538Z",
+  "stats_as_of": "2026-12-21T20:31:01.683Z",
   "plugins": [
+    {
+      "id": "plugins/jykej/revenge-and-respawn",
+      "plugin_id": "jykej.revenge-and-respawn",
+      "type": "listing",
+      "title": "Revenge and Respawn ",
+      "tagline": "Immersive and configurable death alternative system with SkyrimNet integration.",
+      "author": "jykej",
+      "tags": [
+        "death alternative",
+        "respawn",
+        "revenge"
+      ],
+      "nsfw": false,
+      "icon": "skull",
+      "mods": [],
+      "first_published": "2026-09-30T16:20:12Z",
+      "last_updated": "2026-12-21T20:32:27Z",
+      "version": "1.4.0",
+      "history": [
+        {
+          "version": "1.4.0",
+          "commit": "8ca5bb30bfd2e7522863842efcc288b75ae7f7d6",
+          "date": "2026-12-21T20:32:27Z",
+          "changelog": "- Added a \"Respawn Locations\" page to the MCM: set a custom respawn point to override the default respawn point for any of the nine holds, Solstheim, or a mod-added worldspace/interior\n- Added Follower Help Up integration: Revenge and Respawn now works with FHU's \"Fall instead of dying\" feature\nGeneral improvements and bugfixes:\n- Fixed Solstheim interior deaths falling back to the Whiterun temple instead of the Solstheim (Raven Rock) respawn point.\n- Fixed spaces after commas silently preventing entries in comma-separated MCM lists from being recognized.\n- Fixed a rare case where an unavailable bed respawn marker could leave you stuck downed instead of falling back to the nearest temple.\n- Attempt to fix long delays after dying as a Vampire Lord.\n- Fixed a rare case where dying during the Vampire Lord transformation could leave you unable to transform again or switch to first person.\n- Fixed a rare case where out-of-combat defeats could arm a revenge quest against an enemy from an earlier fight."
+        },
+        {
+          "version": "1.3.0",
+          "commit": "43ffe95d7f890123e8a180ba542ba914b316a34d",
+          "date": "2026-12-10T19:35:33Z",
+          "changelog": "General improvements and bugfixes:\n- Fixed rare edge cases where the wrong enemy became your nemesis, where the nemesis could get stuck invulnerable and where a second defeat during the respawn wait could be handled incorrectly.\n- QoL changes to debug tools.\n- Fixed the MCM item-loss min/max sliders; empty Protected items / No-nemesis fields now clear correctly.\n- Improved loot tracking and revenge objectives when dying to the same enemy multiple times.\n- Improved fallback nemesis reliability."
+        },
+        {
+          "version": "1.2.0",
+          "commit": "f5fe311640d19ea7c62ab971de79334de95f0921",
+          "date": "2026-11-02T22:49:59Z",
+          "changelog": "Fixed a bug where the revenge quest could remain active against an enemy that no longer existed."
+        },
+        {
+          "version": "1.1.0",
+          "commit": "3385d1571f3da7867af79a1360c7d8ee1596d3b8",
+          "date": "2026-10-04T14:46:32Z",
+          "changelog": "Added an optional Weakened state debuff and small QoL fixes."
+        },
+        {
+          "version": "1.0.0",
+          "commit": "b3504e4ccb6314f60d13b359bc99dc87393007d9",
+          "date": "2026-09-30T16:20:12Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/193087",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.jpg",
+        "sha": "f60bf96b45227a8e87de006a5f050a3b53aa75c2",
+        "commit": "b3504e4ccb6314f60d13b359bc99dc87393007d9",
+        "width": 1920,
+        "height": 1080
+      },
+      "stats": {
+        "downloads": 84,
+        "endorsements": 1
+      }
+    },
     {
       "id": "plugins/zol/pandorumllm",
       "plugin_id": "zol.pandorumllm",
@@ -1385,7 +1452,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 893,
+        "downloads": 894,
         "endorsements": 14
       }
     },
@@ -1863,7 +1930,7 @@
         "height": 768
       },
       "stats": {
-        "downloads": 89,
+        "downloads": 90,
         "endorsements": 0
       }
     },
@@ -2510,69 +2577,8 @@
         "config": 0
       },
       "stats": {
-        "downloads": 368,
+        "downloads": 371,
         "endorsements": 4
-      }
-    },
-    {
-      "id": "plugins/jykej/revenge-and-respawn",
-      "plugin_id": "jykej.revenge-and-respawn",
-      "type": "listing",
-      "title": "Revenge and Respawn ",
-      "tagline": "Immersive and configurable death alternative system with SkyrimNet integration.",
-      "author": "jykej",
-      "tags": [
-        "death alternative",
-        "respawn",
-        "revenge"
-      ],
-      "nsfw": false,
-      "icon": "skull",
-      "mods": [],
-      "first_published": "2026-09-30T16:20:12Z",
-      "last_updated": "2026-12-10T19:35:33Z",
-      "version": "1.3.0",
-      "history": [
-        {
-          "version": "1.3.0",
-          "commit": "43ffe95d7f890123e8a180ba542ba914b316a34d",
-          "date": "2026-12-10T19:35:33Z",
-          "changelog": "General improvements and bugfixes:\n- Fixed rare edge cases where the wrong enemy became your nemesis, where the nemesis could get stuck invulnerable and where a second defeat during the respawn wait could be handled incorrectly.\n- QoL changes to debug tools.\n- Fixed the MCM item-loss min/max sliders; empty Protected items / No-nemesis fields now clear correctly.\n- Improved loot tracking and revenge objectives when dying to the same enemy multiple times.\n- Improved fallback nemesis reliability."
-        },
-        {
-          "version": "1.2.0",
-          "commit": "f5fe311640d19ea7c62ab971de79334de95f0921",
-          "date": "2026-11-02T22:49:59Z",
-          "changelog": "Fixed a bug where the revenge quest could remain active against an enemy that no longer existed."
-        },
-        {
-          "version": "1.1.0",
-          "commit": "3385d1571f3da7867af79a1360c7d8ee1596d3b8",
-          "date": "2026-10-04T14:46:32Z",
-          "changelog": "Added an optional Weakened state debuff and small QoL fixes."
-        },
-        {
-          "version": "1.0.0",
-          "commit": "b3504e4ccb6314f60d13b359bc99dc87393007d9",
-          "date": "2026-09-30T16:20:12Z",
-          "changelog": "Initial release"
-        }
-      ],
-      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/193087",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.jpg",
-        "sha": "f60bf96b45227a8e87de006a5f050a3b53aa75c2",
-        "commit": "b3504e4ccb6314f60d13b359bc99dc87393007d9",
-        "width": 1920,
-        "height": 1080
-      },
-      "stats": {
-        "downloads": 84,
-        "endorsements": 1
       }
     },
     {
@@ -3126,7 +3132,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1131,
+        "downloads": 1132,
         "endorsements": 18
       }
     },
@@ -3185,7 +3191,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 303,
+        "downloads": 304,
         "endorsements": 6
       }
     },
@@ -3743,7 +3749,7 @@
         "height": 864
       },
       "stats": {
-        "downloads": 765,
+        "downloads": 766,
         "endorsements": 12
       }
     },
@@ -3980,7 +3986,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 335,
+        "downloads": 336,
         "endorsements": 1
       }
     },
@@ -5384,7 +5390,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 967,
+        "downloads": 968,
         "endorsements": 0
       }
     },
@@ -5648,7 +5654,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 632,
+        "downloads": 633,
         "endorsements": 6
       }
     },
@@ -5854,7 +5860,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1948,
+        "downloads": 1949,
         "endorsements": 2
       }
     },
@@ -6182,7 +6188,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 163,
+        "downloads": 164,
         "endorsements": 1
       }
     },
@@ -7055,7 +7061,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 131,
+        "downloads": 132,
         "endorsements": 0
       }
     },
@@ -7131,7 +7137,7 @@
         "height": 900
       },
       "stats": {
-        "downloads": 426,
+        "downloads": 427,
         "endorsements": 5
       }
     },
@@ -7393,7 +7399,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 746,
+        "downloads": 747,
         "endorsements": 7
       }
     },
@@ -8068,7 +8074,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1577,
+        "downloads": 1578,
         "endorsements": 1
       }
     },
@@ -8923,7 +8929,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2434,
+        "downloads": 2435,
         "endorsements": 1
       }
     },
@@ -11953,7 +11959,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4578,
+        "downloads": 4579,
         "endorsements": 2
       }
     },
@@ -13258,7 +13264,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3892,
+        "downloads": 3893,
         "endorsements": 2
       }
     },
