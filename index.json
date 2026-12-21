@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T03:11:42.552Z",
-  "stats_as_of": "2026-12-21T03:11:42.457Z",
+  "generated_at": "2026-12-21T03:18:47.530Z",
+  "stats_as_of": "2026-12-21T03:15:58.279Z",
   "plugins": [
     {
       "id": "plugins/whyregister/to-the-yield",
@@ -1389,7 +1389,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 65,
+        "downloads": 66,
         "endorsements": 1
       }
     },
@@ -6274,7 +6274,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 291,
+        "downloads": 292,
         "endorsements": 5
       }
     },
@@ -7085,7 +7085,7 @@
       ],
       "external_url": "https://github.com/naitro2010/SkyrimNet_UDNG/releases/tag/alpha12",
       "stats": {
-        "downloads": 211,
+        "downloads": 212,
         "endorsements": 4
       }
     },
@@ -16042,7 +16042,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 41,
+        "downloads": 42,
         "endorsements": 0
       }
     },
