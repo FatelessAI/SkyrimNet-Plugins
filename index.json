@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T16:57:07.225Z",
-  "stats_as_of": "2026-12-22T16:57:07.098Z",
+  "generated_at": "2026-12-22T17:18:55.947Z",
+  "stats_as_of": "2026-12-22T17:18:55.829Z",
   "plugins": [
     {
       "id": "plugins/sorcerers-apprentice/convenient-horses-with-mcm-patch-for-severactions",
@@ -1845,7 +1845,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 2116,
+        "downloads": 2117,
         "endorsements": 59
       }
     },
@@ -7591,7 +7591,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 6671,
+        "downloads": 6679,
         "endorsements": 6
       }
     },
@@ -16426,7 +16426,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5584,
+        "downloads": 5585,
         "endorsements": 2
       }
     },
