@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T01:19:05.974Z",
-  "stats_as_of": "2026-12-22T01:14:35.165Z",
+  "generated_at": "2026-12-22T01:35:09.616Z",
+  "stats_as_of": "2026-12-22T01:30:34.627Z",
   "plugins": [
     {
       "id": "plugins/jykej/revenge-and-respawn",
@@ -214,7 +214,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 170,
+        "downloads": 171,
         "endorsements": 1
       }
     },
@@ -1741,7 +1741,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 2096,
+        "downloads": 2097,
         "endorsements": 59
       }
     },
@@ -3191,7 +3191,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 304,
+        "downloads": 305,
         "endorsements": 6
       }
     },
@@ -4273,7 +4273,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 180,
+        "downloads": 181,
         "endorsements": 3
       }
     },
@@ -6008,7 +6008,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 677,
+        "downloads": 678,
         "endorsements": 0
       }
     },
@@ -6799,7 +6799,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1579,
+        "downloads": 1580,
         "endorsements": 6
       }
     },
@@ -7444,7 +7444,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3806,
+        "downloads": 3807,
         "endorsements": 3
       }
     },
@@ -7489,7 +7489,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1918,
+        "downloads": 1919,
         "endorsements": 0
       }
     },
@@ -7579,7 +7579,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 6629,
+        "downloads": 6630,
         "endorsements": 6
       }
     },
@@ -8299,7 +8299,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1240,
+        "downloads": 1241,
         "endorsements": 1
       }
     },
