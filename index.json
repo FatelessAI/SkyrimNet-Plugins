@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T03:18:55.444Z",
-  "stats_as_of": "2026-12-22T03:18:55.309Z",
+  "generated_at": "2026-12-22T04:18:52.989Z",
+  "stats_as_of": "2026-12-22T04:18:52.873Z",
   "plugins": [
     {
       "id": "plugins/severause/phantasm",
@@ -58,7 +58,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 215,
+        "downloads": 217,
         "endorsements": 1
       }
     },
@@ -273,7 +273,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 171,
+        "downloads": 173,
         "endorsements": 1
       }
     },
@@ -592,7 +592,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 378,
+        "downloads": 379,
         "endorsements": 2
       }
     },
@@ -1369,7 +1369,7 @@
         "height": 760
       },
       "stats": {
-        "downloads": 614,
+        "downloads": 615,
         "endorsements": 2
       }
     },
@@ -1439,7 +1439,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 189,
+        "downloads": 190,
         "endorsements": 1
       }
     },
@@ -1800,7 +1800,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 2099,
+        "downloads": 2101,
         "endorsements": 59
       }
     },
@@ -1895,7 +1895,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 365,
+        "downloads": 366,
         "endorsements": 9
       }
     },
@@ -2583,7 +2583,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 398,
+        "downloads": 405,
         "endorsements": 4
       }
     },
@@ -3197,7 +3197,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 305,
+        "downloads": 306,
         "endorsements": 6
       }
     },
@@ -4376,7 +4376,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 452,
+        "downloads": 453,
         "endorsements": 2
       }
     },
@@ -7103,7 +7103,7 @@
       ],
       "external_url": "https://github.com/naitro2010/SkyrimNet_UDNG/releases/tag/alpha12",
       "stats": {
-        "downloads": 213,
+        "downloads": 216,
         "endorsements": 4
       }
     },
@@ -7405,7 +7405,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 749,
+        "downloads": 751,
         "endorsements": 7
       }
     },
@@ -7450,7 +7450,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3814,
+        "downloads": 3815,
         "endorsements": 3
       }
     },
@@ -7810,7 +7810,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4142,
+        "downloads": 4143,
         "endorsements": 0
       }
     },
@@ -8170,7 +8170,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 581,
+        "downloads": 582,
         "endorsements": 0
       }
     },
@@ -8935,7 +8935,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2445,
+        "downloads": 2446,
         "endorsements": 1
       }
     },
@@ -9295,7 +9295,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4002,
+        "downloads": 4005,
         "endorsements": 4
       }
     },
@@ -9520,7 +9520,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2607,
+        "downloads": 2609,
         "endorsements": 2
       }
     },
@@ -11380,7 +11380,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 53,
+        "downloads": 54,
         "endorsements": 0
       }
     },
@@ -11650,7 +11650,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 60,
+        "downloads": 61,
         "endorsements": 0
       }
     },
@@ -11965,7 +11965,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4600,
+        "downloads": 4601,
         "endorsements": 2
       }
     },
@@ -12820,7 +12820,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 738,
+        "downloads": 739,
         "endorsements": 1
       }
     },
@@ -12865,7 +12865,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 169,
+        "downloads": 170,
         "endorsements": 0
       }
     },
@@ -13000,7 +13000,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4649,
+        "downloads": 4650,
         "endorsements": 2
       }
     },
@@ -13270,7 +13270,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3908,
+        "downloads": 3909,
         "endorsements": 2
       }
     },
@@ -15880,7 +15880,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2203,
+        "downloads": 2204,
         "endorsements": 2
       }
     },
@@ -16420,7 +16420,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5556,
+        "downloads": 5557,
         "endorsements": 2
       }
     },
