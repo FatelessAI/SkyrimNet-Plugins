@@ -1,8 +1,53 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T09:07:17.290Z",
-  "stats_as_of": "2026-12-22T09:07:17.235Z",
+  "generated_at": "2026-12-22T09:32:59.892Z",
+  "stats_as_of": "2026-12-22T09:32:59.778Z",
   "plugins": [
+    {
+      "id": "plugins/sorcerers-apprentice/convenient-horses-with-mcm-patch-for-severactions",
+      "plugin_id": "sorcerers-apprentice.convenient-horses-with-mcm-patch-for-severactions",
+      "type": "listing",
+      "title": "Convenient Horses with MCM patch for SeverActions",
+      "tagline": "Convenient Horses with MCM for SeverActions by Andy_A (Now updated with follower Exemption)",
+      "author": "sorcerers-apprentice",
+      "tags": [],
+      "nsfw": false,
+      "icon": "listing",
+      "mods": [],
+      "first_published": "2026-10-15T19:18:05Z",
+      "last_updated": "2026-12-22T09:32:09Z",
+      "version": "2.0.3",
+      "history": [
+        {
+          "version": "2.0.3",
+          "commit": "c99d765cc2800e9dd8b21a6de588205fc3c2404b",
+          "date": "2026-12-22T09:32:09Z",
+          "changelog": "Now has extra tab in it's MCM so you can exempt any follower in your group from getting a horse (if they have their own or you want one to ride share using a ride share mod)"
+        },
+        {
+          "version": "2.0.0",
+          "commit": "d04a873d3194f1b388388e022c5b4b1e21a4c7f9",
+          "date": "2026-10-15T19:18:05Z",
+          "changelog": "Initial release"
+        }
+      ],
+      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/195420",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.jpg",
+        "sha": "a16bb6497481417d6baab0a3d6011d34adcf116d",
+        "commit": "d04a873d3194f1b388388e022c5b4b1e21a4c7f9",
+        "width": 1920,
+        "height": 1080
+      },
+      "stats": {
+        "downloads": 90,
+        "endorsements": 0
+      }
+    },
     {
       "id": "plugins/severause/phantasm",
       "plugin_id": "severause.phantasm",
@@ -6532,45 +6577,6 @@
       },
       "stats": {
         "downloads": 150,
-        "endorsements": 0
-      }
-    },
-    {
-      "id": "plugins/sorcerers-apprentice/convenient-horses-with-mcm-patch-for-severactions",
-      "plugin_id": "sorcerers-apprentice.convenient-horses-with-mcm-patch-for-severactions",
-      "type": "listing",
-      "title": "Convenient Horses with MCM patch for SeverActions",
-      "tagline": "Convenient Horses with MCM for SeverActions by Andy_A",
-      "author": "sorcerers-apprentice",
-      "tags": [],
-      "nsfw": false,
-      "icon": "listing",
-      "mods": [],
-      "first_published": "2026-10-15T19:18:05Z",
-      "last_updated": "2026-10-15T19:18:05Z",
-      "version": "2.0.0",
-      "history": [
-        {
-          "version": "2.0.0",
-          "commit": "d04a873d3194f1b388388e022c5b4b1e21a4c7f9",
-          "date": "2026-10-15T19:18:05Z",
-          "changelog": "Initial release"
-        }
-      ],
-      "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/195420",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.jpg",
-        "sha": "a16bb6497481417d6baab0a3d6011d34adcf116d",
-        "commit": "d04a873d3194f1b388388e022c5b4b1e21a4c7f9",
-        "width": 1920,
-        "height": 1080
-      },
-      "stats": {
-        "downloads": 90,
         "endorsements": 0
       }
     },
