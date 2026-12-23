@@ -1,0 +1,24 @@
+{
+  "id": "infinite_1st.narrative-kill",
+  "type": "listing",
+  "title": "Narrative Kill",
+  "tagline": "Turn your written roleplay into actual in-game NPC deaths.",
+  "description": "Narrative Kill is a lightweight SkyrimNet add-on that resolves fatal actions written by the player into actual NPC deaths in Skyrim.\n\n## How it works\nWrite a completed action between asterisks in the ordinary SkyrimNet chat, identifying one nearby NPC. For example: `*I kill Nazeem.*`\n\n- No extra hotkey, console command, or animation.\n- A small independent AI request is sent only for narrated actions, not ordinary dialogue.\n- Essential NPCs require confirmation in a Magelight dialog.\n- The kill is attributed to the player. Ambiguous targets, threats and nonfatal actions are intended to be ignored.\n\n## Requirements\nSkyrim SE/AE (tested on 1.6.1170), matching SKSE64, Address Library, SkyrimNet 1.4.2 (API v17+) with a configured AI provider, and Magelight UI. Install the mod from its Nexus page.\n\n## Limitations\nOne identifiable NPC per action. AI interpretation is imperfect, and killing quest-critical NPCs can break quests. Some game protections may still prevent death. Save before testing.",
+  "author": "infinite_1st",
+  "tags": [
+    "roleplay",
+    "gameplay",
+    "actions"
+  ],
+  "nsfw": false,
+  "icon": "skull",
+  "mods": [],
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "image": "cover.png",
+  "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204591",
+  "version": "0.3.0",
+  "changelog": "Initial public release."
+}
