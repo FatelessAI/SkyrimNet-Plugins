@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T22:19:01.050Z",
-  "stats_as_of": "2026-12-23T22:19:00.977Z",
+  "generated_at": "2026-12-23T23:12:10.737Z",
+  "stats_as_of": "2026-12-23T23:12:10.630Z",
   "plugins": [
     {
       "id": "plugins/infinite_1st/narrative-kill",
@@ -178,7 +178,7 @@
         "height": 760
       },
       "stats": {
-        "downloads": 631,
+        "downloads": 632,
         "endorsements": 2
       }
     },
@@ -575,7 +575,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 232,
+        "downloads": 233,
         "endorsements": 1
       }
     },
@@ -2971,7 +2971,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 574,
+        "downloads": 577,
         "endorsements": 4
       }
     },
@@ -4928,7 +4928,7 @@
         "height": 1008
       },
       "stats": {
-        "downloads": 193,
+        "downloads": 194,
         "endorsements": 1
       }
     },
@@ -7925,7 +7925,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4208,
+        "downloads": 4209,
         "endorsements": 0
       }
     },
@@ -12260,7 +12260,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 48,
+        "downloads": 49,
         "endorsements": 0
       }
     },
@@ -15725,7 +15725,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1643,
+        "downloads": 1644,
         "endorsements": 0
       }
     },
