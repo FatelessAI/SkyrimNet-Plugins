@@ -1,0 +1,27 @@
+{
+  "id": "xxxo-xx.concord",
+  "type": "listing",
+  "title": "Concord",
+  "tagline": "The AI's map and memory for your MO2 Skyrim modlist. Reads everything first, audits SkyrimNet's layers and prompts, names known crash fixes first. CLI + MCP server for Claude Code.",
+  "description": "## What it is\nConcord reads your whole MO2 list before an AI touches it: every mod, plugin, record, script, SKSE DLL, crash log, save and SkyrimNet prompt. It keeps a record of what changed and what you decided, and sends each job to the tool that should do it.\n\n## For SkyrimNet\n- **skyrimnet**: layers (which file wins for each prompt), prompts, actions, triggers, awareness, usage, world rules, memory recall, a prompt budget per section, and turn-taking checks.\n- **session**: one play session's report from the crash, Papyrus, SKSE and SkyrimNet logs, compared with the previous one.\n- **bridge, chronicle**: SkyrimNet bridges for your story mods and a Chronicle, generated, compiled and packaged (experimental).\n\n## Also\n- **Known fixes first**: the signatures of 56 fix mods (53 by other authors), so a crash a fix mod is made for gets that fix named before anything else.\n- Crash logs (Crash Logger, Trainwreck), saves, SKSE DLLs, plugin records (through houseCARL), LOOT's messages and Nexus update plans.\n\n## How to use it\nTwo ways in: **concord.exe** is a complete command-line tool whose checks need no AI, or an MCP server with 10 grouped tools and 7 skills for Claude Code.\n\nConcord is **not an MO2 mod** and installs no plugin: unzip it to a folder of your own. It reads your list in place, changes nothing on its own and sends nothing anywhere. Needs Windows x64 and the .NET 10 Runtime.\n\nFree and open source (GPL-3.0-or-later). Download it from the Nexus page; the source is on GitHub (Dopem00/Concord).\n\nThis listing ships no SkyrimNet files; it points to the mod page.",
+  "author": "xxxo-xx",
+  "tags": [
+    "tools",
+    "mo2",
+    "crash logs",
+    "prompt audit",
+    "mcp",
+    "claude code",
+    "cli"
+  ],
+  "nsfw": false,
+  "icon": "wrench",
+  "mods": [],
+  "languages": [
+    "en"
+  ],
+  "image": "cover.png",
+  "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204041",
+  "version": "0.1.1",
+  "changelog": "Concord 0.1.1:\n- Known fixes first: the signatures of 56 fix mods (53 by other authors: Crash Fix Compendium, Chicken Soup, Havok Solver Crash Fix, Water Collision Crash Fix NG, BGSWaterCollision - CrashFix, Keyboard Offset Crash Fix, Address Library). Crash triage, the session report, the save report and the DLL check name a matching fix before anything else.\n- Crash logs: Trainwreck logs are read next to Crash Logger's.\n- Crash and hang recorders: BlackBox, The Watcher and Lean Crash Helper NG reports are read, one row per event.\n- Release art: designed page pictures with a mark drawn by code or your own logo.\n- Concord Companion 0.1.1 (optional SKSE plugin for live MCM menus through MCM Bridge).\n- 375 automated tests on every build."
+}
