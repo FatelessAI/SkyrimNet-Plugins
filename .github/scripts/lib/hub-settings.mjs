@@ -64,7 +64,8 @@ function readRoot(raw, at, hubDir) {
   const row = { segment, category, extension, flat, minEngine: null };
   if (pattern !== undefined) {
     try {
-      row.pathPattern = new RegExp(pattern);
+      // Without case, as the engine's store and Windows compare paths.
+      row.pathPattern = new RegExp(pattern, "i");
     } catch (e) {
       fail(`'${at}.path_pattern' is not a valid pattern: ${e.message}`);
     }

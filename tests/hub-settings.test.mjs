@@ -211,12 +211,15 @@ test("a flat folder refuses a subfolder and says where the file goes", () => {
 });
 
 test("a folder's path pattern refuses a wrong place with the hub's own sentence", () => {
-  for (const bad of ["prompts/pieces/harbor.prompt", "prompts/pieces/sea/0500_harbor.prompt"]) {
+  const wrong = ["prompts/pieces/harbor.prompt", "prompts/pieces/sea/0500_harbor.prompt", "prompts/Pieces/harbor.prompt"];
+  for (const bad of wrong) {
     const res = checkContentPath(bad, SECOND_RULES);
     assert.equal(res.code, CODES.BAD_LOCATION, bad);
     assert.ok(res.message.includes(bad), res.message);
     assert.match(res.message, /its name starts with a number, as 0500_name\.prompt\.$/);
   }
+  // In capitals a right place stays right: the store reads it as the same path.
+  assert.equal(checkContentPath("prompts/PIECES/0500_Harbor.prompt", SECOND_RULES).ok, true);
 });
 
 test("the reserved author and the version key are the hub's", () => {

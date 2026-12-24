@@ -194,7 +194,7 @@ An entry of `roots`:
 | `category` | text, required | The key in the index's `contents` its files count toward |
 | `extension` | text, required | The extension, with its dot |
 | `flat` | true or false (default) | Files sit directly in the folder, with no subfolder |
-| `path_pattern` | regular expression | The whole path of a file must match it (`BAD_LOCATION`) |
+| `path_pattern` | regular expression | The whole path of a file must match it, upper and lower case being the same (`BAD_LOCATION`) |
 | `path_help` | text, required with `path_pattern` | The sentence an author reads when a file is in the wrong place |
 | `schema` | file name in `schemas/` | Every file of the folder is checked with it: 32 KB at most, read as JSON when the extension is `.json`, else as YAML |
 
