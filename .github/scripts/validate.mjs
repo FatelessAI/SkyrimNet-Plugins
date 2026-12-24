@@ -12,7 +12,6 @@ import yaml from "js-yaml";
 // Path and identity rules shared with the C++ installer; this file wires them to PR data and reporting.
 import {
   CODES,
-  CONTENT_ROOTS,
   PATH_SEGMENT_RE,
   checkContentPath,
   checkManifestIdentity,
@@ -22,6 +21,8 @@ import {
   foldCase,
   isReservedAuthorSegment,
 } from "./lib/content-rules.mjs";
+// The reviewed hub's folders, names and version key: its hub.json, or SkyrimNet's rules without one.
+import { loadHubRules } from "./lib/hub-settings.mjs";
 // What one record file carries, per one-record-per-file root.
 import { RECORD_ROOTS, checkRecord } from "./lib/record-rules.mjs";
 // The one optional cover image (manifest.image): hub metadata, never installed, so it has no C++ twin.
@@ -205,6 +206,17 @@ function finish() {
   process.exit(result.success ? 0 : 1);
 }
 
+// ----- Hub rules -----------------------------------------------------------
+
+// A bad hub.json is the hub's fault, not the submission's: no result is written, like for a missing schema.
+let rules;
+try {
+  rules = loadHubRules(env.BASE_DIR);
+} catch (e) {
+  console.error(e.message);
+  process.exit(1);
+}
+
 // ----- Schema loading ------------------------------------------------------
 
 const ajv = new Ajv({
@@ -221,7 +233,8 @@ addFormats.default(ajv);
 // re-check that each content file parses cleanly and that its in-file `name`
 // equals the filename stem. The schemas for those file types exist in the
 // repo as reference/documentation for third-party tooling, but we do not
-// compile or enforce them from the validator.
+// compile or enforce them from the validator. Another hub can have one
+// enforced: the `schema` of a folder in its hub.json, compiled below.
 const schemasDir = path.join(env.BASE_DIR, "schemas");
 const schemas = {};
 
@@ -249,6 +262,17 @@ schemas.knowledge = {
   raw: knowledgeSchemaRaw,
   validate: ajv.compile(knowledgeSchemaRaw),
 };
+
+// The schemas a hub.json names, by folder. SkyrimNet's rules name none.
+const schemaByRoot = new Map();
+const compiledByFile = new Map();
+for (const { segment, schema } of rules.roots) {
+  if (schema === undefined) continue;
+  if (!compiledByFile.has(schema)) {
+    compiledByFile.set(schema, ajv.compile(JSON.parse(fs.readFileSync(path.join(schemasDir, schema), "utf8"))));
+  }
+  schemaByRoot.set(segment, compiledByFile.get(schema));
+}
 
 // ----- Author ban check ---------------------------------------------------
 //
@@ -681,10 +705,10 @@ if (!schemas.manifest.validate(manifest)) {
 // Identity checks (CONTENT_STORE_DESIGN.md §2/§4): `id` is required and must
 // be `{author}.{slug}` of the directory the manifest lives at, the author
 // segment must agree with manifest.author, versions must be strict semver,
-// bundles must declare min_skyrimnet_version, and the reserved `skyrimnet` /
-// `skyrimnet-*` author namespace is refused. Comparisons are case-folded:
-// the id is canonical lowercase, the repo path and author field may carry
-// display case.
+// bundles must declare the hub's version key (min_skyrimnet_version here), and
+// the reserved author namespace (`skyrimnet` / `skyrimnet-*` here) is refused.
+// Comparisons are case-folded: the id is canonical lowercase, the repo path
+// and author field may carry display case.
 const pathAuthor = pluginRoot.split("/")[1];
 const pathSlug = pluginRoot.split("/")[2];
 
@@ -697,7 +721,7 @@ const pathSlug = pluginRoot.split("/")[2];
 // routed to a human (see routeOrFail). A PR that would CREATE a new
 // reserved-author plugin is still refused: nobody mints official content
 // through the submission path.
-isOfficialPath = isReservedAuthorSegment(pathAuthor);
+isOfficialPath = isReservedAuthorSegment(pathAuthor, rules);
 const officialExistsOnBase =
   isOfficialPath && fs.existsSync(path.join(env.BASE_DIR, pluginRoot, "manifest.json"));
 if (officialExistsOnBase) {
@@ -706,7 +730,7 @@ if (officialExistsOnBase) {
   );
 }
 
-for (const issue of checkManifestIdentity({ manifest, pathAuthor, pathSlug }).issues) {
+for (const issue of checkManifestIdentity({ manifest, pathAuthor, pathSlug, rules }).issues) {
   if (issue.code === CODES.RESERVED_AUTHOR && officialExistsOnBase) continue;
   addError(manifestPath, issue.message);
 }
@@ -812,7 +836,7 @@ function isRegularFile(abs) {
   }
 }
 
-const contents = Object.fromEntries(CONTENT_ROOTS.map((root) => [root, 0]));
+const contents = Object.fromEntries(rules.roots.map((row) => [row.segment, 0]));
 let totalBundleSize = 0;
 const contentPaths = [];
 const seenEntityNames = new Map();
@@ -828,7 +852,7 @@ for (const abs of contentFiles) {
   // Full §5-step-3 path sanitization + root/extension whitelist + reserved
   // dynamic-bio paths. Same rule set (and same rejection codes) the C++
   // installer applies before anything touches disk.
-  const pathCheck = checkContentPath(subPath);
+  const pathCheck = checkContentPath(subPath, rules);
   if (!pathCheck.ok) {
     if (!subPath.includes("/") && /\.(png|jpe?g)$/i.test(subPath)) {
       addError(
@@ -842,6 +866,11 @@ for (const abs of contentFiles) {
   }
 
   const root = subPath.split("/")[0];
+  contents[root]++;
+  if (schemaByRoot.has(root) && root !== "triggers") {
+    validateSchemaFile(rel, abs, stat, rules.rowBySegment.get(root));
+    continue;
+  }
   switch (root) {
     case "triggers":
       validateYamlFile(rel, abs, subPath, stat, "trigger");
@@ -865,7 +894,6 @@ for (const abs of contentFiles) {
       if (RECORD_ROOTS.includes(root)) validateRecordFile(rel, abs, subPath, stat, root);
       break;
   }
-  contents[root]++;
 }
 
 // Case-folded path collisions within the plugin. Windows filesystems are
@@ -880,17 +908,19 @@ for (const collision of findPathCollisions(contentPaths)) {
 }
 
 // Per-root minimum engine release: a reserved root refuses, a versioned one needs min_skyrimnet_version at least it.
+// Only SkyrimNet's table has these; a folder of a hub.json has none.
 if (manifest.type !== "listing") {
-  for (const root of CONTENT_ROOTS) {
-    if (contents[root] === 0) continue;
+  for (const { segment: root, minEngine } of rules.roots) {
+    if (minEngine === null || contents[root] === 0) continue;
     const gate = checkRootMinEngine(root, manifest.min_skyrimnet_version);
     if (!gate.ok) addError(manifestPath, `${gate.message} [${gate.code}]`);
   }
 }
 
 // The size cap and YAML parse every YAML content file starts with: the document, or undefined after an error.
-// `what` names the file class in the cap message ("trigger", "entity", "items/").
-function loadYamlRecord(rel, abs, stat, limit, what) {
+// `what` names the file class in the cap message ("trigger", "entity", "items/"). A file with no document in it gives
+// `whenEmpty`: undefined lets it pass, null fails the check for a mapping or the schema that follows.
+function loadYamlRecord(rel, abs, stat, limit, what, whenEmpty = undefined) {
   if (stat.size > limit) {
     addError(
       rel,
@@ -899,7 +929,8 @@ function loadYamlRecord(rel, abs, stat, limit, what) {
     return undefined;
   }
   try {
-    return yaml.load(fs.readFileSync(abs, "utf8"));
+    const doc = yaml.load(fs.readFileSync(abs, "utf8"));
+    return doc === undefined ? whenEmpty : doc;
   } catch (e) {
     addError(rel, `YAML parse error: ${e.message}`);
     return undefined;
@@ -911,8 +942,10 @@ function isYamlMapping(doc) {
 }
 
 // Triggers and actions: the engine validated the shape before the dashboard opened the PR; `name` == stem is checked.
+// A hub.json may name a schema for triggers/, and then the shape is checked here too.
 function validateYamlFile(rel, abs, subPath, stat, kind) {
-  const doc = loadYamlRecord(rel, abs, stat, PER_FILE_SIZE_LIMITS[kind], kind);
+  const schema = kind === "trigger" ? schemaByRoot.get("triggers") : undefined;
+  const doc = loadYamlRecord(rel, abs, stat, PER_FILE_SIZE_LIMITS[kind], kind, schema ? null : undefined);
   if (doc === undefined) return;
   if (!isYamlMapping(doc)) {
     addError(rel, `${kind} files must contain a YAML mapping at the top level.`);
@@ -922,6 +955,36 @@ function validateYamlFile(rel, abs, subPath, stat, kind) {
   if (!nameCheck.ok) {
     addError(rel, nameCheck.message);
   }
+  if (schema) addSchemaErrors(rel, schema, doc);
+}
+
+// A file of a folder whose hub.json row names a schema: JSON or YAML by the row's extension, then the schema.
+function validateSchemaFile(rel, abs, stat, row) {
+  let doc;
+  if (row.extension.endsWith(".json")) {
+    if (stat.size > RECORD_FILE_CAP) {
+      addError(
+        rel,
+        `File is ${formatBytes(stat.size)}, exceeds the ${formatBytes(RECORD_FILE_CAP)} per-file limit for ${row.segment}/ files.`,
+      );
+      return;
+    }
+    try {
+      doc = JSON.parse(fs.readFileSync(abs, "utf8"));
+    } catch (e) {
+      addError(rel, `Not valid JSON: ${e.message}`);
+      return;
+    }
+  } else {
+    doc = loadYamlRecord(rel, abs, stat, RECORD_FILE_CAP, `${row.segment}/`, null);
+    if (doc === undefined) return;
+  }
+  addSchemaErrors(rel, schemaByRoot.get(row.segment), doc);
+}
+
+function addSchemaErrors(rel, validate, doc) {
+  if (validate(doc)) return;
+  for (const err of validate.errors ?? []) addError(rel, `Schema: ${err.instancePath || "/"} ${err.message}`);
 }
 
 // A plugin settings schema (`settings/{Name}.yaml`, registered as `Plugin_{Name}`): the engine reads any mapping,
@@ -1214,14 +1277,14 @@ function routeOrFail() {
   if (isOfficialPath) {
     result.labels = ["manual-review"];
     result.manualReason =
-      "This PR updates official SkyrimNet content (the reserved `skyrimnet` author namespace). Official content is always reviewed by a maintainer.";
+      `This PR updates official ${rules.name} content (the reserved \`${rules.reservedAuthor}\` author namespace). Official content is always reviewed by a maintainer.`;
     return;
   }
 
   if (!isDashboardSubmitted) {
     result.labels = ["manual-review"];
     result.manualReason =
-      "This PR was opened manually, not through the SkyrimNet dashboard. Manual submissions are always reviewed by a human. The dashboard's publish flow is the supported path for contributors.";
+      `This PR was opened manually, not through the ${rules.name} dashboard. Manual submissions are always reviewed by a human. The dashboard's publish flow is the supported path for contributors.`;
     return;
   }
 
