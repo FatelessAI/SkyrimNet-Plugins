@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hub.example.invalid/harbornet/manifest.schema.json",
+  "title": "HarborNet plugin manifest",
+  "type": "object",
+  "required": ["id", "type", "title", "author", "nsfw"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "enum": ["bundle", "listing"] },
+    "title": { "type": "string", "minLength": 3 },
+    "tagline": { "type": "string" },
+    "description": { "type": "string" },
+    "author": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "nsfw": { "type": "boolean" },
+    "icon": { "type": "string" },
+    "mods": { "type": "array" },
+    "version": { "type": "string" },
+    "min_harbornet_version": { "type": "string" },
+    "external_url": { "type": "string", "format": "uri" }
+  }
+}
