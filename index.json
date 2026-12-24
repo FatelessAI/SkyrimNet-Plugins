@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T11:40:35.909Z",
-  "stats_as_of": "2026-12-24T11:39:53.298Z",
+  "generated_at": "2026-12-24T12:18:59.950Z",
+  "stats_as_of": "2026-12-24T12:18:59.896Z",
   "plugins": [
     {
       "id": "plugins/infinite_1st/narrative-kill",
@@ -2971,8 +2971,8 @@
         "config": 0
       },
       "stats": {
-        "downloads": 613,
-        "endorsements": 4
+        "downloads": 616,
+        "endorsements": 5
       }
     },
     {
@@ -6458,7 +6458,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 359,
+        "downloads": 360,
         "endorsements": 4
       }
     },
@@ -7565,7 +7565,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3903,
+        "downloads": 3904,
         "endorsements": 3
       }
     },
@@ -7610,7 +7610,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1964,
+        "downloads": 1965,
         "endorsements": 0
       }
     },
@@ -7700,7 +7700,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 6779,
+        "downloads": 6780,
         "endorsements": 6
       }
     },
@@ -7925,7 +7925,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4230,
+        "downloads": 4231,
         "endorsements": 0
       }
     },
@@ -8420,7 +8420,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1276,
+        "downloads": 1277,
         "endorsements": 1
       }
     },
@@ -9410,7 +9410,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4101,
+        "downloads": 4102,
         "endorsements": 4
       }
     },
@@ -9455,7 +9455,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 803,
+        "downloads": 804,
         "endorsements": 0
       }
     },
@@ -10040,7 +10040,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 766,
+        "downloads": 767,
         "endorsements": 0
       }
     },
@@ -11135,7 +11135,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1370,
+        "downloads": 1371,
         "endorsements": 0
       }
     },
@@ -11720,7 +11720,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 726,
+        "downloads": 727,
         "endorsements": 1
       }
     },
@@ -11990,7 +11990,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3769,
+        "downloads": 3770,
         "endorsements": 6
       }
     },
@@ -12080,7 +12080,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4702,
+        "downloads": 4703,
         "endorsements": 2
       }
     },
@@ -13115,7 +13115,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4741,
+        "downloads": 4742,
         "endorsements": 2
       }
     },
@@ -13385,7 +13385,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3994,
+        "downloads": 3995,
         "endorsements": 2
       }
     },
@@ -13925,7 +13925,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2722,
+        "downloads": 2723,
         "endorsements": 0
       }
     },
@@ -14690,7 +14690,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 992,
+        "downloads": 993,
         "endorsements": 0
       }
     },
@@ -15095,7 +15095,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 617,
+        "downloads": 618,
         "endorsements": 0
       }
     },
@@ -16040,7 +16040,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 514,
+        "downloads": 515,
         "endorsements": 0
       }
     },
@@ -16535,7 +16535,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5669,
+        "downloads": 5670,
         "endorsements": 2
       }
     },
@@ -16805,7 +16805,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1401,
+        "downloads": 1402,
         "endorsements": 0
       }
     },
