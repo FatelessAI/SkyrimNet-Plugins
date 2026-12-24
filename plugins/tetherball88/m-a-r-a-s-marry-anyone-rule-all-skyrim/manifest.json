@@ -34,6 +34,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/159033",
-  "version": "2.11.5",
-  "changelog": "**M.A.R.A.S v2.11.5** is out!\n\n**Added**\n- **FDE Karliah Compatibility Patch**: Built-in support for `FDE Karliah.esp` (archetype overrides + romance/breakup quest sync to `Dating` / `ExDating`, with M.A.R.A.S handling proposals and marriage).\n\n**Fixed**\n- **Skyrim VR FMR Child-Naming Freeze & Grow-Up Recovery**: Fixed a VR freeze during FMR baby-naming on vanilla VMs, and added automatic newborn record recovery when a child grows up with accurate lineage attribution.\n- **Runtime NPC Rename Sync**: Dynamic actor display-name changes now propagate cleanly across caches and the Dashboard (including long UTF-8 names and dynamic `0xFF` actor cleanup on load).\n- **Intimate scene Timeout Fallback**: Hardened the 10-second scene-intent timeout fallback so timers reset cleanly on scene start and save load."
+  "version": "2.11.6",
+  "changelog": "**M.A.R.A.S v2.11.6**\n\n**Added**\n- **Independent Spouse & Child Housing**: Added a **Move Spouse & Assigned Children Together** toggle in **Settings -> Children & Pets** (enabled by default). Turn it off to house and relocate married spouses and children independently across separate player homes.\n- **Individual Sole-Parent Child Moves**: Children adopted or raised without a married spouse now relocate between player homes individually instead of moving together as a single group.\n\n**Fixed**\n- **Skyrim VR Stability**: Fixed a Skyrim VR pointer-handle lookup crash across dialogue, property inspection, door locks, and actor polling."
 }
