@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T03:18:55.714Z",
-  "stats_as_of": "2026-12-24T03:18:55.561Z",
+  "generated_at": "2026-12-24T03:26:44.608Z",
+  "stats_as_of": "2026-12-24T03:26:44.520Z",
   "plugins": [
     {
       "id": "plugins/infinite_1st/narrative-kill",
@@ -7565,7 +7565,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3890,
+        "downloads": 3891,
         "endorsements": 3
       }
     },
@@ -7700,7 +7700,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 6762,
+        "downloads": 6763,
         "endorsements": 6
       }
     },
