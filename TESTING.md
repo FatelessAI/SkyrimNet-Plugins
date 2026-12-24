@@ -39,13 +39,15 @@ platform by the corpus test below. The runner prints them as
 | `tests/fixtures/path-cases.json` | **The shared rejection corpus.** Data, not code — see below. |
 | `tests/fixtures/form-ref-cases.json` | **The shared FormRef corpus**: expected stem, key and canonical spelling per form reference, plus the malformed inputs `parseFormRef` refuses. A verbatim copy of SkyrimNet-Core's `tests/test_data/form-ref-cases.json`; the engine's `FormRef` suite runs the same file, and the two are synced by hand. `content-rules.test.mjs` asserts the case counts, so a stale copy fails loudly. |
 | `tests/content-rules.test.mjs` | Runs the path corpus against `.github/scripts/lib/content-rules.mjs` and the FormRef corpus against `.github/scripts/lib/form-ref.mjs`, plus the root table (`ROOT_TABLE` and what derives from it), `compareSemver`, the per-root minimum gate and `checkFieldMatchesStem`. |
+| `tests/hub-settings.test.mjs` | The rules of another hub (see [below](#another-hubs-rules-hubjson)): this repo without a `hub.json` keeps its rules and its messages; every kind of bad `hub.json` is refused by name; the path, reserved-author and version-key rules follow the settings they are given; and both scripts run end to end for the made-up hub, where a good plugin passes, a file that breaks its folder's schema fails, a plugin of either hub fails in the other, the index has only that hub's keys, and a bad `hub.json` stops both. |
+| `tests/fixtures/second-hub/` | **The made-up second hub**: a `hub.json` and small schemas for a game that does not exist, with one folder of its own (`gadgets/`). |
 | `tests/record-rules.test.mjs` | Unit tests for `.github/scripts/lib/record-rules.mjs`: per config-system root, a passing and a failing document for every rule (identity field, `kind`, `show_in_prompts`, dialogue-action categories, the translator `form`, ESL id width, `npc:` references, filter list fields, `priority`, value echoing in messages). |
 | `tests/fixtures/records/` | **The shared record corpus**: per config-system root, `valid/`, `base/` (the shipped base content verbatim), `invalid/` (`# refuse: <CODE>`; a second `# engine: loads` line marks a hub-only refusal the engine still loads) and `engine_invalid/` (`# refuse-engine: <reason>`, refusals only the engine makes). A byte-for-byte mirror of SkyrimNet-Core's `tests/test_data/records/` (same git tree id); its `README.md` names the conventions and where the base files came from. |
 | `tests/record-corpus.test.mjs` | Runs `checkRecord` over the record corpus: valid and base files accepted, each invalid file refused with exactly its header code, engine_invalid files accepted. |
 | `tests/validate.test.mjs` | End-to-end runs of `validate.mjs` against synthetic PR checkouts: happy paths, one case per rejection class, PR-shape routing (infra-only, mixed, multi-plugin, manual vs dashboard), the official-content rule (an existing `plugins/skyrimnet/*` pack accepts an update PR and routes to manual review; a new reserved-author pack is still refused), and every config-system root through the real script (a record that passes its rules, a refused record, the per-root size cap, the reserved-root refusal), and listing routing (a new listing or a changed `external_url` is manual; a same-link update reaches the agent), the whole-plugin file cap (2,900 accepted, 2,901 refused) the PR listing limit (a listing at GitHub's 3,000 files is refused; one short of the PR's own count writes no result, which the workflow retries) and the cap on the PR comment's length. |
 | `tests/build-index.test.mjs` | End-to-end runs of `build-index.mjs` against throwaway git repos with real multi-commit plugin histories; asserts `history` shape, ordering and cap, and validates every emitted index against `schemas/index.schema.json`. Also checks the committed `index.json` is neither stale nor schema-invalid. The popularity `stats` bake runs against a throwaway local HTTP server standing in for fateless.ai (live attach, zeros for unknown ids, clamping, carry-forward on failure, omission with nothing to carry, and the timestamp-only no-op guard). Every run pins `SKYRIMNET_HUB_STATS_URL` — default `none`, which skips the fetch — so the suite never reaches the real fateless.ai. |
-| `tests/repo-tree.test.mjs` | Replays every plugin currently in `plugins/` through `validate.mjs`. Catches "we tightened a rule and forgot to migrate the entries already in the repo". |
-| `tests/helpers/harness.mjs` | Builds synthetic PR checkouts and runs the real scripts the way skyrimnet-ops' `hub-review.yml` does (trusted `BASE_DIR`, untrusted `PR_DIR`, `status\tfilename` list). |
+| `tests/repo-tree.test.mjs` | Replays every plugin currently in `plugins/` through `validate.mjs`. Catches "we tightened a rule and forgot to migrate the entries already in the repo". With `HUB_DIR` set, it replays that hub's plugins with that hub's rules. |
+| `tests/helpers/harness.mjs` | Builds synthetic PR checkouts and runs the real scripts the way skyrimnet-ops' `hub-review.yml` does (trusted `BASE_DIR`, untrusted `PR_DIR`, `status\tfilename` list). The trusted side is this repo unless `HUB_DIR` names the checkout of another hub. |
 
 ## The shared rejection corpus
 
@@ -140,6 +142,10 @@ every rule below is evaluated on a segment before moving to the next segment:
     `.dynamic.prompt`, **or** any segment case-folds to `dynamic` while its
     parent segment case-folds to `characters`.
 
+**A hub's own pattern**, last and only on a hub whose `hub.json` gives the
+folder a `path_pattern`: `BAD_LOCATION`. No folder of this hub has one, so the
+code is neither in the corpus nor in the C++ port.
+
 Case folding throughout is ASCII-only (`A-Z` → `a-z`) and never applied to
 non-ASCII, which rule 13 has already rejected — Windows' non-ASCII folding is
 locale-dependent, so both sides must agree by simply never doing it.
@@ -161,6 +167,57 @@ values, `npc:` references, `priority`) belong in
 `.github/scripts/lib/record-rules.mjs`, keyed by root. Rules that only make sense on
 the hub (PR shape, bans, title uniqueness, review routing, size caps) stay in
 `validate.mjs`.
+
+## Another hub's rules (`hub.json`)
+
+A hub for another game has its own repo: its plugins, its `schemas/`, its lists
+and a `hub.json` at its root. It holds no copy of these scripts. Its workflows
+check this repo out and run them on its files, so a rule fixed here is fixed for
+every hub. `validate.mjs` reads `hub.json` from `BASE_DIR`, and `build-index.mjs`
+from the folder it runs in. This repo has no `hub.json`, and without one the
+rules are the constants in `content-rules.mjs` (`SKYRIMNET_RULES`).
+
+| Key | Value | Meaning |
+|---|---|---|
+| `id` | 1 to 32 lowercase letters or digits | The hub's id |
+| `name` | text | The mod's name in messages |
+| `version_key` | text | The key in manifests and `index.json` for the lowest mod version a plugin needs |
+| `reserved_author` | lowercase letters, digits, `_`, `-` | This author, and every author that starts with it and a `-`, is for official content |
+| `stats_url` | https address | Where the index build gets download counts and endorsements |
+| `roots` | list | One entry per content folder |
+
+An entry of `roots`:
+
+| Key | Value | Meaning |
+|---|---|---|
+| `segment` | text, required | The folder's name |
+| `category` | text, required | The key in the index's `contents` its files count toward |
+| `extension` | text, required | The extension, with its dot |
+| `flat` | true or false (default) | Files sit directly in the folder, with no subfolder |
+| `path_pattern` | regular expression | The whole path of a file must match it (`BAD_LOCATION`) |
+| `path_help` | text, required with `path_pattern` | The sentence an author reads when a file is in the wrong place |
+| `schema` | file name in `schemas/` | Every file of the folder is checked with it: 32 KB at most, read as JSON when the extension is `.json`, else as YAML |
+
+- Every key of the first table is required, and an unknown key is refused.
+- `prompts/`, `triggers/` and `knowledge/` have checks of their own here. Any
+  other folder needs a `schema`, because nothing else would check its files.
+- `triggers/` may have a `schema` too; it runs beside the check of the name.
+  `prompts/` and `knowledge/` cannot have one: knowledge packs always go through
+  the hub's `knowledge-pack.schema.json`.
+- The hub's repo needs `manifest.schema.json` and `knowledge-pack.schema.json`
+  in `schemas/`, whatever its folders are.
+- A bad `hub.json` stops both scripts. The validator writes no result, so no
+  submission is closed for it, and the index stays as it was.
+
+A hub tests its own settings with this repo's harness. `HUB_DIR` is the path of
+that hub's checkout:
+
+```bash
+HUB_DIR=/path/to/that/hub node --test tests/repo-tree.test.mjs
+```
+
+A change to these scripts must not depend on any one hub. The made-up hub in
+`tests/fixtures/second-hub/` is what this repo's tests check it with.
 
 ## In CI
 
