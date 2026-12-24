@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T22:18:48.679Z",
-  "stats_as_of": "2026-12-24T22:18:48.603Z",
+  "generated_at": "2026-12-24T23:19:00.236Z",
+  "stats_as_of": "2026-12-24T23:19:00.157Z",
   "plugins": [
     {
       "id": "plugins/tetherball88/ostimnet",
@@ -162,7 +162,7 @@
         "height": 1152
       },
       "stats": {
-        "downloads": 968,
+        "downloads": 969,
         "endorsements": 13
       }
     },
@@ -2307,7 +2307,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 2147,
+        "downloads": 2148,
         "endorsements": 59
       }
     },
@@ -3020,7 +3020,7 @@
         "height": 768
       },
       "stats": {
-        "downloads": 379,
+        "downloads": 380,
         "endorsements": 2
       }
     },
@@ -3090,7 +3090,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 652,
+        "downloads": 655,
         "endorsements": 5
       }
     },
@@ -4548,7 +4548,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 466,
+        "downloads": 467,
         "endorsements": 2
       }
     },
@@ -5319,7 +5319,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 80,
+        "downloads": 81,
         "endorsements": 0
       }
     },
@@ -6186,7 +6186,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 701,
+        "downloads": 702,
         "endorsements": 0
       }
     },
@@ -7943,7 +7943,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4255,
+        "downloads": 4256,
         "endorsements": 0
       }
     },
@@ -8438,7 +8438,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1282,
+        "downloads": 1283,
         "endorsements": 1
       }
     },
