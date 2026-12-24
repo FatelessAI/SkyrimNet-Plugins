@@ -21,6 +21,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://github.com/urtubesrclogged/BattleSummaries/releases/latest",
-  "version": "1.7.1",
-  "changelog": "## 1.7.1\n\n**Bug Fixes**\n- Battle Stats now has its own icon in Magelight UI's mod list.\n- The Battle Stats Allies tab no longer lists weapons, spells and stealth, which are only recorded for your party."
+  "version": "1.7.2",
+  "changelog": "## 1.7.2\n\n**Compatibility**\n- Updated the prompt to be ready for SkyrimNet 1.5.0 (thanks to Min)."
 }
