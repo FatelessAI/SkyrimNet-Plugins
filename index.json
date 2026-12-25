@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T14:52:29.522Z",
-  "stats_as_of": "2026-12-25T14:52:29.433Z",
+  "generated_at": "2026-12-25T15:18:51.849Z",
+  "stats_as_of": "2026-12-25T15:18:51.802Z",
   "plugins": [
     {
       "id": "plugins/tetherball88/ostimnet",
@@ -3090,7 +3090,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 694,
+        "downloads": 695,
         "endorsements": 5
       }
     },
@@ -3544,8 +3544,8 @@
         "height": 720
       },
       "stats": {
-        "downloads": 533,
-        "endorsements": 3
+        "downloads": 534,
+        "endorsements": 4
       }
     },
     {
@@ -8438,7 +8438,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1294,
+        "downloads": 1295,
         "endorsements": 1
       }
     },
@@ -9383,7 +9383,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 34,
+        "downloads": 35,
         "endorsements": 0
       }
     },
@@ -9428,7 +9428,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4161,
+        "downloads": 4162,
         "endorsements": 4
       }
     },
@@ -11108,7 +11108,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 47,
+        "downloads": 48,
         "endorsements": 0
       }
     },
@@ -11153,7 +11153,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1389,
+        "downloads": 1390,
         "endorsements": 0
       }
     },
@@ -11873,7 +11873,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2004,
+        "downloads": 2005,
         "endorsements": 0
       }
     },
@@ -11918,7 +11918,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1471,
+        "downloads": 1472,
         "endorsements": 0
       }
     },
@@ -12278,7 +12278,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 49,
+        "downloads": 50,
         "endorsements": 0
       }
     },
@@ -13853,7 +13853,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 31,
+        "downloads": 32,
         "endorsements": 0
       }
     },
