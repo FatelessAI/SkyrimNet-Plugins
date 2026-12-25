@@ -1,0 +1,19 @@
+{
+  "id": "harbornet",
+  "name": "HarborNet",
+  "version_key": "min_harbornet_version",
+  "reserved_author": "harbor",
+  "stats_url": "https://hub.example.invalid/harbornet/stats",
+  "roots": [
+    {
+      "segment": "prompts",
+      "category": "prompts",
+      "extension": ".prompt",
+      "path_pattern": "^prompts/(pieces/[0-9][^/]*|(?!pieces/).+)$",
+      "path_help": "A prompt piece goes in prompts/pieces/ and its name starts with a number, as 0500_name.prompt."
+    },
+    { "segment": "triggers", "category": "triggers", "extension": ".yaml", "flat": true, "schema": "trigger.schema.json" },
+    { "segment": "knowledge", "category": "knowledge", "extension": ".sknpack", "flat": true },
+    { "segment": "gadgets", "category": "gadgets", "extension": ".json", "flat": true, "schema": "gadgets.schema.json" }
+  ]
+}

@@ -102,6 +102,8 @@ Submissions go through one of two flows depending on what they contain:
 - **Any actions included** — reviewed manually by a SkyrimNet developer or trusted community member. Manual review can take up to a week. This is not a trust issue — Papyrus has no access control, and verifying an action is safe against save corruption requires human judgment.
 - **Listings** — a new listing, or an update that changes its `external_url`, is reviewed manually: the reviewer checks where the link goes, which the agent cannot. An update that keeps the same link (title, tagline, description, tags, changelog, version, cover image) is reviewed automatically like any bundle without actions.
 
+Hubs for other games run the same scripts, each with its own `hub.json`. This hub has none: its rules are the scripts' defaults. The keys are in [TESTING.md](TESTING.md).
+
 ### Bans (maintainers)
 
 `bans.json` on `main` is the one ban list. Two checks read it: the fateless

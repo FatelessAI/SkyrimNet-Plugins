@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 
-import { CATEGORY_BY_ROOT, CONTENT_ROOTS } from "./lib/content-rules.mjs";
+import { loadHubRules } from "./lib/hub-settings.mjs";
 import { checkImage, isImageName } from "./lib/image-rules.mjs";
 
 const REPO_ROOT = process.cwd();
@@ -14,6 +14,16 @@ const PLUGINS_DIR = path.join(REPO_ROOT, "plugins");
 const INDEX_PATH = path.join(REPO_ROOT, "index.json");
 const HIDDEN_PATH = path.join(REPO_ROOT, "hidden.json");
 const CURATED_PATH = path.join(REPO_ROOT, "curated.json");
+
+// This hub's folders, version key and stats address: its hub.json, or SkyrimNet's without one. A bad hub.json
+// stops here, before anything is written, so the index on disk stays as it was.
+let rules;
+try {
+  rules = loadHubRules(REPO_ROOT);
+} catch (e) {
+  console.error(e.message);
+  process.exit(1);
+}
 
 // Index format version. Bumped to 2 for the content-store format (plugin_id,
 // history, min_skyrimnet_version). NOT bumped when the knowledge content root
@@ -39,8 +49,7 @@ const CHANGELOG_MAX_LENGTH = 2000;
 // fetch entirely (offline runs, tests that exercise the fallback). The
 // timeout is generous for a CDN read and short enough that a wedged upstream
 // cannot eat the workflow's 10-minute budget.
-const STATS_URL_DEFAULT = "https://fateless.ai/v1/hub/stats";
-const STATS_URL = process.env.SKYRIMNET_HUB_STATS_URL || STATS_URL_DEFAULT;
+const STATS_URL = process.env.SKYRIMNET_HUB_STATS_URL || rules.statsUrl;
 const STATS_DISABLED = STATS_URL.trim().toLowerCase() === "none";
 const STATS_TIMEOUT_MS = 15_000;
 
@@ -157,7 +166,7 @@ async function fetchStats() {
   let res;
   try {
     res = await fetch(STATS_URL, {
-      headers: { accept: "application/json", "user-agent": "skyrimnet-plugins build-index" },
+      headers: { accept: "application/json", "user-agent": `${rules.id}-plugins build-index` },
       signal: AbortSignal.timeout(STATS_TIMEOUT_MS),
     });
   } catch (e) {
@@ -298,21 +307,23 @@ function countFiles(dir) {
   return count;
 }
 
-// Content file counts per category (ROOT_TABLE's `category`), plus `bios` (files under prompts/characters/,
-// excluded from `prompts`). Keys are CONTENTS_HEAD, `bios`, then the remaining categories in table order.
+// Content file counts per category (a root's `category`), plus `bios` (files under prompts/characters/, excluded
+// from `prompts`) on a hub that counts them. Keys are the hub's own of CONTENTS_HEAD, `bios`, then the remaining
+// categories in table order.
 const CONTENTS_HEAD = ["triggers", "actions", "prompts"];
 function countContents(pluginDir) {
   const promptsDir = path.join(pluginDir, "prompts");
-  const biosCount = countFiles(path.join(promptsDir, "characters"));
+  const biosCount = rules.countBios ? countFiles(path.join(promptsDir, "characters")) : 0;
   const countRoot = (root) =>
     root === "prompts" ? countFiles(promptsDir) - biosCount : countFiles(path.join(pluginDir, root));
   const contents = {};
-  for (const category of CONTENTS_HEAD) contents[category] = 0;
-  contents.bios = biosCount;
-  for (const root of CONTENT_ROOTS) {
-    const category = CATEGORY_BY_ROOT[root];
+  for (const category of CONTENTS_HEAD) {
+    if (rules.roots.some((row) => row.category === category)) contents[category] = 0;
+  }
+  if (rules.countBios) contents.bios = biosCount;
+  for (const { segment, category } of rules.roots) {
     if (category === null) continue; // mod-internal (settings/): never advertised
-    contents[category] = (contents[category] ?? 0) + countRoot(root);
+    contents[category] = (contents[category] ?? 0) + countRoot(segment);
   }
   return contents;
 }
@@ -420,8 +431,8 @@ if (!fs.existsSync(PLUGINS_DIR)) {
           })).filter(m => m.file)
         : [];
 
-      // Build index entry. min_skyrimnet_version and contents apply to bundles
-      // only. version and history apply to bundles, and to a listing that
+      // Build index entry. The lowest mod version (min_skyrimnet_version on
+      // SkyrimNet's hub) and contents apply to bundles only. version and history apply to bundles, and to a listing that
       // declares a version: display only there, but the changelog attaches to it.
       // The content-store id ('{author}.{slug}') is authoritative in the
       // manifest and validated against the path by CI; derive it only as a
@@ -448,7 +459,7 @@ if (!fs.existsSync(PLUGINS_DIR)) {
 
       if (manifest.type === 'bundle') {
         entry.version = manifest.version;
-        entry.min_skyrimnet_version = manifest.min_skyrimnet_version;
+        entry[rules.versionKey] = manifest[rules.versionKey];
         // Version history drives install / update / rollback (§5 step 1).
         entry.history = pluginHistory(relPath);
       } else if (typeof manifest.version === 'string' && manifest.version) {
