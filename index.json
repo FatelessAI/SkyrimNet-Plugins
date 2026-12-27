@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T05:18:49.159Z",
-  "stats_as_of": "2026-12-27T05:18:49.044Z",
+  "generated_at": "2026-12-27T05:57:53.031Z",
+  "stats_as_of": "2026-12-27T05:57:52.922Z",
   "plugins": [
     {
       "id": "plugins/maeyanie/rumourengine",
@@ -185,7 +185,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 2203,
+        "downloads": 2205,
         "endorsements": 60
       }
     },
@@ -456,7 +456,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1203,
+        "downloads": 1204,
         "endorsements": 18
       }
     },
@@ -760,7 +760,7 @@
         "height": 760
       },
       "stats": {
-        "downloads": 656,
+        "downloads": 657,
         "endorsements": 2
       }
     },
@@ -3163,7 +3163,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 893,
+        "downloads": 895,
         "endorsements": 5
       }
     },
@@ -4600,7 +4600,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 83,
+        "downloads": 85,
         "endorsements": 1
       }
     },
@@ -6489,7 +6489,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 361,
+        "downloads": 362,
         "endorsements": 4
       }
     },
@@ -6545,7 +6545,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 299,
+        "downloads": 300,
         "endorsements": 5
       }
     },
@@ -7956,7 +7956,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4351,
+        "downloads": 4353,
         "endorsements": 0
       }
     },
@@ -12021,7 +12021,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3884,
+        "downloads": 3885,
         "endorsements": 6
       }
     },
@@ -15846,7 +15846,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 575,
+        "downloads": 576,
         "endorsements": 0
       }
     },
@@ -16026,7 +16026,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2352,
+        "downloads": 2353,
         "endorsements": 2
       }
     },
