@@ -14,6 +14,8 @@ import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 export const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+/** The hub whose rules a run checks against: this repo, or the checkout of another hub that env HUB_DIR names. */
+export const HUB_DIR = path.resolve(process.env.HUB_DIR || REPO_ROOT);
 export const SCRIPTS_DIR = path.join(REPO_ROOT, ".github", "scripts");
 export const VALIDATE_SCRIPT = path.join(SCRIPTS_DIR, "validate.mjs");
 export const BUILD_INDEX_SCRIPT = path.join(SCRIPTS_DIR, "build-index.mjs");
@@ -47,17 +49,19 @@ export function writeFile(root, relPath, content) {
 /**
  * Build a throwaway BASE_DIR: the trusted side of a validation run.
  *
- * Carries the real schemas (validate.mjs compiles them from BASE_DIR), an
- * empty ban list, whatever plugins the test wants already "on main", and
- * optionally an index.json. Lets a test stage two plugin directories whose
- * names differ only in case — impossible inside one checkout on Windows, but
- * perfectly possible in git.
+ * Carries the hub's real schemas (validate.mjs compiles them from BASE_DIR)
+ * and its hub.json if it has one, an empty ban list, whatever plugins the test
+ * wants already "on main", and optionally an index.json. Lets a test stage two
+ * plugin directories whose names differ only in case — impossible inside one
+ * checkout on Windows, but perfectly possible in git.
  *
- * @param {object} spec { plugins: { "plugins/a/b": { manifest, files } }, index }
+ * @param {object} spec { plugins: { "plugins/a/b": { manifest, files } }, index, hubDir }
  */
-export function makeBaseDir({ plugins = {}, index = null } = {}) {
+export function makeBaseDir({ plugins = {}, index = null, hubDir = HUB_DIR } = {}) {
   const base = makeTempDir("snhub-base-");
-  fs.cpSync(path.join(REPO_ROOT, "schemas"), path.join(base, "schemas"), { recursive: true });
+  fs.cpSync(path.join(hubDir, "schemas"), path.join(base, "schemas"), { recursive: true });
+  const settings = path.join(hubDir, "hub.json");
+  if (fs.existsSync(settings)) fs.copyFileSync(settings, path.join(base, "hub.json"));
   fs.writeFileSync(path.join(base, "bans.json"), JSON.stringify({ schema_version: 1, bans: [] }, null, 2));
   for (const [dir, spec] of Object.entries(plugins)) {
     writePlugin(base, dir, spec);
@@ -96,7 +100,7 @@ export function writePlugin(root, pluginDir, { manifest, files = {} }) {
  * @returns {{ status: number, result: object, stdout: string, stderr: string }}
  */
 export function runValidate({
-  baseDir = REPO_ROOT,
+  baseDir = HUB_DIR,
   prDir,
   changed = [],
   removed = [],

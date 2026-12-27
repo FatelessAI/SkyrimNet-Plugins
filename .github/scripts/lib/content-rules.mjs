@@ -24,6 +24,8 @@ export const CODES = {
   EMPTY_STEM: "EMPTY_STEM",
   RESERVED_DYNAMIC: "RESERVED_DYNAMIC",
   PATH_COLLISION: "PATH_COLLISION",
+  // A root's own path pattern. Only a hub with a hub.json has one, so the C++ port has no such code.
+  BAD_LOCATION: "BAD_LOCATION",
   // manifest identity rules
   ID_MISSING: "ID_MISSING",
   ID_FORMAT: "ID_FORMAT",
@@ -58,7 +60,9 @@ export const TUNABLES_ROOT_MIN_ENGINE = "0.26.0";
 // One row per content root; pairs with the engine's table in ContentPaths.cpp. `minEngine` is null
 // (ungated), RESERVED_MIN_ENGINE, or the oldest release that reads the root. `category` is the index's
 // `contents` key the root's files count toward, or null for a mod-internal root that is never advertised.
-// Record rules: record-rules.mjs.
+// Record rules: record-rules.mjs. Optional: `flat` (files sit directly under the root), `pathPattern` (a RegExp the
+// whole path must match), `pathHelp` (the sentence an author reads when either refuses a file), `schema` (a file name
+// under the hub's schemas/ every file of the root is checked with).
 export const ROOT_TABLE = Object.freeze([
   { segment: "prompts", category: "prompts", extension: ".prompt", minEngine: null },
   { segment: "triggers", category: "triggers", extension: ".yaml", minEngine: null }, // `name` == stem
@@ -77,7 +81,12 @@ export const ROOT_TABLE = Object.freeze([
   { segment: "settings", category: null, extension: ".yaml", minEngine: RESERVED_MIN_ENGINE },
   // Engine tunables shipped as data (carry-over audio tag lists).
   // `flat`: files only; a folder under config/ is the pre-library layout (config/triggers/), an unknown root.
-  { segment: "config", category: "config", extension: ".yaml", minEngine: TUNABLES_ROOT_MIN_ENGINE, flat: true }, // by `kind`
+  {
+    segment: "config", category: "config", extension: ".yaml", minEngine: TUNABLES_ROOT_MIN_ENGINE, flat: true, // by `kind`
+    pathHelp:
+      "config/ holds files only. A folder under it is the pre-library layout (config/triggers/, config/actions/); " +
+      "convert the pack with the legacy import assistant.",
+  },
   // Named spots inside a location (a room, a camp), matched by position in a cell or worldspace.
   { segment: "places", category: "config", extension: ".yaml", minEngine: RESERVED_MIN_ENGINE }, // `id` == stem
 ]);
@@ -102,6 +111,31 @@ export const ROOT_MIN_ENGINE = Object.fromEntries(ROOT_TABLE.map((row) => [row.s
 // containing "skyrimnet" are explicitly allowed.
 export const RESERVED_AUTHOR_EXACT = "skyrimnet";
 export const RESERVED_AUTHOR_PREFIX = "skyrimnet-";
+
+// What the scripts know about the hub they run on. SkyrimNet's rules are the constants above; another hub's come
+// from its hub.json (hub-settings.mjs). `countBios`: the index counts prompts/characters/ apart, as `bios`.
+export function makeHubRules({ id, name, versionKey, reservedAuthor, statsUrl, roots, countBios = false }) {
+  return Object.freeze({
+    id,
+    name,
+    versionKey,
+    reservedAuthor,
+    statsUrl,
+    roots,
+    countBios,
+    rowBySegment: new Map(roots.map((row) => [row.segment, row])),
+  });
+}
+
+export const SKYRIMNET_RULES = makeHubRules({
+  id: "skyrimnet",
+  name: "SkyrimNet",
+  versionKey: "min_skyrimnet_version",
+  reservedAuthor: RESERVED_AUTHOR_EXACT,
+  statsUrl: "https://fateless.ai/v1/hub/stats",
+  roots: ROOT_TABLE,
+  countBios: true,
+});
 
 // Windows reserved device names. Reserved bare AND with any extension
 // (`NUL`, `nul.prompt`, `COM1.yaml` all resolve to the device).
@@ -200,9 +234,9 @@ export function quoteValue(value) {
   return `the ${typeof value} ${String(value)}`;
 }
 
-export function isReservedAuthorSegment(segment) {
+export function isReservedAuthorSegment(segment, rules = SKYRIMNET_RULES) {
   const folded = foldCase(segment ?? "");
-  return folded === RESERVED_AUTHOR_EXACT || folded.startsWith(RESERVED_AUTHOR_PREFIX);
+  return folded === rules.reservedAuthor || folded.startsWith(`${rules.reservedAuthor}-`);
 }
 
 function ok() {
@@ -216,8 +250,8 @@ function reject(code, message) {
 // ----- Path rules (§5 step 3) ---------------------------------------------
 
 // One plugin-relative content path (root-prefixed, `/` separators, extension included) to
-// { ok } or { ok: false, code, message }. Rule order is part of the contract with the C++ port.
-export function checkContentPath(rawPath) {
+// { ok } or { ok: false, code, message }. Rule order is part of the contract with the C++ port. `rules` is the hub's.
+export function checkContentPath(rawPath, rules = SKYRIMNET_RULES) {
   const p = typeof rawPath === "string" ? rawPath : "";
 
   if (p.length === 0) {
@@ -300,25 +334,25 @@ export function checkContentPath(rawPath) {
   }
 
   const root = segments[0];
-  if (!CONTENT_ROOTS.includes(root)) {
+  const row = rules.rowBySegment.get(root);
+  if (row === undefined) {
     return reject(
       CODES.UNKNOWN_ROOT,
-      `'${root}' is not a content root. Files must live under ${CONTENT_ROOTS.map((r) => `${r}/`).join(", ")}.`,
+      `'${root}' is not a content root. Files must live under ${rules.roots.map((r) => `${r.segment}/`).join(", ")}.`,
     );
   }
   if (segments.length < 2) {
     return reject(CODES.NO_FILE_IN_ROOT, "Path names a content root but no file inside it.");
   }
-  if (FLAT_ROOTS.has(root) && segments.length > 2) {
+  if (row.flat && segments.length > 2) {
     return reject(
       CODES.UNKNOWN_ROOT,
-      `'${root}/${segments[1]}/' is not a content root: ${root}/ holds files only. A folder under it is the ` +
-        "pre-library layout (config/triggers/, config/actions/); convert the pack with the legacy import assistant.",
+      `'${root}/${segments[1]}/' is not a content root: ${row.pathHelp ?? `files go directly under ${root}/.`}`,
     );
   }
 
   const filename = segments[segments.length - 1];
-  const ext = EXTENSION_BY_ROOT[root];
+  const ext = row.extension;
   if (!filename.endsWith(ext)) {
     return reject(
       CODES.BAD_EXTENSION,
@@ -344,6 +378,10 @@ export function checkContentPath(rawPath) {
         "'characters/dynamic/' is reserved for engine-generated per-save character bios.",
       );
     }
+  }
+
+  if (row.pathPattern && !row.pathPattern.test(p)) {
+    return reject(CODES.BAD_LOCATION, `'${p}' is not where a file of ${root}/ goes. ${row.pathHelp}`);
   }
 
   return ok();
@@ -415,8 +453,8 @@ export function checkRootMinEngine(root, minVersion, minEngineByRoot = ROOT_MIN_
 // ----- Manifest identity (§2, §4) -----------------------------------------
 
 // A manifest's identity fields against its `plugins/{pathAuthor}/{pathSlug}` directory:
-// { ok, issues: [{ code, message }] }, every issue at once.
-export function checkManifestIdentity({ manifest, pathAuthor, pathSlug }) {
+// { ok, issues: [{ code, message }] }, every issue at once. `rules` is the hub's.
+export function checkManifestIdentity({ manifest, pathAuthor, pathSlug, rules = SKYRIMNET_RULES }) {
   const issues = [];
   const push = (code, message) => issues.push({ code, message });
 
@@ -444,16 +482,16 @@ export function checkManifestIdentity({ manifest, pathAuthor, pathSlug }) {
 
   // --- reserved author namespace (§2) — author segment only. Checked against
   // every author-bearing surface so a mismatch can't smuggle one through.
-  // Slugs and titles containing "skyrimnet" are explicitly allowed.
+  // Slugs and titles containing the reserved name are explicitly allowed.
   const reservedHits = [idAuthor, pathAuthor, m.author].filter(
-    (a) => typeof a === "string" && a.length > 0 && isReservedAuthorSegment(a),
+    (a) => typeof a === "string" && a.length > 0 && isReservedAuthorSegment(a, rules),
   );
   if (reservedHits.length > 0) {
     push(
       CODES.RESERVED_AUTHOR,
-      `Author '${reservedHits[0]}' is reserved: the author segment 'skyrimnet' and the ` +
-        `'skyrimnet-' prefix are for official SkyrimNet content only. Plugin slugs and ` +
-        `titles may freely contain "skyrimnet".`,
+      `Author '${reservedHits[0]}' is reserved: the author segment '${rules.reservedAuthor}' and the ` +
+        `'${rules.reservedAuthor}-' prefix are for official ${rules.name} content only. Plugin slugs and ` +
+        `titles may freely contain "${rules.reservedAuthor}".`,
     );
   }
 
@@ -489,22 +527,19 @@ export function checkManifestIdentity({ manifest, pathAuthor, pathSlug }) {
     );
   }
 
-  // --- min_skyrimnet_version (bundles only, strict semver) ---
+  // --- the lowest mod version (`min_skyrimnet_version` on SkyrimNet's hub; bundles only, strict semver) ---
   if (isBundle) {
-    if (
-      m.min_skyrimnet_version === undefined ||
-      m.min_skyrimnet_version === null ||
-      m.min_skyrimnet_version === ""
-    ) {
+    const minVersion = m[rules.versionKey];
+    if (minVersion === undefined || minVersion === null || minVersion === "") {
       push(
         CODES.MIN_VERSION_MISSING,
-        "manifest.min_skyrimnet_version is required for bundles. The dashboard stamps it " +
-          "automatically with the running SkyrimNet version at publish time.",
+        `manifest.${rules.versionKey} is required for bundles. The dashboard stamps it ` +
+          `automatically with the running ${rules.name} version at publish time.`,
       );
-    } else if (!isStrictSemver(m.min_skyrimnet_version)) {
+    } else if (!isStrictSemver(minVersion)) {
       push(
         CODES.MIN_VERSION_NOT_SEMVER,
-        `manifest.min_skyrimnet_version '${m.min_skyrimnet_version}' is not strict semver ` +
+        `manifest.${rules.versionKey} '${minVersion}' is not strict semver ` +
           `(MAJOR.MINOR.PATCH). The install-time compatibility gate compares it numerically.`,
       );
     }

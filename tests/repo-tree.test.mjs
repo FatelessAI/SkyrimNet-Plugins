@@ -1,4 +1,4 @@
-// The repo's own plugins/ tree must satisfy the rules CI enforces.
+// The hub's own plugins/ tree must satisfy the rules CI enforces. The hub is this repo, or the one HUB_DIR names.
 //
 // Every plugin currently on the branch is replayed through validate.mjs as if
 // it were being submitted today (base = this checkout, PR = this checkout).
@@ -10,10 +10,12 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 
-import { REPO_ROOT, errorMessages, runValidate } from "./helpers/harness.mjs";
+import { HUB_DIR, REPO_ROOT, errorMessages, runValidate } from "./helpers/harness.mjs";
 import { checkContentPath, findPathCollisions } from "../.github/scripts/lib/content-rules.mjs";
+import { loadHubRules } from "../.github/scripts/lib/hub-settings.mjs";
 
-const PLUGINS_DIR = path.join(REPO_ROOT, "plugins");
+const PLUGINS_DIR = path.join(HUB_DIR, "plugins");
+const rules = loadHubRules(HUB_DIR);
 
 function listPlugins() {
   const out = [];
@@ -28,7 +30,7 @@ function listPlugins() {
 }
 
 function listFiles(pluginRoot) {
-  const abs = path.join(REPO_ROOT, pluginRoot);
+  const abs = path.join(HUB_DIR, pluginRoot);
   const out = [];
   const stack = [abs];
   while (stack.length > 0) {
@@ -36,7 +38,7 @@ function listFiles(pluginRoot) {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
       const full = path.join(dir, entry.name);
       if (entry.isDirectory()) stack.push(full);
-      else if (entry.isFile()) out.push(path.relative(REPO_ROOT, full).split(path.sep).join("/"));
+      else if (entry.isFile()) out.push(path.relative(HUB_DIR, full).split(path.sep).join("/"));
     }
   }
   return out;
@@ -44,7 +46,9 @@ function listFiles(pluginRoot) {
 
 const plugins = listPlugins();
 
-test("the repo has at least one plugin to validate", () => {
+const otherHub = HUB_DIR === REPO_ROOT ? false : "another hub may have no plugins yet";
+
+test("the repo has at least one plugin to validate", { skip: otherHub }, () => {
   assert.ok(plugins.length > 0);
 });
 
@@ -52,7 +56,7 @@ test("every plugin in the repo passes validation", async (t) => {
   for (const pluginRoot of plugins) {
     await t.test(pluginRoot, () => {
       const changed = listFiles(pluginRoot);
-      const res = runValidate({ baseDir: REPO_ROOT, prDir: REPO_ROOT, changed });
+      const res = runValidate({ baseDir: HUB_DIR, prDir: HUB_DIR, changed });
       assert.equal(res.result.success, true, `${pluginRoot} failed validation:\n${errorMessages(res.result)}`);
       assert.equal(res.result.plugin_root, pluginRoot);
       assert.deepEqual(res.result.warnings, []);
@@ -62,7 +66,7 @@ test("every plugin in the repo passes validation", async (t) => {
 
 function declaredImage(pluginRoot) {
   try {
-    const manifest = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, pluginRoot, "manifest.json"), "utf8"));
+    const manifest = JSON.parse(fs.readFileSync(path.join(HUB_DIR, pluginRoot, "manifest.json"), "utf8"));
     return typeof manifest.image === "string" ? manifest.image : null;
   } catch {
     return null;
@@ -77,7 +81,7 @@ test("every content path in the repo satisfies the path rules", () => {
       .map((f) => f.slice(pluginRoot.length + 1))
       .filter((f) => f !== "manifest.json" && f !== image);
     for (const rel of contentPaths) {
-      const res = checkContentPath(rel);
+      const res = checkContentPath(rel, rules);
       assert.equal(res.ok, true, `${pluginRoot}/${rel}: ${res.code} ${res.message}`);
     }
     assert.deepEqual(findPathCollisions(contentPaths), [], `${pluginRoot} has case-folded path collisions`);

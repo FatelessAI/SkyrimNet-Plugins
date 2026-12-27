@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hub.example.invalid/harbornet/trigger.schema.json",
+  "title": "HarborNet trigger",
+  "type": "object",
+  "required": ["name", "event", "text"],
+  "additionalProperties": false,
+  "properties": {
+    "name": { "type": "string" },
+    "event": { "type": "string", "minLength": 1 },
+    "text": { "type": "string", "minLength": 1 }
+  }
+}
