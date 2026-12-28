@@ -1,0 +1,15 @@
+name: prostitutioncontext
+description: "A client has approached the player. This keeps things transactional. "
+eventCriteria:
+  eventType: notification
+  schemaConditions:
+    - fieldPath: message
+      operator: equals
+      value: Client reached you. Negotiating...
+      caseSensitive: false
+audience: originator
+response:
+  type: direct_narration
+  content: You have approached a prostitute and begun negotiating how much gold for what service. The mood is transactional, not romantic.
+enabled: true
+cooldownSeconds: 30

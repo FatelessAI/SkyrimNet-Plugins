@@ -1,0 +1,14 @@
+name: prostitutionsettled
+description: "Agreeing to terms. "
+eventCriteria:
+  eventType: notification
+  schemaConditions:
+    - fieldPath: message
+      operator: equals
+      value: "Let's settle here. "
+audience: player
+response:
+  type: direct_narration
+  content: "Both the client and you know that what what you are about to do carries no emotional weight. They are paying you for sex, and you are providing it with no emotional attachments. "
+enabled: true
+cooldownSeconds: 30
