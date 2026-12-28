@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T01:01:00.308Z",
-  "stats_as_of": "2026-12-28T01:01:00.187Z",
+  "generated_at": "2026-12-28T01:18:50.302Z",
+  "stats_as_of": "2026-12-28T01:14:19.886Z",
   "plugins": [
     {
       "id": "plugins/thursdaywoe/dibella-s-wearable-lantern-context",
@@ -520,7 +520,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 2232,
+        "downloads": 2233,
         "endorsements": 60
       }
     },
@@ -1142,7 +1142,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 26,
+        "downloads": 27,
         "endorsements": 0
       }
     },
@@ -1249,7 +1249,7 @@
         "height": 928
       },
       "stats": {
-        "downloads": 293,
+        "downloads": 294,
         "endorsements": 3
       }
     },
@@ -1388,7 +1388,7 @@
         "height": 864
       },
       "stats": {
-        "downloads": 819,
+        "downloads": 820,
         "endorsements": 12
       }
     },
@@ -1492,7 +1492,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 248,
+        "downloads": 249,
         "endorsements": 1
       }
     },
@@ -2346,7 +2346,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 100,
+        "downloads": 101,
         "endorsements": 1
       }
     },
@@ -3226,7 +3226,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 985,
+        "downloads": 987,
         "endorsements": 5
       }
     },
@@ -5395,7 +5395,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 85,
+        "downloads": 86,
         "endorsements": 0
       }
     },
@@ -7220,7 +7220,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1920,
+        "downloads": 1921,
         "endorsements": 1
       }
     },
@@ -8019,7 +8019,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4384,
+        "downloads": 4385,
         "endorsements": 0
       }
     },
@@ -8964,7 +8964,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 61,
+        "downloads": 62,
         "endorsements": 0
       }
     },
@@ -11049,7 +11049,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 77,
+        "downloads": 78,
         "endorsements": 0
       }
     },
@@ -12084,7 +12084,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3916,
+        "downloads": 3917,
         "endorsements": 6
       }
     },
@@ -12624,7 +12624,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 121,
+        "downloads": 122,
         "endorsements": 0
       }
     },
