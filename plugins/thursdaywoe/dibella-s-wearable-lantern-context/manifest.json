@@ -1,0 +1,29 @@
+{
+  "id": "thursdaywoe.dibella-s-wearable-lantern-context",
+  "type": "bundle",
+  "title": "Dibella's Wearable Lantern Context",
+  "tagline": "Contextualizes prostitution so clients don't fall in love.",
+  "description": "Quick and functional addition of two triggers that fire in response to notifications from the Dibella's Wearable Lantern mod.",
+  "author": "thursdaywoe",
+  "tags": [
+    "prostitution",
+    "relationships"
+  ],
+  "nsfw": true,
+  "icon": "package",
+  "mods": [
+    {
+      "name": "DibellasLanternWearable.esp",
+      "file": "dibellaslanternwearable.esp",
+      "required": true
+    },
+    {
+      "name": "DibellasLantern.esp",
+      "file": "dibellaslantern.esp",
+      "required": true
+    }
+  ],
+  "version": "1.0.0",
+  "changelog": "Initial release. Tested on a new game with clients of varying social class with reasonable reactions from all parties involved. Tested with ostimnet, whose 'carrying all that came before' prompt successfully takes into account the transactional nature of prostitution.",
+  "min_skyrimnet_version": "1.4.2"
+}
