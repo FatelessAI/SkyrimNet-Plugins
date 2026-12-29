@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T00:54:29.172Z",
-  "stats_as_of": "2026-12-29T00:54:29.042Z",
+  "generated_at": "2026-12-29T01:19:00.066Z",
+  "stats_as_of": "2026-12-29T01:19:00.017Z",
   "plugins": [
     {
       "id": "plugins/zol/pandorumllm",
@@ -545,7 +545,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 302,
+        "downloads": 304,
         "endorsements": 3
       }
     },
@@ -665,7 +665,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 2258,
+        "downloads": 2259,
         "endorsements": 60
       }
     },
@@ -3238,7 +3238,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1107,
+        "downloads": 1108,
         "endorsements": 5
       }
     },
@@ -5132,7 +5132,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 829,
+        "downloads": 830,
         "endorsements": 9
       }
     },
@@ -7806,7 +7806,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 7166,
+        "downloads": 7167,
         "endorsements": 7
       }
     },
@@ -8031,7 +8031,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4432,
+        "downloads": 4433,
         "endorsements": 0
       }
     },
@@ -12096,7 +12096,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3961,
+        "downloads": 3962,
         "endorsements": 6
       }
     },
@@ -13221,7 +13221,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5039,
+        "downloads": 5040,
         "endorsements": 2
       }
     },
