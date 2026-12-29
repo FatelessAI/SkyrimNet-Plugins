@@ -26,6 +26,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/169603",
-  "version": "2.12.1",
-  "changelog": "## v2.12.1\n\n### Fixed\n\n- **Skyrim SE 1.7.99 / 1.7.104 Startup Crash** — Rebuilt `OStimNet.dll` against `FatelessAI/CommonLibVR` `upstream/ng` (`c7e88a3ee`) to restore the Skyrim 1.7.99+ `+0x8` `PlayerCharacter` event-source offset fix (`AsBGSActorCellEventSource()` resolving `+0x2E0` instead of `+0x2D8`) that was inadvertently dropped in `v2.12.0`, added build-time guards to prevent linking a CommonLib checkout missing that fix, and switched `highActorHandles` loops to `const auto&` so they always use the safe `const` `BSPointerHandle::get()` overload on VR."
+  "version": "2.12.2",
+  "changelog": "**OStimNet v2.12.2** is out!\n\n**Changed**\n- **Per-Actor Willingness Stance & Mid-Thread Refresh:** Preserves each NPC's consent stance (`neutral` vs. `enthusiastic`) from consent evaluations so hesitant/reluctant participants get grounded, neutral scene framing and voice guidance instead of forced enthusiasm, and periodically re-evaluates stance mid-scene from ongoing dialogue and thoughts so NPCs can naturally warm up or cool down during consensual sex/dance scenes.\n- **Consent Evaluation Cleanup:** Scopes recent events in consent checks to participating actors and clears pending willingness data if a confirmation modal is declined or aborted.\n\n**Fixed**\n- **Same-ID Thread Continuations:** Fixed a thread-registry race where new claims on a reused `threadID` could wipe ended predecessor state during continuations.\n- **Scene Prompt Fix:** Removed undefined `intent` fallback checks in `0201_ostim_scenes.prompt`."
 }
