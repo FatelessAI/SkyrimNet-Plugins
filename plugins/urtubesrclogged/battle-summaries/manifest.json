@@ -21,6 +21,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://github.com/urtubesrclogged/BattleSummaries/releases/latest",
-  "version": "1.7.2",
-  "changelog": "## 1.7.2\n\n**Compatibility**\n- Updated the prompt to be ready for SkyrimNet 1.5.0 (thanks to Min)."
+  "version": "1.8.0",
+  "changelog": "## 1.8.0\n\n**Improvements**\n- Delete battle: remove a battle from the Battle Stats page, and NPCs stop getting its summary (thanks to BlackAures for the idea). They may still remember what they saw or already talked about.\n- Battles are remembered by how strong the enemies were, not how many. This will make memorable battles more likely to be remembered rather than a group of low-level enemies.\n\n**Bug Fixes**\n- Loading an older save no longer keeps battles that haven't happened yet.\n- NPCs no longer talk about a finished fight as if it's still going (needs a recent SkyrimNet).\n- A fire still burning on a dead enemy no longer steals the kill."
 }
