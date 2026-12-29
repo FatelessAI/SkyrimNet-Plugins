@@ -1,8 +1,88 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T00:18:46.570Z",
-  "stats_as_of": "2026-12-29T00:18:46.446Z",
+  "generated_at": "2026-12-29T00:54:29.172Z",
+  "stats_as_of": "2026-12-29T00:54:29.042Z",
   "plugins": [
+    {
+      "id": "plugins/zol/pandorumllm",
+      "plugin_id": "zol.pandorumllm",
+      "type": "listing",
+      "title": "PandorumLLM",
+      "tagline": "**A versatile browser control panel and proxy tailored for SkyrimNet to run local models via llama.cpp across multiple PCs and Servers in any configuration with a simple click! **",
+      "author": "zol",
+      "tags": [
+        "External plugin",
+        "local servers (LLM",
+        "Decision(JEV))",
+        "TTS",
+        "Song Generator",
+        "Sample and Song Vault",
+        "SkyrimNet provider management",
+        "Server Cards with automatic template generator",
+        "highly customised terminals",
+        "visible thinking and JEV process"
+      ],
+      "nsfw": false,
+      "icon": "ai",
+      "mods": [],
+      "first_published": "2026-10-06T03:52:22Z",
+      "last_updated": "2026-12-29T00:53:47Z",
+      "version": "4.0.0",
+      "history": [
+        {
+          "version": "4.0.0",
+          "commit": "0fdd84d7de905c838397deb37051ecdf34bd6f84",
+          "date": "2026-12-29T00:53:47Z",
+          "changelog": "### Live View, On Their Mind, cleaner voices, and SkyrimNet 1.5.0's new actions.\n\n**Update in place.** Use the panel's own Update: settings, server cards and providers stay as they are, and each card's launcher is written again from the card.\n\n**Fixed:** with v3.99 Beta, llama.cpp's own web page stayed blank when opened from another PC. It works again. If you reach the PC by a domain name (Tailscale's, for example), add that address under **Web pages allowed** on the server's card.\n\n### New\n- **Live View** (Proxy): every request, thought, spoken line and server event as a box, over a timeline of your servers. On Remote Access too.\n- **On Their Mind** (off by default): characters bring up what is going on with them, and remind you of what you asked them to. **Scene Reactions** now keep to special moments.\n- **Component Placement**: see where each part of a model sits, and move it to a card or RAM.\n- **Live Network** on one grid, with every audio model as a box you can drag onto a card or the CPU.\n- **SkyrimNet 1.5.0** and its Actions v2 (tested with rc1).\n- **Read plugins** finds the SkyrimNet plugins in your MO2 profile and adds their providers with a click.\n- **Oculory** has its own provider. *Requires MO2 mod*: [Oculory](https://github.com/Pt0l3my/Oculory)\n- **Basalt 0.11.0**: a card tells you whether a pack fits before its first start.\n\n### Audio\n- **Voice Cleaner** for spoken lines, **Sample Cleaner** for voice samples, **Voice Viewer** and **Pause Speed**.\n- Each character speaks with the sample SkyrimNet asks for, also after you change it.\n- **Forward audio playback to Remote Access**: the panel's sounds play on the other PC.\n- Lip sync uses less RAM, and Higgs lines arrive half a second sooner with audio.cpp v0.9.9.\n\n### Also\n- The panel runs from any folder, with spaces, brackets, `&` or `!` in its name.\n- **Security**: a website can no longer load the panel inside its own page."
+        },
+        {
+          "version": "3.9.9",
+          "commit": "08306bc80aad3bb393ebc7b7e8799284ec2257c9",
+          "date": "2026-12-21T13:42:38Z",
+          "changelog": "# [v3.99 Beta](<https://github.com/Pt0l3my/PandorumLLM/releases/tag/v3.99-beta>)\n\n### Basalt as a second LLM engine, your own quants, BFA lip sync, and and mane more!\n\n**Install into a new folder.** Use v3.97 Beta's own Update: v3.99 lands beside it and brings your settings over. Before the panel opens, the start-up screen installs what's missing - PowerShell 7, the llama.cpp build your GPUs need - at every start.\n\n### New Features\n- **Basalt** for NVIDIA RTX 50/40/30 cards, chosen per server card, installed with its own Python and CUDA 13 runtime.\n- **Hub › Converter**: build your own GGUF quants (tensor map, HB16, imatrix, size target, quality check) and Basalt packs.\n- **The verifier** matches every engine, Python and tool file by file against its published release at each start, install and launch.\n- **Lip sync for Better Facial Animations**: BFA's Audio2Face-3D models run on this PC for the BFA Remote Bridge plugin on the game PC. Import your BFA download once on Audio › Lip Sync. *Requires MO2 mod*: [BFA-Remote-Bridge](<https://github.com/Pt0l3my/BFA-Remote-Bridge>)\n- **Repeat Watch** flags NPC lines that repeat or reword their speaker's earlier lines, with the request each came from. *Requires MO2 mod*: [Fresh-Lines](<https://github.com/Pt0l3my/Fresh-Lines>)\n- **Scene Reactions** (off by default): a model reads each scene, and the character about to speak is told what they could hardly overlook, so their first words can show it. \n- **Providers.yaml** as MO2 drop-in mod, **Performance Test** and memory projected on server cards before server launch.\n\n### Audio\n- **New TTS**: XTTS v2, Ming 3.0, Kitten TTS 2, CosyVoice3, MOSS-TTS-Nano, Drama 3, VoxMel, Reverb-TTS, LongCat-AudioDiT2, MakoraTTS; **YuE2** songs; the **TTS Optimizer**, Audio Speed and a Skyrim **Dictionary**.\n\n### Also\n- **Vision Terminal**; logs per session, packed; a **session viewer** with your names and addresses removed.\n- **ROCm and SYCL** for AMD and Intel cards; Python 3.10+ required."
+        },
+        {
+          "version": "3.9.7",
+          "commit": "96641a12b0ec04999215e0c3f73ef860c56fbfe7",
+          "date": "2026-10-17T02:03:37Z",
+          "changelog": "### AMD and Intel GPUs are supported through Vulkan, more TTS support through audio.cpp, and a few bug fixes.\n\n### AMD and Intel GPUs\n- **Detect GPUs finds AMD and Intel cards** beside NVIDIA's, reading Windows and the card's Vulkan driver directly. Nothing extra to install. An integrated GPU found beside a discrete card starts switched off.\n- **The backend follows the card, with nothing to choose.** NVIDIA cards run CUDA, AMD and Intel cards run Vulkan. A server, the TTS or the Song Generator moved to another card switches backend at its next start, hand-written launchers included. Server cards say which backend each one runs.\n- **Each build has its own folder** on Folder Settings and its own install field on Backend Engines. Each field shows its version, which of your cards need it, and a lock while a server is using it. Existing installs stay where they are, as the CUDA builds.\n- **audio.cpp's Vulkan and CPU builds** come in a standard or a portable version. The panel checks your CPU and downloads the one that runs on it. If a build still crashes on a missing CPU instruction, the panel offers the portable build.\n- **Features a card can't use are greyed out, with the reason**:\n  - Clock Hold on AMD and Intel cards\n  - Tensor Parallelism across mixed vendors, and on Vulkan for now\n  - KV cache types Vulkan can't run with flash attention\n- **Two Vulkan switches** for the TTS and the Song Generator: system memory fallback, and no integer dot product.\n- **Start refuses a server whose build isn't installed** and points to Backend Engines. Start fleet skips that server and starts the rest.\n- **Intel cards are best effort**: llama.cpp and audio.cpp mostly test Vulkan on AMD and NVIDIA cards.\n\n### New TTS\n\nIndexTTS-2.5, Qwen3-TTS (Base 1.7B and 0.6B), MioTTS 1.7B, VoxCPM2, DotTTS (update), BreezeTTS 2 (bugfix)"
+        },
+        {
+          "version": "3.9.6",
+          "commit": "2bba764fda34a71b6d99077d50e23629a34ec16c",
+          "date": "2026-10-13T20:01:50Z",
+          "changelog": "Update with built-in updater (next to main UI logo).\n\nPlugin support (providers): BioForge (port 1270) for [BioForge](<https://github.com/Oldcustard/BioForge>), PE-Letters (1271) for [Political Engine](<https://github.com/L-Sixteenth/Political-Engine-Releases>)'s letters, and Rel-Judge (1272) for [Relationships](<https://github.com/deadohiosky48/SkyrimNet-Relationships>)' judgement calls, next to Relationships (existing provider for latter plugin).\n\nUncensored switch: A new tag switch on Hub › LLM. Hugging Face uploaders spell it three ways, so it searches the uncensored, abliterated and abliteration tags, and a model found under any of them is tagged Uncensored. English, or no language named appear in Hub search.\n\nError handling: More specific root cause analysis and instructive error/warning.\n\nServer Cards: Micro-batch warning with one-click fix."
+        },
+        {
+          "version": "3.9.5",
+          "commit": "60724fa13e139e8c75c243d807395540c92f3a7d",
+          "date": "2026-10-13T12:52:04Z",
+          "changelog": "## [v3.95 beta](https://github.com/Pt0l3my/PandorumLLM/releases/tag/v3.95-beta)\n\n\nHub — a new main tab. Hub › LLM searches Hugging Face for models built on nine base models and checks each one's integrity before you download it. Hub › Decision Model downloads llama.cpp's decision models.\n\nTensor parallelism — a server can split its model across several GPUs, with a share per GPU and a measured memory report for each card.\n\nUp to five client PCs — each client gets its own Live Network and server pages on the host, under permissions that both PCs must grant.\n\nSettings tab — Folder Settings, Backend Engines, Permissions and Customization in one place. llama.cpp and audio.cpp now install and update from Backend Engines.\n\nEvery guide in User Guide — Main, Sampler, Decision Model, TTS and SG.\n\nJEV Diagnostics — checks every target decision against the cues SkyrimNet sent with it, and compiles a report you can hand on.\n\nServer Card auto width — Up to twice the default width."
+        },
+        {
+          "version": "3.9.1",
+          "commit": "f70a1f018182d8f9a89c27dbf3da854c728694df",
+          "date": "2026-10-06T03:52:22Z",
+          "changelog": "# [v3.91-beta](https://github.com/Pt0l3my/PandorumLLM/releases/tag/v3.91-beta)\n\n### **Audio**\n\n- **Song Generator**\n- **Unified Audio tab**\n- **Unique Song Generator UI**\n- **SkyrimNet SG support**\n- **NPC voiced songs**\n- **Song Vault**\n\n\n### **Decision models (JEV) Support**\n\n- **Native llama.cpp Decision model support**\n- **Decision provider**\n- **Decision Model labels**\n- **JEV UI**\n- **JEV Diagnostics**\n\n\n### **TTS**\n\n- **BreezeTTS 2**\n- **Official Audio.cpp repo**\n\n\n### **UI elements**\n\n- **New Launcher buttons**\n- **Revised Updater/Donwloader UI**\n- And a lot of other minor UI adjustments."
+        }
+      ],
+      "external_url": "https://github.com/Pt0l3my/PandorumLLM",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "53fd63d778da6f2d6021537f8424724c13164d72",
+        "commit": "f70a1f018182d8f9a89c27dbf3da854c728694df",
+        "width": 1280,
+        "height": 720
+      },
+      "stats": {
+        "downloads": 64,
+        "endorsements": 0
+      }
+    },
     {
       "id": "plugins/severause/phantasm",
       "plugin_id": "severause.phantasm",
@@ -64,7 +144,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 265,
+        "downloads": 266,
         "endorsements": 1
       }
     },
@@ -399,7 +479,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 946,
+        "downloads": 947,
         "endorsements": 14
       }
     },
@@ -465,7 +545,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 301,
+        "downloads": 302,
         "endorsements": 3
       }
     },
@@ -585,7 +665,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 2257,
+        "downloads": 2258,
         "endorsements": 60
       }
     },
@@ -1160,7 +1240,7 @@
         "height": 760
       },
       "stats": {
-        "downloads": 670,
+        "downloads": 673,
         "endorsements": 2
       }
     },
@@ -1567,80 +1647,6 @@
       "stats": {
         "downloads": 90,
         "endorsements": 1
-      }
-    },
-    {
-      "id": "plugins/zol/pandorumllm",
-      "plugin_id": "zol.pandorumllm",
-      "type": "listing",
-      "title": "PandorumLLM",
-      "tagline": "**A versatile browser control panel and proxy tailored for SkyrimNet to run local models via llama.cpp across multiple PCs and Servers in any configuration with a simple click! **",
-      "author": "zol",
-      "tags": [
-        "External plugin",
-        "local servers (LLM",
-        "Decision(JEV))",
-        "TTS",
-        "Song Generator",
-        "Sample and Song Vault",
-        "SkyrimNet provider management",
-        "Server Cards with automatic template generator",
-        "highly customised terminals",
-        "visible thinking and JEV process"
-      ],
-      "nsfw": false,
-      "icon": "ai",
-      "mods": [],
-      "first_published": "2026-10-06T03:52:22Z",
-      "last_updated": "2026-12-21T13:42:38Z",
-      "version": "3.9.9",
-      "history": [
-        {
-          "version": "3.9.9",
-          "commit": "08306bc80aad3bb393ebc7b7e8799284ec2257c9",
-          "date": "2026-12-21T13:42:38Z",
-          "changelog": "# [v3.99 Beta](<https://github.com/Pt0l3my/PandorumLLM/releases/tag/v3.99-beta>)\n\n### Basalt as a second LLM engine, your own quants, BFA lip sync, and and mane more!\n\n**Install into a new folder.** Use v3.97 Beta's own Update: v3.99 lands beside it and brings your settings over. Before the panel opens, the start-up screen installs what's missing - PowerShell 7, the llama.cpp build your GPUs need - at every start.\n\n### New Features\n- **Basalt** for NVIDIA RTX 50/40/30 cards, chosen per server card, installed with its own Python and CUDA 13 runtime.\n- **Hub › Converter**: build your own GGUF quants (tensor map, HB16, imatrix, size target, quality check) and Basalt packs.\n- **The verifier** matches every engine, Python and tool file by file against its published release at each start, install and launch.\n- **Lip sync for Better Facial Animations**: BFA's Audio2Face-3D models run on this PC for the BFA Remote Bridge plugin on the game PC. Import your BFA download once on Audio › Lip Sync. *Requires MO2 mod*: [BFA-Remote-Bridge](<https://github.com/Pt0l3my/BFA-Remote-Bridge>)\n- **Repeat Watch** flags NPC lines that repeat or reword their speaker's earlier lines, with the request each came from. *Requires MO2 mod*: [Fresh-Lines](<https://github.com/Pt0l3my/Fresh-Lines>)\n- **Scene Reactions** (off by default): a model reads each scene, and the character about to speak is told what they could hardly overlook, so their first words can show it. \n- **Providers.yaml** as MO2 drop-in mod, **Performance Test** and memory projected on server cards before server launch.\n\n### Audio\n- **New TTS**: XTTS v2, Ming 3.0, Kitten TTS 2, CosyVoice3, MOSS-TTS-Nano, Drama 3, VoxMel, Reverb-TTS, LongCat-AudioDiT2, MakoraTTS; **YuE2** songs; the **TTS Optimizer**, Audio Speed and a Skyrim **Dictionary**.\n\n### Also\n- **Vision Terminal**; logs per session, packed; a **session viewer** with your names and addresses removed.\n- **ROCm and SYCL** for AMD and Intel cards; Python 3.10+ required."
-        },
-        {
-          "version": "3.9.7",
-          "commit": "96641a12b0ec04999215e0c3f73ef860c56fbfe7",
-          "date": "2026-10-17T02:03:37Z",
-          "changelog": "### AMD and Intel GPUs are supported through Vulkan, more TTS support through audio.cpp, and a few bug fixes.\n\n### AMD and Intel GPUs\n- **Detect GPUs finds AMD and Intel cards** beside NVIDIA's, reading Windows and the card's Vulkan driver directly. Nothing extra to install. An integrated GPU found beside a discrete card starts switched off.\n- **The backend follows the card, with nothing to choose.** NVIDIA cards run CUDA, AMD and Intel cards run Vulkan. A server, the TTS or the Song Generator moved to another card switches backend at its next start, hand-written launchers included. Server cards say which backend each one runs.\n- **Each build has its own folder** on Folder Settings and its own install field on Backend Engines. Each field shows its version, which of your cards need it, and a lock while a server is using it. Existing installs stay where they are, as the CUDA builds.\n- **audio.cpp's Vulkan and CPU builds** come in a standard or a portable version. The panel checks your CPU and downloads the one that runs on it. If a build still crashes on a missing CPU instruction, the panel offers the portable build.\n- **Features a card can't use are greyed out, with the reason**:\n  - Clock Hold on AMD and Intel cards\n  - Tensor Parallelism across mixed vendors, and on Vulkan for now\n  - KV cache types Vulkan can't run with flash attention\n- **Two Vulkan switches** for the TTS and the Song Generator: system memory fallback, and no integer dot product.\n- **Start refuses a server whose build isn't installed** and points to Backend Engines. Start fleet skips that server and starts the rest.\n- **Intel cards are best effort**: llama.cpp and audio.cpp mostly test Vulkan on AMD and NVIDIA cards.\n\n### New TTS\n\nIndexTTS-2.5, Qwen3-TTS (Base 1.7B and 0.6B), MioTTS 1.7B, VoxCPM2, DotTTS (update), BreezeTTS 2 (bugfix)"
-        },
-        {
-          "version": "3.9.6",
-          "commit": "2bba764fda34a71b6d99077d50e23629a34ec16c",
-          "date": "2026-10-13T20:01:50Z",
-          "changelog": "Update with built-in updater (next to main UI logo).\n\nPlugin support (providers): BioForge (port 1270) for [BioForge](<https://github.com/Oldcustard/BioForge>), PE-Letters (1271) for [Political Engine](<https://github.com/L-Sixteenth/Political-Engine-Releases>)'s letters, and Rel-Judge (1272) for [Relationships](<https://github.com/deadohiosky48/SkyrimNet-Relationships>)' judgement calls, next to Relationships (existing provider for latter plugin).\n\nUncensored switch: A new tag switch on Hub › LLM. Hugging Face uploaders spell it three ways, so it searches the uncensored, abliterated and abliteration tags, and a model found under any of them is tagged Uncensored. English, or no language named appear in Hub search.\n\nError handling: More specific root cause analysis and instructive error/warning.\n\nServer Cards: Micro-batch warning with one-click fix."
-        },
-        {
-          "version": "3.9.5",
-          "commit": "60724fa13e139e8c75c243d807395540c92f3a7d",
-          "date": "2026-10-13T12:52:04Z",
-          "changelog": "## [v3.95 beta](https://github.com/Pt0l3my/PandorumLLM/releases/tag/v3.95-beta)\n\n\nHub — a new main tab. Hub › LLM searches Hugging Face for models built on nine base models and checks each one's integrity before you download it. Hub › Decision Model downloads llama.cpp's decision models.\n\nTensor parallelism — a server can split its model across several GPUs, with a share per GPU and a measured memory report for each card.\n\nUp to five client PCs — each client gets its own Live Network and server pages on the host, under permissions that both PCs must grant.\n\nSettings tab — Folder Settings, Backend Engines, Permissions and Customization in one place. llama.cpp and audio.cpp now install and update from Backend Engines.\n\nEvery guide in User Guide — Main, Sampler, Decision Model, TTS and SG.\n\nJEV Diagnostics — checks every target decision against the cues SkyrimNet sent with it, and compiles a report you can hand on.\n\nServer Card auto width — Up to twice the default width."
-        },
-        {
-          "version": "3.9.1",
-          "commit": "f70a1f018182d8f9a89c27dbf3da854c728694df",
-          "date": "2026-10-06T03:52:22Z",
-          "changelog": "# [v3.91-beta](https://github.com/Pt0l3my/PandorumLLM/releases/tag/v3.91-beta)\n\n### **Audio**\n\n- **Song Generator**\n- **Unified Audio tab**\n- **Unique Song Generator UI**\n- **SkyrimNet SG support**\n- **NPC voiced songs**\n- **Song Vault**\n\n\n### **Decision models (JEV) Support**\n\n- **Native llama.cpp Decision model support**\n- **Decision provider**\n- **Decision Model labels**\n- **JEV UI**\n- **JEV Diagnostics**\n\n\n### **TTS**\n\n- **BreezeTTS 2**\n- **Official Audio.cpp repo**\n\n\n### **UI elements**\n\n- **New Launcher buttons**\n- **Revised Updater/Donwloader UI**\n- And a lot of other minor UI adjustments."
-        }
-      ],
-      "external_url": "https://github.com/Pt0l3my/PandorumLLM",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.png",
-        "sha": "53fd63d778da6f2d6021537f8424724c13164d72",
-        "commit": "f70a1f018182d8f9a89c27dbf3da854c728694df",
-        "width": 1280,
-        "height": 720
-      },
-      "stats": {
-        "downloads": 64,
-        "endorsements": 0
       }
     },
     {
@@ -2449,7 +2455,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 103,
+        "downloads": 104,
         "endorsements": 0
       }
     },
@@ -3232,7 +3238,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1103,
+        "downloads": 1107,
         "endorsements": 5
       }
     },
@@ -3959,7 +3965,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 14,
+        "downloads": 15,
         "endorsements": 0
       }
     },
@@ -5650,7 +5656,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1047,
+        "downloads": 1048,
         "endorsements": 0
       }
     },
@@ -6039,7 +6045,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1554,
+        "downloads": 1555,
         "endorsements": 0
       }
     },
@@ -6120,7 +6126,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 2183,
+        "downloads": 2184,
         "endorsements": 3
       }
     },
@@ -7020,7 +7026,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1763,
+        "downloads": 1764,
         "endorsements": 6
       }
     },
@@ -7226,7 +7232,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1962,
+        "downloads": 1963,
         "endorsements": 1
       }
     },
@@ -7434,7 +7440,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1036,
+        "downloads": 1037,
         "endorsements": 1
       }
     },
@@ -8025,7 +8031,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4430,
+        "downloads": 4432,
         "endorsements": 0
       }
     },
@@ -8295,7 +8301,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1690,
+        "downloads": 1693,
         "endorsements": 1
       }
     },
@@ -8790,7 +8796,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3632,
+        "downloads": 3633,
         "endorsements": 2
       }
     },
@@ -8835,7 +8841,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 235,
+        "downloads": 236,
         "endorsements": 0
       }
     },
@@ -9150,7 +9156,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2604,
+        "downloads": 2605,
         "endorsements": 1
       }
     },
@@ -9510,7 +9516,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4385,
+        "downloads": 4386,
         "endorsements": 4
       }
     },
@@ -9645,7 +9651,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1106,
+        "downloads": 1107,
         "endorsements": 1
       }
     },
@@ -9690,7 +9696,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1762,
+        "downloads": 1763,
         "endorsements": 0
       }
     },
@@ -9735,7 +9741,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2811,
+        "downloads": 2814,
         "endorsements": 2
       }
     },
@@ -9825,7 +9831,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 758,
+        "downloads": 759,
         "endorsements": 0
       }
     },
@@ -9870,7 +9876,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 883,
+        "downloads": 884,
         "endorsements": 0
       }
     },
@@ -11595,7 +11601,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 55,
+        "downloads": 56,
         "endorsements": 0
       }
     },
@@ -12000,7 +12006,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1552,
+        "downloads": 1553,
         "endorsements": 0
       }
     },
@@ -12090,7 +12096,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3960,
+        "downloads": 3961,
         "endorsements": 6
       }
     },
@@ -12180,7 +12186,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4988,
+        "downloads": 4989,
         "endorsements": 2
       }
     },
@@ -13215,7 +13221,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5037,
+        "downloads": 5039,
         "endorsements": 2
       }
     },
@@ -13485,7 +13491,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4246,
+        "downloads": 4247,
         "endorsements": 2
       }
     },
@@ -13710,7 +13716,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 312,
+        "downloads": 313,
         "endorsements": 0
       }
     },
@@ -14025,7 +14031,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2854,
+        "downloads": 2855,
         "endorsements": 0
       }
     },
@@ -15105,7 +15111,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 28,
+        "downloads": 29,
         "endorsements": 0
       }
     },
@@ -16050,7 +16056,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 81,
+        "downloads": 82,
         "endorsements": 0
       }
     },
@@ -16500,7 +16506,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 849,
+        "downloads": 850,
         "endorsements": 0
       }
     },
@@ -16545,7 +16551,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 134,
+        "downloads": 135,
         "endorsements": 0
       }
     },
@@ -16635,7 +16641,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 6000,
+        "downloads": 6001,
         "endorsements": 2
       }
     },
@@ -16905,7 +16911,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1473,
+        "downloads": 1474,
         "endorsements": 0
       }
     },
