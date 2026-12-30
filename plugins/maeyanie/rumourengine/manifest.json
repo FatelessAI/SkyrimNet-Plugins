@@ -17,6 +17,6 @@
   ],
   "image": "cover.jpg",
   "external_url": "https://github.com/Maeyanie/RumourEngine/",
-  "version": "1.4.0",
-  "changelog": "-New [Never] sections in the gossips.ini file which can be used to completely blacklist specified people by name, faction, or SkyrimNet NPC Group.\n-Fixes for linked NPCs, virtual or otherwise\n-Fixed a crash which could happen when exiting or reloading a save during a RumourEngine pass (hopefully)\n\nThanks to drake2108 for the crash report, and BlackAures for the bug report and suggestion."
+  "version": "1.5.0",
+  "changelog": "-Add a per-person cooldown to spreading gossip. One person can no longer hog the spotlight if you don't want it.\n-Add an option for extra names the player uses.\n-Better support rumours about plans. Support for plans about rumours not included.\n-Log entries now contain the full rumour, to make it easier for me to reproduce issues.\n-Gossips now understand that if you tell someone, the person standing next to them will hear it too.\n-Multiple bugfixes.\n\nThanks to WingedGuardian for multiple reports and suggestions."
 }
