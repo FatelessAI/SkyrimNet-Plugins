@@ -34,6 +34,6 @@
   ],
   "image": "cover.png",
   "external_url": "https://www.nexusmods.com/skyrimspecialedition/mods/159033",
-  "version": "2.12.0",
-  "changelog": "## M.A.R.A.S v2.12.0\n- **Visitable Guild-Hall Training:** Kids enrolled at Skyrim's 11 local academies now stay physically on-site so you can visit them during training.\n- **Risa's All In One Menu (`v7.2.7+`):** Native Dashboard launch integration with automatic `Alt + B` hotkey freeing.\n- **Dashboard Feedback & Spawner Guard:** Added localized action-rejection banners, clearer Intrigue Mode matchmaking feedback, and adult-spawner gating for adolescent training.\n- **Fixes:** Reconciled *FMR* & *Beeing Female NG* postpartum/infant/death edge cases, fixed caught-cheating walk-in deadlocks & LOS checks, fixed cell-unload follower teleports, and fixed dynamic child names/factions.\n- **Translations:** All 9 language packs synced to 100%."
+  "version": "2.12.1",
+  "changelog": "**M.A.R.A.S v2.12.1**\n\n**Fixed**\n- **Child Race Resolution (Adopted, Training & Graduating Children):** Fixed adopted and off-map/graduating children inheriting an adoptive parent's race (and unloaded placed children falling back to a parent's race) across the Dashboard and SkyrimNet profiles.\n- **Paternity Secret Race Masking:** Prevented hidden biological fathers' races from leaking through child race fallbacks while a paternity secret is undiscovered.\n- **Dashboard NPC List Nord Child Race:** Fixed an NPC list fallback that could overwrite a Nord child's race with their non-Nord mother's race."
 }
