@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T02:18:48.028Z",
-  "stats_as_of": "2026-12-30T02:18:47.941Z",
+  "generated_at": "2026-12-30T03:18:57.560Z",
+  "stats_as_of": "2026-12-30T03:14:11.554Z",
   "plugins": [
     {
       "id": "plugins/tetherball88/m-a-r-a-s-marry-anyone-rule-all-skyrim",
@@ -413,7 +413,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1268,
+        "downloads": 1269,
         "endorsements": 18
       }
     },
@@ -633,7 +633,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 2299,
+        "downloads": 2300,
         "endorsements": 60
       }
     },
@@ -1113,7 +1113,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 961,
+        "downloads": 962,
         "endorsements": 14
       }
     },
@@ -1179,7 +1179,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 309,
+        "downloads": 311,
         "endorsements": 3
       }
     },
@@ -2709,7 +2709,7 @@
         "height": 768
       },
       "stats": {
-        "downloads": 143,
+        "downloads": 144,
         "endorsements": 0
       }
     },
@@ -2744,7 +2744,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 82,
+        "downloads": 83,
         "endorsements": 0
       }
     },
@@ -3356,7 +3356,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1227,
+        "downloads": 1231,
         "endorsements": 6
       }
     },
@@ -3810,7 +3810,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 549,
+        "downloads": 550,
         "endorsements": 4
       }
     },
@@ -4370,7 +4370,7 @@
         "height": 1080
       },
       "stats": {
-        "downloads": 352,
+        "downloads": 353,
         "endorsements": 1
       }
     },
@@ -4488,7 +4488,7 @@
         "height": 941
       },
       "stats": {
-        "downloads": 512,
+        "downloads": 513,
         "endorsements": 7
       }
     },
@@ -5475,7 +5475,7 @@
         "height": 1008
       },
       "stats": {
-        "downloads": 297,
+        "downloads": 298,
         "endorsements": 3
       }
     },
@@ -5774,7 +5774,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1062,
+        "downloads": 1063,
         "endorsements": 0
       }
     },
@@ -6081,7 +6081,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1586,
+        "downloads": 1587,
         "endorsements": 0
       }
     },
@@ -7842,7 +7842,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 7257,
+        "downloads": 7258,
         "endorsements": 7
       }
     },
@@ -8067,7 +8067,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4480,
+        "downloads": 4482,
         "endorsements": 0
       }
     },
@@ -8337,7 +8337,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1717,
+        "downloads": 1718,
         "endorsements": 1
       }
     },
@@ -8607,7 +8607,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 605,
+        "downloads": 606,
         "endorsements": 0
       }
     },
@@ -8832,7 +8832,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3688,
+        "downloads": 3689,
         "endorsements": 2
       }
     },
@@ -9192,7 +9192,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2634,
+        "downloads": 2635,
         "endorsements": 1
       }
     },
@@ -9597,7 +9597,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 866,
+        "downloads": 867,
         "endorsements": 0
       }
     },
@@ -9777,7 +9777,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2857,
+        "downloads": 2858,
         "endorsements": 2
       }
     },
@@ -11682,7 +11682,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 123,
+        "downloads": 124,
         "endorsements": 0
       }
     },
@@ -11772,7 +11772,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 141,
+        "downloads": 142,
         "endorsements": 0
       }
     },
@@ -11817,7 +11817,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 134,
+        "downloads": 135,
         "endorsements": 1
       }
     },
@@ -12132,7 +12132,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3992,
+        "downloads": 3994,
         "endorsements": 7
       }
     },
@@ -14832,7 +14832,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1054,
+        "downloads": 1055,
         "endorsements": 0
       }
     },
@@ -15238,7 +15238,7 @@
       },
       "stats": {
         "downloads": 659,
-        "endorsements": 0
+        "endorsements": 1
       }
     },
     {
