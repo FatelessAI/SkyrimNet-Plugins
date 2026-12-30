@@ -1,8 +1,80 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T21:18:44.635Z",
-  "stats_as_of": "2026-12-30T21:18:41.647Z",
+  "generated_at": "2026-12-30T22:05:45.794Z",
+  "stats_as_of": "2026-12-30T22:05:45.714Z",
   "plugins": [
+    {
+      "id": "plugins/maeyanie/rumourengine",
+      "plugin_id": "maeyanie.rumourengine",
+      "type": "listing",
+      "title": "RumourEngine",
+      "tagline": "Rumours that spread from person to person, through towns, and across holds.",
+      "author": "maeyanie",
+      "tags": [
+        "rumours",
+        "dialogue"
+      ],
+      "nsfw": false,
+      "icon": "listing",
+      "mods": [],
+      "first_published": "2026-11-24T06:40:41Z",
+      "last_updated": "2026-12-30T22:04:48Z",
+      "version": "1.5.0",
+      "history": [
+        {
+          "version": "1.5.0",
+          "commit": "0fd9e8010b45965cde564f602ddd360c57cee94d",
+          "date": "2026-12-30T22:04:48Z",
+          "changelog": "-Add a per-person cooldown to spreading gossip. One person can no longer hog the spotlight if you don't want it.\n-Add an option for extra names the player uses.\n-Better support rumours about plans. Support for plans about rumours not included.\n-Log entries now contain the full rumour, to make it easier for me to reproduce issues.\n-Gossips now understand that if you tell someone, the person standing next to them will hear it too.\n-Multiple bugfixes.\n\nThanks to WingedGuardian for multiple reports and suggestions."
+        },
+        {
+          "version": "1.4.0",
+          "commit": "405bb9177018e99c90ed466001b62f89af0fb79b",
+          "date": "2026-12-26T12:48:07Z",
+          "changelog": "-New [Never] sections in the gossips.ini file which can be used to completely blacklist specified people by name, faction, or SkyrimNet NPC Group.\n-Fixes for linked NPCs, virtual or otherwise\n-Fixed a crash which could happen when exiting or reloading a save during a RumourEngine pass (hopefully)\n\nThanks to drake2108 for the crash report, and BlackAures for the bug report and suggestion."
+        },
+        {
+          "version": "1.3.0",
+          "commit": "12684640f6d91799c3fd685be3a74f9ce138670e",
+          "date": "2026-12-08T10:08:05Z",
+          "changelog": "-Old Talk: Significant rumours which have expired to world knowledge can now be talked about by gossips when they don't have anything better to say.\n-Old News: Quests you completed before RumourEngine is installed are read and checked for becoming Old Talk.\n-Old Lore: Available as a separate download, pre-populates 13 pieces of Old Talk based on Skyrim's lore.\n-Gossip is more likely to start even when you've got followers who never shut up. There's a new slider to help if they _really_ never shut up.\n-People generally avoid talking about someone right to their face... except for the truly shameless gossips.\n-Private things are more likely to stay private.\n-People are more likely to realize they're talking about the same event.\n-News is less likely to make it to the tavern before you do.\n-Dead men tell no tales.\n\nThanks to WingedGuardian for the suggestions and PR."
+        },
+        {
+          "version": "1.2.0",
+          "commit": "d2d393c82874b113f9fc9ddbe4d4fd0f6d3f737c",
+          "date": "2026-11-27T13:23:41Z",
+          "changelog": "-\"Quiet room\" cooldown before gossip starts increased from 20s to 30s, and added a 60s cooldown after the player speaks.\n-Tuned prompt to make people less likely to suddenly feel the urge to gossip mid-conversation.\n-Encouraged people to talk about rumours where they were there as if they were there.\n-Better support for Sofia and other difficult followers, plus an .ini to add more. If you encounter any, please let me know. Of all the ones I checked, only Sofia was broken."
+        },
+        {
+          "version": "1.1.0",
+          "commit": "be233059cdb3ec209d850f3b1603091e34049727",
+          "date": "2026-11-25T02:40:50Z",
+          "changelog": "- Logs moved from `Skyrim.INI/SKSE` to `Skyrim Special Edition/SKSE` (due to a CommonLibSSE-NG Bugfix)\n- Fixes for non-ASCII characters.\n- Support for 1.7.99 and 1.7.104. Untested, please let me know how it goes if you try it.\n- Fixes for NPCs in light plugins on Skyrim VR.\n- Safe to update existing saves."
+        },
+        {
+          "version": "1.0.0",
+          "commit": "3389db1e1a256b3b6a747a6c118a5225fcd5f82e",
+          "date": "2026-11-24T06:40:41Z",
+          "changelog": "Initial public release.\nTested on 1.6.1170, may work with other versions."
+        }
+      ],
+      "external_url": "https://github.com/Maeyanie/RumourEngine/",
+      "languages": [
+        "en"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.jpg",
+        "sha": "114a345b361c5330043af127b96f2a0c90e69960",
+        "commit": "3389db1e1a256b3b6a747a6c118a5225fcd5f82e",
+        "width": 1280,
+        "height": 720
+      },
+      "stats": {
+        "downloads": 317,
+        "endorsements": 3
+      }
+    },
     {
       "id": "plugins/tetherball88/m-a-r-a-s-marry-anyone-rule-all-skyrim",
       "plugin_id": "tetherball88.m-a-r-a-s-marry-anyone-rule-all-skyrim",
@@ -1115,72 +1187,6 @@
       "stats": {
         "downloads": 966,
         "endorsements": 15
-      }
-    },
-    {
-      "id": "plugins/maeyanie/rumourengine",
-      "plugin_id": "maeyanie.rumourengine",
-      "type": "listing",
-      "title": "RumourEngine",
-      "tagline": "Rumours that spread from person to person, through towns, and across holds.",
-      "author": "maeyanie",
-      "tags": [
-        "rumours",
-        "dialogue"
-      ],
-      "nsfw": false,
-      "icon": "listing",
-      "mods": [],
-      "first_published": "2026-11-24T06:40:41Z",
-      "last_updated": "2026-12-26T12:48:07Z",
-      "version": "1.4.0",
-      "history": [
-        {
-          "version": "1.4.0",
-          "commit": "405bb9177018e99c90ed466001b62f89af0fb79b",
-          "date": "2026-12-26T12:48:07Z",
-          "changelog": "-New [Never] sections in the gossips.ini file which can be used to completely blacklist specified people by name, faction, or SkyrimNet NPC Group.\n-Fixes for linked NPCs, virtual or otherwise\n-Fixed a crash which could happen when exiting or reloading a save during a RumourEngine pass (hopefully)\n\nThanks to drake2108 for the crash report, and BlackAures for the bug report and suggestion."
-        },
-        {
-          "version": "1.3.0",
-          "commit": "12684640f6d91799c3fd685be3a74f9ce138670e",
-          "date": "2026-12-08T10:08:05Z",
-          "changelog": "-Old Talk: Significant rumours which have expired to world knowledge can now be talked about by gossips when they don't have anything better to say.\n-Old News: Quests you completed before RumourEngine is installed are read and checked for becoming Old Talk.\n-Old Lore: Available as a separate download, pre-populates 13 pieces of Old Talk based on Skyrim's lore.\n-Gossip is more likely to start even when you've got followers who never shut up. There's a new slider to help if they _really_ never shut up.\n-People generally avoid talking about someone right to their face... except for the truly shameless gossips.\n-Private things are more likely to stay private.\n-People are more likely to realize they're talking about the same event.\n-News is less likely to make it to the tavern before you do.\n-Dead men tell no tales.\n\nThanks to WingedGuardian for the suggestions and PR."
-        },
-        {
-          "version": "1.2.0",
-          "commit": "d2d393c82874b113f9fc9ddbe4d4fd0f6d3f737c",
-          "date": "2026-11-27T13:23:41Z",
-          "changelog": "-\"Quiet room\" cooldown before gossip starts increased from 20s to 30s, and added a 60s cooldown after the player speaks.\n-Tuned prompt to make people less likely to suddenly feel the urge to gossip mid-conversation.\n-Encouraged people to talk about rumours where they were there as if they were there.\n-Better support for Sofia and other difficult followers, plus an .ini to add more. If you encounter any, please let me know. Of all the ones I checked, only Sofia was broken."
-        },
-        {
-          "version": "1.1.0",
-          "commit": "be233059cdb3ec209d850f3b1603091e34049727",
-          "date": "2026-11-25T02:40:50Z",
-          "changelog": "- Logs moved from `Skyrim.INI/SKSE` to `Skyrim Special Edition/SKSE` (due to a CommonLibSSE-NG Bugfix)\n- Fixes for non-ASCII characters.\n- Support for 1.7.99 and 1.7.104. Untested, please let me know how it goes if you try it.\n- Fixes for NPCs in light plugins on Skyrim VR.\n- Safe to update existing saves."
-        },
-        {
-          "version": "1.0.0",
-          "commit": "3389db1e1a256b3b6a747a6c118a5225fcd5f82e",
-          "date": "2026-11-24T06:40:41Z",
-          "changelog": "Initial public release.\nTested on 1.6.1170, may work with other versions."
-        }
-      ],
-      "external_url": "https://github.com/Maeyanie/RumourEngine/",
-      "languages": [
-        "en"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.jpg",
-        "sha": "114a345b361c5330043af127b96f2a0c90e69960",
-        "commit": "3389db1e1a256b3b6a747a6c118a5225fcd5f82e",
-        "width": 1280,
-        "height": 720
-      },
-      "stats": {
-        "downloads": 317,
-        "endorsements": 3
       }
     },
     {
@@ -2476,7 +2482,7 @@
         "height": 720
       },
       "stats": {
-        "downloads": 118,
+        "downloads": 119,
         "endorsements": 1
       }
     },
@@ -3356,7 +3362,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1316,
+        "downloads": 1320,
         "endorsements": 6
       }
     },
@@ -5774,7 +5780,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1069,
+        "downloads": 1070,
         "endorsements": 0
       }
     },
@@ -6081,7 +6087,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1605,
+        "downloads": 1606,
         "endorsements": 0
       }
     },
@@ -6162,7 +6168,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 2249,
+        "downloads": 2250,
         "endorsements": 3
       }
     },
@@ -6310,7 +6316,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 753,
+        "downloads": 754,
         "endorsements": 0
       }
     },
@@ -7062,7 +7068,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1800,
+        "downloads": 1801,
         "endorsements": 6
       }
     },
@@ -7198,7 +7204,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1323,
+        "downloads": 1324,
         "endorsements": 2
       }
     },
@@ -7268,7 +7274,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2013,
+        "downloads": 2014,
         "endorsements": 1
       }
     },
@@ -7476,7 +7482,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1064,
+        "downloads": 1065,
         "endorsements": 1
       }
     },
@@ -7536,7 +7542,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 561,
+        "downloads": 562,
         "endorsements": 1
       }
     },
@@ -7707,7 +7713,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4183,
+        "downloads": 4186,
         "endorsements": 3
       }
     },
@@ -7752,7 +7758,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2102,
+        "downloads": 2103,
         "endorsements": 0
       }
     },
@@ -7842,7 +7848,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 7292,
+        "downloads": 7295,
         "endorsements": 7
       }
     },
@@ -8337,7 +8343,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1725,
+        "downloads": 1726,
         "endorsements": 1
       }
     },
@@ -8562,7 +8568,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1378,
+        "downloads": 1379,
         "endorsements": 1
       }
     },
@@ -8832,7 +8838,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 3712,
+        "downloads": 3713,
         "endorsements": 2
       }
     },
@@ -9552,7 +9558,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4470,
+        "downloads": 4472,
         "endorsements": 4
       }
     },
@@ -9687,7 +9693,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1120,
+        "downloads": 1121,
         "endorsements": 1
       }
     },
@@ -9732,7 +9738,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1792,
+        "downloads": 1793,
         "endorsements": 0
       }
     },
@@ -9777,7 +9783,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2873,
+        "downloads": 2874,
         "endorsements": 2
       }
     },
@@ -9912,7 +9918,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 894,
+        "downloads": 895,
         "endorsements": 0
       }
     },
@@ -10587,7 +10593,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1522,
+        "downloads": 1524,
         "endorsements": 0
       }
     },
@@ -11277,7 +11283,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1485,
+        "downloads": 1486,
         "endorsements": 0
       }
     },
@@ -11997,7 +12003,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2104,
+        "downloads": 2105,
         "endorsements": 0
       }
     },
@@ -12132,7 +12138,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4023,
+        "downloads": 4024,
         "endorsements": 7
       }
     },
@@ -12222,7 +12228,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5078,
+        "downloads": 5082,
         "endorsements": 2
       }
     },
@@ -13257,7 +13263,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5140,
+        "downloads": 5145,
         "endorsements": 2
       }
     },
@@ -13527,7 +13533,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4326,
+        "downloads": 4330,
         "endorsements": 2
       }
     },
@@ -14067,7 +14073,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2893,
+        "downloads": 2895,
         "endorsements": 0
       }
     },
@@ -14112,7 +14118,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1910,
+        "downloads": 1911,
         "endorsements": 1
       }
     },
@@ -14607,7 +14613,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 948,
+        "downloads": 950,
         "endorsements": 0
       }
     },
@@ -14877,7 +14883,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2637,
+        "downloads": 2638,
         "endorsements": 0
       }
     },
@@ -15867,7 +15873,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1840,
+        "downloads": 1842,
         "endorsements": 0
       }
     },
@@ -15957,7 +15963,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 642,
+        "downloads": 644,
         "endorsements": 0
       }
     },
@@ -16137,7 +16143,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2491,
+        "downloads": 2494,
         "endorsements": 2
       }
     },
@@ -16272,7 +16278,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 694,
+        "downloads": 695,
         "endorsements": 0
       }
     },
@@ -16542,7 +16548,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 860,
+        "downloads": 861,
         "endorsements": 0
       }
     },
@@ -16677,7 +16683,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 6120,
+        "downloads": 6124,
         "endorsements": 2
       }
     },
@@ -16947,7 +16953,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1504,
+        "downloads": 1505,
         "endorsements": 0
       }
     },
