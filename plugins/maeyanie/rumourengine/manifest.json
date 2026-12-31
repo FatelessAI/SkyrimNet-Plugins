@@ -17,6 +17,6 @@
   ],
   "image": "cover.jpg",
   "external_url": "https://github.com/Maeyanie/RumourEngine/",
-  "version": "1.5.0",
-  "changelog": "-Add a per-person cooldown to spreading gossip. One person can no longer hog the spotlight if you don't want it.\n-Add an option for extra names the player uses.\n-Better support rumours about plans. Support for plans about rumours not included.\n-Log entries now contain the full rumour, to make it easier for me to reproduce issues.\n-Gossips now understand that if you tell someone, the person standing next to them will hear it too.\n-Multiple bugfixes.\n\nThanks to WingedGuardian for multiple reports and suggestions."
+  "version": "1.6.0",
+  "changelog": "-Refined the seed prompt to better avoid people saying how they'd heard their own story.\n-Strings used in direct narration and other places now appear in `wording.ini`, and can be easily customized with a `<whatever>_wording.ini` file which gets merged into it.\n-Changes to recommended models: Muse Spark 1.3 Contributor no longer exists. Muse Spark 1.3 and Muse Spark Open are the same model but over 10x the price. However, Muse Ember 1.1 (with low reasoning) is cheap and almost as good.\n-Bugfixes.\n\nThanks to WingedGuardian and KibCharnnel for their reports."
 }
