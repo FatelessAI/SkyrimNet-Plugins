@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T01:18:41.416Z",
-  "stats_as_of": "2026-12-31T01:14:00.074Z",
+  "generated_at": "2026-12-31T01:37:27.310Z",
+  "stats_as_of": "2026-12-31T01:37:27.226Z",
   "plugins": [
     {
       "id": "plugins/maeyanie/rumourengine",
@@ -18,9 +18,15 @@
       "icon": "listing",
       "mods": [],
       "first_published": "2026-11-24T06:40:41Z",
-      "last_updated": "2026-12-30T22:04:48Z",
-      "version": "1.5.0",
+      "last_updated": "2026-12-31T01:36:38Z",
+      "version": "1.6.0",
       "history": [
+        {
+          "version": "1.6.0",
+          "commit": "2522accd7efa2c6b61722a21c62d0eda73d61ab7",
+          "date": "2026-12-31T01:36:38Z",
+          "changelog": "-Refined the seed prompt to better avoid people saying how they'd heard their own story.\n-Strings used in direct narration and other places now appear in `wording.ini`, and can be easily customized with a `<whatever>_wording.ini` file which gets merged into it.\n-Changes to recommended models: Muse Spark 1.3 Contributor no longer exists. Muse Spark 1.3 and Muse Spark Open are the same model but over 10x the price. However, Muse Ember 1.1 (with low reasoning) is cheap and almost as good.\n-Bugfixes.\n\nThanks to WingedGuardian and KibCharnnel for their reports."
+        },
         {
           "version": "1.5.0",
           "commit": "0fd9e8010b45965cde564f602ddd360c57cee94d",
@@ -1920,7 +1926,7 @@
         "height": 769
       },
       "stats": {
-        "downloads": 168,
+        "downloads": 169,
         "endorsements": 1
       }
     },
@@ -2334,7 +2340,7 @@
         "height": 736
       },
       "stats": {
-        "downloads": 49,
+        "downloads": 50,
         "endorsements": 0
       }
     },
@@ -6606,7 +6612,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 374,
+        "downloads": 375,
         "endorsements": 4
       }
     },
@@ -8073,7 +8079,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4521,
+        "downloads": 4522,
         "endorsements": 0
       }
     },
