@@ -1,8 +1,92 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T23:18:51.065Z",
-  "stats_as_of": "2027-01-01T23:18:50.858Z",
+  "generated_at": "2027-01-01T23:39:16.771Z",
+  "stats_as_of": "2027-01-01T23:38:41.022Z",
   "plugins": [
+    {
+      "id": "plugins/galanx/intelengine-npc-autonomy-faction-politics",
+      "plugin_id": "galanx.intelengine-npc-autonomy-faction-politics",
+      "type": "listing",
+      "title": "IntelEngine: AI-Driven Dungeon Master",
+      "tagline": "Riders & Envoys brings horseback travel and new ways to bring people together. An AI Dungeon Master for SkyrimNet that builds adventures around your choices.",
+      "author": "galanx",
+      "tags": [
+        "actions",
+        "autonomy",
+        "immersion",
+        "storytelling",
+        "scheduling",
+        "travel",
+        "quests",
+        "faction politics",
+        "world simulation"
+      ],
+      "nsfw": false,
+      "icon": "gamemaster",
+      "mods": [],
+      "first_published": "2026-12-05T10:21:02-08:00",
+      "last_updated": "2027-01-01T23:38:31Z",
+      "version": "4.4.0",
+      "history": [
+        {
+          "version": "4.4.0",
+          "commit": "df77d1ef9c96c09386e88eb42c5bc73585859dd2",
+          "date": "2027-01-01T23:38:31Z",
+          "changelog": "## 4.4.0 — Riders & Envoys\n\nOne messenger. Five invitations. Three guests say yes, one refuses, and the last is nowhere to be found. Who do you save a seat for?\n\n### New in 4.4\n- Send one messenger to invite up to ten guests. Each can accept or decline.\n- Travelers can ride their own nearby horses on longer outdoor trips.\n- Lead a faction? Negotiate trade terms or send a companion to bring back an offer.\n- Switch off deadlines for accepted quests and play at your own pace.\n\n### Improvements\n- **Travel** — Better place recognition, group orders and arrival choices. Travelers can retry blocked routes, including on fetch and delivery trips.\n- **Stories** — People can change plans after a setback. Letters feel more personal, and the Director gives emotional scenes room to breathe.\n- **Rumors** — Improved information flow between holds. Witnesses and corrections carry more weight.\n\n### Bug fixes\n- Fixed ignored Cancel and Change Pace clicks, stalled exits and escorts turning back at doors.\n- Fixed duplicate gossip, false reports of meetings and returning visitors acting like first-time guests.\n- Fixed quest markers pointing to living targets instead of remains, victories showing as draws and trade deals skipping your approval.\n\nBack up your save, matching SKSE co-save, playthrough data and settings. Install the full ZIP in MO2 or Vortex, keep one IntelEngine copy active and recheck your disabled actions. Select Magelight UI and optional Phantasm only if missing."
+        },
+        {
+          "version": "4.3.0",
+          "commit": "614691bc41931c0c32095f1b6cb1dc77a1c8d404",
+          "date": "2026-12-27T20:53:54Z",
+          "changelog": "**4.3 • The stories you leave behind**\n\n**Ready for SkyrimNet 1.5** with Actions V2 and classic action support.\n\n**New features**\n- Send a companion on eligible IntelEngine quest steps or ask them to see the whole job through. Follow along, track progress or hear their report. Your decisions stay yours.\n- Send someone shopping or scouting. Choose who leads an outing and walk with a guide using automatic following.\n- Explore Skyrim and Solstheim on the World map. Question marks stay out of your journal until you accept. Track a person separately.\n- Trace a rumor through the Timeline, explore relationships and view portraits or optional 3D previews. Create an adventure with the Quest designer.\n- Friends can come to see you together away from home. A housemate can take a message. Find letters on your door or at an inn. Read an invitation to arrange a meeting with a mystery guest.\n- Witnesses can talk about public moments at the end of eligible vanilla and modded quests.\n\n**Improvements**\n- A more mature Director balances danger with quieter reunions. Old friends can follow recent sightings, lose the trail and remember who helped.\n- Quests handle early discoveries, changed circumstances and past decisions better. The writer compares three drafts by default, using extra AI requests.\n- Deeper family connections, written replies from afar, political consequences and more natural greetings. VR choices show available controller buttons.\n\n**Bug fixes**\n- Fewer false introductions, repeated offers, interruptions during trade or conversation and mistaken claims about time apart.\n- Fixed premature quest progress, misleading item clues, missed appointments, stuck guides and rare crashes on load.\n\n**Updating from 4.2**\nBack up your save, matching co-save, playthrough data and settings. Install into a fresh folder. Keep one copy active, check Magelight UI and recheck disabled actions. See the upgrade notes before loading."
+        },
+        {
+          "version": "4.2.0",
+          "commit": "ed8d78b371a77dd22c379609349908a5fd06fbde",
+          "date": "2026-12-17T00:52:46Z",
+          "changelog": "**4.2.0 • A knock at the door**\n\n**Visits and companions**\n- Friends can remember invitations, ask around town for you, knock and suggest an outing. People indoors can hear the knock too.\n- Improved entry checks for guests already travelling when you go home. Custom followers can join a walk without being recruited permanently.\n- Companions remember who entered a cave with them, can ask about an unexplained absence and can react to a death they witnessed.\n- Former followers can travel from assigned homes. Keep retainers at work or leave individual routines to another mod. Close friends can discuss your absence. Grown children can seek you out with Kinship.\n\n**Tasks and stories**\n- Ask for a guide to a place, a two-stop trip or a messenger who brings back an answer.\n- Speak your choice or hold an arrow key or D-pad direction while play continues. Task approval now defaults to Everyone.\n- Shift+7 → World shows what each story needs. Reveal a hint or resolve a stalled conversation or decision.\n- Search Your People, check likely whereabouts and set a battle size limit.\n- Stories may kill real people is on by default. Turn it off to use fictional victims.\n\n**Fixes**\n- Improved delayed replies, repeated offers, lost markers, shared hiding places, misplaced road objectives and access during required meetings.\n- Fixed false reunions after travelling together, errands interrupted by follower mods, guides losing you, late meetings, crowded meetings and pace changes.\n- Improved light-plugin support, quest exclusions and matching of similar names. The Director spreads work across frames. Diary pages no longer flood memory prompts.\n\nInstall over 4.1.1. Use **SkyrimNet 1.3.1+**. Keep the included **Magelight UI 1.11.0** unless you have that version or newer."
+        },
+        {
+          "version": "4.1.1",
+          "commit": "948712efb2c5240c031d7259f137512776c3d0a6",
+          "date": "2026-12-07T18:29:59Z",
+          "changelog": "Fixes from your reports since 4.1.0, and from the GitHub issues. Install it over 4.1.0 (or any 4.1 build); settings and saves carry over.\n\n**Fixed**\n- **Stories are written again after a cut-off:** one story cut off by its output limit no longer sends every later story to the diary slot until the game is restarted (raising Max Tokens counts at once), and a slot that fails outright hands the story to the other one.\n- **Armies gather and fight again:** \"Called to the Line\" armies form when you arrive, even after a save from a long session, and a menu opened while the battlefield is chosen no longer calls the battle off.\n- **Court people can ask for help:** a jarl, steward, court wizard or housecarl makes a story's offer where they stand once you are in the same room; their quest never began before.\n- **The Director finds the right person:** people a mod shows with a title (\"Jarl Balgruuf the Greater\"), and a name two people share (\"no unique match\").\n- **Greetings and visits:** someone you left at home greets you when you come back after hours; people you sent somewhere stay while you are in the same building; a meeting waits for a free task slot instead of being called off.\n- **Places:** English place names on a game in another language find the town, not the hold; a name another realm shares no longer sends people there.\n\nReported by Solendar, Leytra, mrveress, WingedGuardian and rms97225-lab."
+        },
+        {
+          "version": "4.1.0",
+          "commit": "f1d17360baf8693a0749c299349e3ac89447521c",
+          "date": "2026-12-06T14:11:43Z",
+          "changelog": "Everything since 4.0.4 and both test builds. Upgrading? Set `intel_story_dm`'s timeout to 150.\n\n**New**\n- **Title stories** (experimental): as a guild's head or a Thane, matters to rule on, a contract to grant or refuse, petitions the court won't hear.\n- **People who know you greet you**, by how long you were gone; a stranger may join your table.\n- **NPCs remember** what they say to each other.\n- **Thanks besides gold**, **experience** for what you did, and **stories that lead to followers you never met**.\n\n**Fixed**\n- A crash leaving a building someone was walking into.\n- The civil war no longer ends behind your back; battles gather in open country, not at a city's gate; factions with an unfinished questline are held from the load.\n- Stories: switched off means off; no animals cast; a story's people live in its town; slower models' stories arrive; cut-off answers go to the diary slot; an unanswered offer is no refusal; a talk that settles nothing no longer stalls; a lost decision is asked again; a keepsake taken back ends the quest.\n- Scenes between NPCs no longer go quiet; kinds switched off are not asked for; the log says what became of each.\n- Rumors count only once said near you; an informant never \"heard it from you\"; who keeps a secret depends on who they are.\n- Visitors: nobody walks into your home unasked; set down at the door, not through the floor; they speak as they arrive, from close by; a lost line is said after all; they stand by; chatter no longer makes them wait; a follow order ends their wait; no repeat visit after restarts; a dashboard order that fails says why.\n- Who is close to you: the game's rank no longer decides it; nobody claims travels you never made; former followers take part again; a follower apart for days no longer counts as following; a meeting's host sets out; a waiting follower knows where they are.\n- A greeting you walk away from lapses; \"downstairs\" in a one-floor inn goes to a bed; your Windows name is kept out of the log."
+        },
+        {
+          "version": "4.0.4",
+          "commit": "9833f8d2a2d35c68124c8389bb2108a6f83967d7",
+          "date": "2026-12-05T10:21:02-08:00",
+          "changelog": "Covers 4.0.2, 4.0.3 and 4.0.4. Install over any 4.0; saves and settings carry over.\n\n**4.0.4**\n- **What a story hides in a home is within reach**: in a container on level floor near the thief's bed (not a shelf, table or stairs), or else on the bed. Anything an earlier version put out of reach is moved the next time you walk in, and the journal's marker follows. Taking it back is not theft.\n- **No frame hitch while it searches**: the search is spread over a few frames (0.23 ms of a frame at most, measured).\n- **\\\"Bring me some food\\\" is no longer dog food**: what someone asks for in talk goes to the story writer in their own words, not matched against every item in the load order.\n\n**4.0.3**\n- **A request made in talk starts a story** instead of a one-step errand: the town's story writer writes it, with the asker and their reason, and they come back to offer it in their own words. When no story can begin, it stays talk.\n- **You answer in talk**: say yes or no to the one who asked; the choice window comes only if nothing could be made of your words. \\\"Take me to Dragonsreach\\\" is still its own request.\n\n**4.0.2**\n- **One switch for all work**: with \\\"Story type: someone has work for you\\\" off, nothing new goes into the journal. The six \\\"Quest kinds\\\" switches are gone.\n- **Fewer fixed stories**: the writer gets three tries, small slips are mended, and a fixed story (thief, bad blood, murder) is not told twice.\n- **A thief's loot can be found**: the marker leads to the thief's home, then to the hiding place.\n- **\\\"Upstairs\\\" and \\\"downstairs\\\"** only when you said that word.\n\nTested on Skyrim SE 1.5.97; 4.0.3 and 4.0.4 also on 1.6.640, 1.6.1170 and 1.7.104."
+        }
+      ],
+      "external_url": "https://github.com/galanx/IntelEngine-GamePlugin/releases/latest",
+      "languages": [
+        "en",
+        "de",
+        "zh",
+        "ru",
+        "ko",
+        "ja"
+      ],
+      "language": "en",
+      "image": {
+        "file": "cover.png",
+        "sha": "9ad86dae7cf56d283ca4e7372e2e0f065a875ea7",
+        "commit": "df77d1ef9c96c09386e88eb42c5bc73585859dd2",
+        "width": 1672,
+        "height": 941
+      },
+      "stats": {
+        "downloads": 979,
+        "endorsements": 15
+      }
+    },
     {
       "id": "plugins/deadohiosky/kinship",
       "plugin_id": "deadohiosky.kinship",
@@ -1245,84 +1329,6 @@
       "stats": {
         "downloads": 133,
         "endorsements": 1
-      }
-    },
-    {
-      "id": "plugins/galanx/intelengine-npc-autonomy-faction-politics",
-      "plugin_id": "galanx.intelengine-npc-autonomy-faction-politics",
-      "type": "listing",
-      "title": "IntelEngine: AI-Driven Dungeon Master",
-      "tagline": "An old friend is asking about you in Whiterun. You’re already halfway to Riften. IntelEngine turns SkyrimNet conversations, chance meetings and old promises into adventures.",
-      "author": "galanx",
-      "tags": [
-        "actions",
-        "autonomy",
-        "immersion",
-        "storytelling",
-        "scheduling",
-        "travel",
-        "quests",
-        "faction politics",
-        "world simulation"
-      ],
-      "nsfw": false,
-      "icon": "gamemaster",
-      "mods": [],
-      "first_published": "2026-12-05T10:21:02-08:00",
-      "last_updated": "2026-12-27T20:53:54Z",
-      "version": "4.3.0",
-      "history": [
-        {
-          "version": "4.3.0",
-          "commit": "614691bc41931c0c32095f1b6cb1dc77a1c8d404",
-          "date": "2026-12-27T20:53:54Z",
-          "changelog": "**4.3 • The stories you leave behind**\n\n**Ready for SkyrimNet 1.5** with Actions V2 and classic action support.\n\n**New features**\n- Send a companion on eligible IntelEngine quest steps or ask them to see the whole job through. Follow along, track progress or hear their report. Your decisions stay yours.\n- Send someone shopping or scouting. Choose who leads an outing and walk with a guide using automatic following.\n- Explore Skyrim and Solstheim on the World map. Question marks stay out of your journal until you accept. Track a person separately.\n- Trace a rumor through the Timeline, explore relationships and view portraits or optional 3D previews. Create an adventure with the Quest designer.\n- Friends can come to see you together away from home. A housemate can take a message. Find letters on your door or at an inn. Read an invitation to arrange a meeting with a mystery guest.\n- Witnesses can talk about public moments at the end of eligible vanilla and modded quests.\n\n**Improvements**\n- A more mature Director balances danger with quieter reunions. Old friends can follow recent sightings, lose the trail and remember who helped.\n- Quests handle early discoveries, changed circumstances and past decisions better. The writer compares three drafts by default, using extra AI requests.\n- Deeper family connections, written replies from afar, political consequences and more natural greetings. VR choices show available controller buttons.\n\n**Bug fixes**\n- Fewer false introductions, repeated offers, interruptions during trade or conversation and mistaken claims about time apart.\n- Fixed premature quest progress, misleading item clues, missed appointments, stuck guides and rare crashes on load.\n\n**Updating from 4.2**\nBack up your save, matching co-save, playthrough data and settings. Install into a fresh folder. Keep one copy active, check Magelight UI and recheck disabled actions. See the upgrade notes before loading."
-        },
-        {
-          "version": "4.2.0",
-          "commit": "ed8d78b371a77dd22c379609349908a5fd06fbde",
-          "date": "2026-12-17T00:52:46Z",
-          "changelog": "**4.2.0 • A knock at the door**\n\n**Visits and companions**\n- Friends can remember invitations, ask around town for you, knock and suggest an outing. People indoors can hear the knock too.\n- Improved entry checks for guests already travelling when you go home. Custom followers can join a walk without being recruited permanently.\n- Companions remember who entered a cave with them, can ask about an unexplained absence and can react to a death they witnessed.\n- Former followers can travel from assigned homes. Keep retainers at work or leave individual routines to another mod. Close friends can discuss your absence. Grown children can seek you out with Kinship.\n\n**Tasks and stories**\n- Ask for a guide to a place, a two-stop trip or a messenger who brings back an answer.\n- Speak your choice or hold an arrow key or D-pad direction while play continues. Task approval now defaults to Everyone.\n- Shift+7 → World shows what each story needs. Reveal a hint or resolve a stalled conversation or decision.\n- Search Your People, check likely whereabouts and set a battle size limit.\n- Stories may kill real people is on by default. Turn it off to use fictional victims.\n\n**Fixes**\n- Improved delayed replies, repeated offers, lost markers, shared hiding places, misplaced road objectives and access during required meetings.\n- Fixed false reunions after travelling together, errands interrupted by follower mods, guides losing you, late meetings, crowded meetings and pace changes.\n- Improved light-plugin support, quest exclusions and matching of similar names. The Director spreads work across frames. Diary pages no longer flood memory prompts.\n\nInstall over 4.1.1. Use **SkyrimNet 1.3.1+**. Keep the included **Magelight UI 1.11.0** unless you have that version or newer."
-        },
-        {
-          "version": "4.1.1",
-          "commit": "948712efb2c5240c031d7259f137512776c3d0a6",
-          "date": "2026-12-07T18:29:59Z",
-          "changelog": "Fixes from your reports since 4.1.0, and from the GitHub issues. Install it over 4.1.0 (or any 4.1 build); settings and saves carry over.\n\n**Fixed**\n- **Stories are written again after a cut-off:** one story cut off by its output limit no longer sends every later story to the diary slot until the game is restarted (raising Max Tokens counts at once), and a slot that fails outright hands the story to the other one.\n- **Armies gather and fight again:** \"Called to the Line\" armies form when you arrive, even after a save from a long session, and a menu opened while the battlefield is chosen no longer calls the battle off.\n- **Court people can ask for help:** a jarl, steward, court wizard or housecarl makes a story's offer where they stand once you are in the same room; their quest never began before.\n- **The Director finds the right person:** people a mod shows with a title (\"Jarl Balgruuf the Greater\"), and a name two people share (\"no unique match\").\n- **Greetings and visits:** someone you left at home greets you when you come back after hours; people you sent somewhere stay while you are in the same building; a meeting waits for a free task slot instead of being called off.\n- **Places:** English place names on a game in another language find the town, not the hold; a name another realm shares no longer sends people there.\n\nReported by Solendar, Leytra, mrveress, WingedGuardian and rms97225-lab."
-        },
-        {
-          "version": "4.1.0",
-          "commit": "f1d17360baf8693a0749c299349e3ac89447521c",
-          "date": "2026-12-06T14:11:43Z",
-          "changelog": "Everything since 4.0.4 and both test builds. Upgrading? Set `intel_story_dm`'s timeout to 150.\n\n**New**\n- **Title stories** (experimental): as a guild's head or a Thane, matters to rule on, a contract to grant or refuse, petitions the court won't hear.\n- **People who know you greet you**, by how long you were gone; a stranger may join your table.\n- **NPCs remember** what they say to each other.\n- **Thanks besides gold**, **experience** for what you did, and **stories that lead to followers you never met**.\n\n**Fixed**\n- A crash leaving a building someone was walking into.\n- The civil war no longer ends behind your back; battles gather in open country, not at a city's gate; factions with an unfinished questline are held from the load.\n- Stories: switched off means off; no animals cast; a story's people live in its town; slower models' stories arrive; cut-off answers go to the diary slot; an unanswered offer is no refusal; a talk that settles nothing no longer stalls; a lost decision is asked again; a keepsake taken back ends the quest.\n- Scenes between NPCs no longer go quiet; kinds switched off are not asked for; the log says what became of each.\n- Rumors count only once said near you; an informant never \"heard it from you\"; who keeps a secret depends on who they are.\n- Visitors: nobody walks into your home unasked; set down at the door, not through the floor; they speak as they arrive, from close by; a lost line is said after all; they stand by; chatter no longer makes them wait; a follow order ends their wait; no repeat visit after restarts; a dashboard order that fails says why.\n- Who is close to you: the game's rank no longer decides it; nobody claims travels you never made; former followers take part again; a follower apart for days no longer counts as following; a meeting's host sets out; a waiting follower knows where they are.\n- A greeting you walk away from lapses; \"downstairs\" in a one-floor inn goes to a bed; your Windows name is kept out of the log."
-        },
-        {
-          "version": "4.0.4",
-          "commit": "9833f8d2a2d35c68124c8389bb2108a6f83967d7",
-          "date": "2026-12-05T10:21:02-08:00",
-          "changelog": "Covers 4.0.2, 4.0.3 and 4.0.4. Install over any 4.0; saves and settings carry over.\n\n**4.0.4**\n- **What a story hides in a home is within reach**: in a container on level floor near the thief's bed (not a shelf, table or stairs), or else on the bed. Anything an earlier version put out of reach is moved the next time you walk in, and the journal's marker follows. Taking it back is not theft.\n- **No frame hitch while it searches**: the search is spread over a few frames (0.23 ms of a frame at most, measured).\n- **\\\"Bring me some food\\\" is no longer dog food**: what someone asks for in talk goes to the story writer in their own words, not matched against every item in the load order.\n\n**4.0.3**\n- **A request made in talk starts a story** instead of a one-step errand: the town's story writer writes it, with the asker and their reason, and they come back to offer it in their own words. When no story can begin, it stays talk.\n- **You answer in talk**: say yes or no to the one who asked; the choice window comes only if nothing could be made of your words. \\\"Take me to Dragonsreach\\\" is still its own request.\n\n**4.0.2**\n- **One switch for all work**: with \\\"Story type: someone has work for you\\\" off, nothing new goes into the journal. The six \\\"Quest kinds\\\" switches are gone.\n- **Fewer fixed stories**: the writer gets three tries, small slips are mended, and a fixed story (thief, bad blood, murder) is not told twice.\n- **A thief's loot can be found**: the marker leads to the thief's home, then to the hiding place.\n- **\\\"Upstairs\\\" and \\\"downstairs\\\"** only when you said that word.\n\nTested on Skyrim SE 1.5.97; 4.0.3 and 4.0.4 also on 1.6.640, 1.6.1170 and 1.7.104."
-        }
-      ],
-      "external_url": "https://github.com/galanx/IntelEngine-GamePlugin/releases/latest",
-      "languages": [
-        "en",
-        "de",
-        "zh",
-        "ru",
-        "ko",
-        "ja"
-      ],
-      "language": "en",
-      "image": {
-        "file": "cover.png",
-        "sha": "334d25bfe0101c5b20c8cc4604d00e5ba40038b5",
-        "commit": "614691bc41931c0c32095f1b6cb1dc77a1c8d404",
-        "width": 1672,
-        "height": 941
-      },
-      "stats": {
-        "downloads": 979,
-        "endorsements": 15
       }
     },
     {
@@ -3391,7 +3397,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1556,
+        "downloads": 1558,
         "endorsements": 7
       }
     },
@@ -6116,7 +6122,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 1672,
+        "downloads": 1673,
         "endorsements": 0
       }
     },
@@ -7877,7 +7883,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 7454,
+        "downloads": 7456,
         "endorsements": 7
       }
     },
@@ -8102,7 +8108,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4627,
+        "downloads": 4629,
         "endorsements": 0
       }
     },
@@ -13292,7 +13298,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5257,
+        "downloads": 5259,
         "endorsements": 2
       }
     },
@@ -14102,7 +14108,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 2956,
+        "downloads": 2958,
         "endorsements": 0
       }
     },
@@ -16712,7 +16718,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 6255,
+        "downloads": 6257,
         "endorsements": 2
       }
     },
