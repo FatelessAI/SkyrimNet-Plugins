@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T09:18:48.322Z",
-  "stats_as_of": "2027-01-01T09:15:40.867Z",
+  "generated_at": "2027-01-01T10:18:46.341Z",
+  "stats_as_of": "2027-01-01T10:18:46.170Z",
   "plugins": [
     {
       "id": "plugins/maeyanie/rumourengine",
@@ -491,7 +491,7 @@
       },
       "curated": true,
       "stats": {
-        "downloads": 1326,
+        "downloads": 1327,
         "endorsements": 19
       }
     },
@@ -1663,7 +1663,7 @@
         "height": 864
       },
       "stats": {
-        "downloads": 842,
+        "downloads": 843,
         "endorsements": 12
       }
     },
@@ -3368,7 +3368,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 1474,
+        "downloads": 1475,
         "endorsements": 6
       }
     },
@@ -6174,7 +6174,7 @@
         "config": 7
       },
       "stats": {
-        "downloads": 2299,
+        "downloads": 2300,
         "endorsements": 3
       }
     },
@@ -7074,7 +7074,7 @@
         "config": 4
       },
       "stats": {
-        "downloads": 1836,
+        "downloads": 1837,
         "endorsements": 6
       }
     },
@@ -8079,7 +8079,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4590,
+        "downloads": 4591,
         "endorsements": 0
       }
     },
@@ -12144,7 +12144,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 4074,
+        "downloads": 4075,
         "endorsements": 7
       }
     },
@@ -13269,7 +13269,7 @@
         "config": 0
       },
       "stats": {
-        "downloads": 5218,
+        "downloads": 5219,
         "endorsements": 2
       }
     },
