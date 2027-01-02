@@ -22,7 +22,7 @@
     "en"
   ],
   "image": "cover.png",
-  "external_url": "https://github.com/LoytSer/ServitudeNet/releases/tag/ServitudeNet",
-  "version": "0.24.4",
-  "changelog": "Initial beta1 release"
+  "external_url": "https://github.com/LoytSer/ServitudeNet/releases",
+  "version": "0.42.3",
+  "changelog": "What's New:\nCore & Optional Mothra's Petplay Plugin - ServitudeNet is now split into a core framework and an optional Mothra's Petplay plugin. The installer automatically detects whether Mothra's Petplay is active — you can now play with just the core features without installing it.\n\nCore Events, Rules & Controls - added content filters, new rules, clearer availability and conditions and an option to suspend the mod\n\nMothra's Petplay Integration - now an optional ServitudeNet plugin. Added a lot of its settings to ServitudeNet Magelight\n\nInterface & Performance - reorganized layout, improved performance and overall polish"
 }
